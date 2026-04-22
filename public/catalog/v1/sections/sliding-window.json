@@ -1,0 +1,864 @@
+{
+  "section": {
+    "id": "sliding-window",
+    "title": "Sliding Window",
+    "problemCount": 21,
+    "groupCount": 2,
+    "easyCount": 1,
+    "mediumCount": 16,
+    "hardCount": 4,
+    "file": "sections/sliding-window.json"
+  },
+  "groups": [
+    {
+      "id": "sliding-window--dynamic-size",
+      "title": "Dynamic Size",
+      "sectionId": "sliding-window",
+      "sectionTitle": "Sliding Window",
+      "problemCount": 15,
+      "easyCount": 0,
+      "mediumCount": 12,
+      "hardCount": 3
+    },
+    {
+      "id": "sliding-window--fixed-size",
+      "title": "Fixed Size",
+      "sectionId": "sliding-window",
+      "sectionTitle": "Sliding Window",
+      "problemCount": 6,
+      "easyCount": 1,
+      "mediumCount": 4,
+      "hardCount": 1
+    }
+  ],
+  "problems": [
+    {
+      "id": "maximum-average-subarray-i",
+      "title": "Maximum Average Subarray I",
+      "slug": "maximum-average-subarray-i",
+      "categoryId": "two-pointers-window",
+      "primaryPattern": "fixed-size",
+      "difficulty": "easy",
+      "level": "level-1-easy-core",
+      "interviewValue": 6,
+      "prerequisites": [
+        "arrays-strings"
+      ],
+      "visualizerType": "array-window",
+      "tags": [
+        "fixed-size",
+        "sliding-window",
+        "maximum",
+        "average",
+        "subarray"
+      ],
+      "problemStatement": "Solve \"Maximum Average Subarray I\" using the best-fitting fixed size approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Maximum Average Subarray I\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Rolling metrics, session windows, anomaly detection, rate limiting",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/maximum-average-subarray-i",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Rolling metrics, session windows, anomaly detection, rate limiting",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Sliding Window",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/sliding-window-introduction",
+      "sourcePatternGroup": "Fixed Size",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/sliding-window-introduction"
+    },
+    {
+      "id": "find-all-anagrams-in-a-string",
+      "title": "Find All Anagrams in a String",
+      "slug": "find-all-anagrams-in-a-string",
+      "categoryId": "two-pointers-window",
+      "primaryPattern": "fixed-size",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings"
+      ],
+      "visualizerType": "array-window",
+      "tags": [
+        "fixed-size",
+        "sliding-window",
+        "find",
+        "all",
+        "anagrams",
+        "string"
+      ],
+      "problemStatement": "Solve \"Find All Anagrams in a String\" using the best-fitting fixed size approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Find All Anagrams in a String\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Rolling metrics, session windows, anomaly detection, rate limiting",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/find-all-anagrams-in-a-string",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Rolling metrics, session windows, anomaly detection, rate limiting",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Sliding Window",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/sliding-window-introduction",
+      "sourcePatternGroup": "Fixed Size",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/sliding-window-introduction"
+    },
+    {
+      "id": "permutation-in-string",
+      "title": "Permutation in String",
+      "slug": "permutation-in-string",
+      "categoryId": "two-pointers-window",
+      "primaryPattern": "fixed-size",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings"
+      ],
+      "visualizerType": "array-window",
+      "tags": [
+        "fixed-size",
+        "sliding-window",
+        "permutation",
+        "string"
+      ],
+      "problemStatement": "Solve \"Permutation in String\" using the best-fitting fixed size approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Permutation in String\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Rolling metrics, session windows, anomaly detection, rate limiting",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/permutation-in-string",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Rolling metrics, session windows, anomaly detection, rate limiting",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Sliding Window",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/sliding-window-introduction",
+      "sourcePatternGroup": "Fixed Size",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/sliding-window-introduction"
+    },
+    {
+      "id": "maximum-sum-of-distinct-subarrays-with-length-k",
+      "title": "Maximum Sum of Distinct Subarrays With Length K",
+      "slug": "maximum-sum-of-distinct-subarrays-with-length-k",
+      "categoryId": "two-pointers-window",
+      "primaryPattern": "fixed-size",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings"
+      ],
+      "visualizerType": "array-window",
+      "tags": [
+        "fixed-size",
+        "sliding-window",
+        "maximum",
+        "sum",
+        "distinct",
+        "subarrays",
+        "with",
+        "length"
+      ],
+      "problemStatement": "Solve \"Maximum Sum of Distinct Subarrays With Length K\" using the best-fitting fixed size approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Maximum Sum of Distinct Subarrays With Length K\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Rolling metrics, session windows, anomaly detection, rate limiting",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/maximum-sum-of-distinct-subarrays-with-length-k",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Rolling metrics, session windows, anomaly detection, rate limiting",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Sliding Window",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/sliding-window-introduction",
+      "sourcePatternGroup": "Fixed Size",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/sliding-window-introduction"
+    },
+    {
+      "id": "maximum-number-of-vowels-in-a-substring-of-given-length",
+      "title": "Maximum Number of Vowels in a Substring of Given Length",
+      "slug": "maximum-number-of-vowels-in-a-substring-of-given-length",
+      "categoryId": "two-pointers-window",
+      "primaryPattern": "fixed-size",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings"
+      ],
+      "visualizerType": "array-window",
+      "tags": [
+        "fixed-size",
+        "sliding-window",
+        "maximum",
+        "number",
+        "vowels",
+        "substring",
+        "given",
+        "length"
+      ],
+      "problemStatement": "Solve \"Maximum Number of Vowels in a Substring of Given Length\" using the best-fitting fixed size approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Maximum Number of Vowels in a Substring of Given Length\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Rolling metrics, session windows, anomaly detection, rate limiting",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/maximum-number-of-vowels-in-a-substring-of-given-length",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Rolling metrics, session windows, anomaly detection, rate limiting",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Sliding Window",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/sliding-window-introduction",
+      "sourcePatternGroup": "Fixed Size",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/sliding-window-introduction"
+    },
+    {
+      "id": "substring-with-concatenation-of-all-words",
+      "title": "Substring with Concatenation of All Words",
+      "slug": "substring-with-concatenation-of-all-words",
+      "categoryId": "two-pointers-window",
+      "primaryPattern": "fixed-size",
+      "difficulty": "hard",
+      "level": "level-4-google-hard",
+      "interviewValue": 9,
+      "prerequisites": [
+        "arrays-strings"
+      ],
+      "visualizerType": "array-window",
+      "tags": [
+        "fixed-size",
+        "sliding-window",
+        "substring",
+        "with",
+        "concatenation",
+        "all",
+        "words"
+      ],
+      "problemStatement": "Solve \"Substring with Concatenation of All Words\" using the best-fitting fixed size approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Substring with Concatenation of All Words\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Rolling metrics, session windows, anomaly detection, rate limiting",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/substring-with-concatenation-of-all-words",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Rolling metrics, session windows, anomaly detection, rate limiting",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Sliding Window",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/sliding-window-introduction",
+      "sourcePatternGroup": "Fixed Size",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/sliding-window-introduction"
+    },
+    {
+      "id": "longest-substring-without-repeating-characters",
+      "title": "Longest Substring Without Repeating Characters",
+      "slug": "longest-substring-without-repeating-characters",
+      "categoryId": "two-pointers-window",
+      "primaryPattern": "dynamic-size",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings"
+      ],
+      "visualizerType": "array-window",
+      "tags": [
+        "dynamic-size",
+        "sliding-window",
+        "longest",
+        "substring",
+        "without",
+        "repeating",
+        "characters"
+      ],
+      "problemStatement": "Solve \"Longest Substring Without Repeating Characters\" using the best-fitting dynamic size approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Longest Substring Without Repeating Characters\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Rolling metrics, session windows, anomaly detection, rate limiting",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/longest-substring-without-repeating-characters",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Rolling metrics, session windows, anomaly detection, rate limiting",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Sliding Window",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/sliding-window-introduction",
+      "sourcePatternGroup": "Dynamic Size",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/sliding-window-introduction"
+    },
+    {
+      "id": "longest-repeating-character-replacement",
+      "title": "Longest Repeating Character Replacement",
+      "slug": "longest-repeating-character-replacement",
+      "categoryId": "two-pointers-window",
+      "primaryPattern": "dynamic-size",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings"
+      ],
+      "visualizerType": "array-window",
+      "tags": [
+        "dynamic-size",
+        "sliding-window",
+        "longest",
+        "repeating",
+        "character",
+        "replacement"
+      ],
+      "problemStatement": "Solve \"Longest Repeating Character Replacement\" using the best-fitting dynamic size approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Longest Repeating Character Replacement\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Rolling metrics, session windows, anomaly detection, rate limiting",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/longest-repeating-character-replacement",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Rolling metrics, session windows, anomaly detection, rate limiting",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Sliding Window",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/sliding-window-introduction",
+      "sourcePatternGroup": "Dynamic Size",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/sliding-window-introduction"
+    },
+    {
+      "id": "minimum-size-subarray-sum",
+      "title": "Minimum Size Subarray Sum",
+      "slug": "minimum-size-subarray-sum",
+      "categoryId": "two-pointers-window",
+      "primaryPattern": "dynamic-size",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings"
+      ],
+      "visualizerType": "array-window",
+      "tags": [
+        "dynamic-size",
+        "sliding-window",
+        "minimum",
+        "size",
+        "subarray",
+        "sum"
+      ],
+      "problemStatement": "Solve \"Minimum Size Subarray Sum\" using the best-fitting dynamic size approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Minimum Size Subarray Sum\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Rolling metrics, session windows, anomaly detection, rate limiting",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/minimum-size-subarray-sum",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Rolling metrics, session windows, anomaly detection, rate limiting",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Sliding Window",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/sliding-window-introduction",
+      "sourcePatternGroup": "Dynamic Size",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/sliding-window-introduction"
+    },
+    {
+      "id": "max-consecutive-ones-iii",
+      "title": "Max Consecutive Ones III",
+      "slug": "max-consecutive-ones-iii",
+      "categoryId": "two-pointers-window",
+      "primaryPattern": "dynamic-size",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings"
+      ],
+      "visualizerType": "array-window",
+      "tags": [
+        "dynamic-size",
+        "sliding-window",
+        "max",
+        "consecutive",
+        "ones",
+        "iii"
+      ],
+      "problemStatement": "Solve \"Max Consecutive Ones III\" using the best-fitting dynamic size approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Max Consecutive Ones III\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Rolling metrics, session windows, anomaly detection, rate limiting",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/max-consecutive-ones-iii",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Rolling metrics, session windows, anomaly detection, rate limiting",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Sliding Window",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/sliding-window-introduction",
+      "sourcePatternGroup": "Dynamic Size",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/sliding-window-introduction"
+    },
+    {
+      "id": "count-number-of-nice-subarrays",
+      "title": "Count Number of Nice Subarrays",
+      "slug": "count-number-of-nice-subarrays",
+      "categoryId": "two-pointers-window",
+      "primaryPattern": "dynamic-size",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings"
+      ],
+      "visualizerType": "array-window",
+      "tags": [
+        "dynamic-size",
+        "sliding-window",
+        "count",
+        "number",
+        "nice",
+        "subarrays"
+      ],
+      "problemStatement": "Solve \"Count Number of Nice Subarrays\" using the best-fitting dynamic size approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Count Number of Nice Subarrays\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Rolling metrics, session windows, anomaly detection, rate limiting",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/count-number-of-nice-subarrays",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Rolling metrics, session windows, anomaly detection, rate limiting",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Sliding Window",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/sliding-window-introduction",
+      "sourcePatternGroup": "Dynamic Size",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/sliding-window-introduction"
+    },
+    {
+      "id": "fruit-into-baskets",
+      "title": "Fruit Into Baskets",
+      "slug": "fruit-into-baskets",
+      "categoryId": "two-pointers-window",
+      "primaryPattern": "dynamic-size",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings"
+      ],
+      "visualizerType": "array-window",
+      "tags": [
+        "dynamic-size",
+        "sliding-window",
+        "fruit",
+        "into",
+        "baskets"
+      ],
+      "problemStatement": "Solve \"Fruit Into Baskets\" using the best-fitting dynamic size approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Fruit Into Baskets\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Rolling metrics, session windows, anomaly detection, rate limiting",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/fruit-into-baskets",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Rolling metrics, session windows, anomaly detection, rate limiting",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Sliding Window",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/sliding-window-introduction",
+      "sourcePatternGroup": "Dynamic Size",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/sliding-window-introduction"
+    },
+    {
+      "id": "maximum-points-you-can-obtain-from-cards",
+      "title": "Maximum Points You Can Obtain from Cards",
+      "slug": "maximum-points-you-can-obtain-from-cards",
+      "categoryId": "two-pointers-window",
+      "primaryPattern": "dynamic-size",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings"
+      ],
+      "visualizerType": "array-window",
+      "tags": [
+        "dynamic-size",
+        "sliding-window",
+        "maximum",
+        "points",
+        "you",
+        "can",
+        "obtain",
+        "from"
+      ],
+      "problemStatement": "Solve \"Maximum Points You Can Obtain from Cards\" using the best-fitting dynamic size approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Maximum Points You Can Obtain from Cards\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Rolling metrics, session windows, anomaly detection, rate limiting",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/maximum-points-you-can-obtain-from-cards",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Rolling metrics, session windows, anomaly detection, rate limiting",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Sliding Window",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/sliding-window-introduction",
+      "sourcePatternGroup": "Dynamic Size",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/sliding-window-introduction"
+    },
+    {
+      "id": "subarray-product-less-than-k",
+      "title": "Subarray Product Less Than K",
+      "slug": "subarray-product-less-than-k",
+      "categoryId": "two-pointers-window",
+      "primaryPattern": "dynamic-size",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings"
+      ],
+      "visualizerType": "array-window",
+      "tags": [
+        "dynamic-size",
+        "sliding-window",
+        "subarray",
+        "product",
+        "less",
+        "than"
+      ],
+      "problemStatement": "Solve \"Subarray Product Less Than K\" using the best-fitting dynamic size approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Subarray Product Less Than K\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Rolling metrics, session windows, anomaly detection, rate limiting",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/subarray-product-less-than-k",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Rolling metrics, session windows, anomaly detection, rate limiting",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Sliding Window",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/sliding-window-introduction",
+      "sourcePatternGroup": "Dynamic Size",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/sliding-window-introduction"
+    },
+    {
+      "id": "frequency-of-the-most-frequent-element",
+      "title": "Frequency of the Most Frequent Element",
+      "slug": "frequency-of-the-most-frequent-element",
+      "categoryId": "two-pointers-window",
+      "primaryPattern": "dynamic-size",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings"
+      ],
+      "visualizerType": "array-window",
+      "tags": [
+        "dynamic-size",
+        "sliding-window",
+        "frequency",
+        "the",
+        "most",
+        "frequent",
+        "element"
+      ],
+      "problemStatement": "Solve \"Frequency of the Most Frequent Element\" using the best-fitting dynamic size approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Frequency of the Most Frequent Element\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Rolling metrics, session windows, anomaly detection, rate limiting",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/frequency-of-the-most-frequent-element",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Rolling metrics, session windows, anomaly detection, rate limiting",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Sliding Window",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/sliding-window-introduction",
+      "sourcePatternGroup": "Dynamic Size",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/sliding-window-introduction"
+    },
+    {
+      "id": "longest-substring-with-at-most-two-distinct-characters",
+      "title": "Longest Substring with At Most Two Distinct Characters",
+      "slug": "longest-substring-with-at-most-two-distinct-characters",
+      "categoryId": "two-pointers-window",
+      "primaryPattern": "dynamic-size",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings"
+      ],
+      "visualizerType": "array-window",
+      "tags": [
+        "dynamic-size",
+        "sliding-window",
+        "longest",
+        "substring",
+        "with",
+        "most",
+        "two",
+        "distinct"
+      ],
+      "problemStatement": "Solve \"Longest Substring with At Most Two Distinct Characters\" using the best-fitting dynamic size approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Longest Substring with At Most Two Distinct Characters\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Rolling metrics, session windows, anomaly detection, rate limiting",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/longest-substring-with-at-most-two-distinct-characters",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Rolling metrics, session windows, anomaly detection, rate limiting",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Sliding Window",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/sliding-window-introduction",
+      "sourcePatternGroup": "Dynamic Size",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/sliding-window-introduction"
+    },
+    {
+      "id": "longest-substring-with-at-most-k-distinct-characters",
+      "title": "Longest Substring with At Most K Distinct Characters",
+      "slug": "longest-substring-with-at-most-k-distinct-characters",
+      "categoryId": "two-pointers-window",
+      "primaryPattern": "dynamic-size",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings"
+      ],
+      "visualizerType": "array-window",
+      "tags": [
+        "dynamic-size",
+        "sliding-window",
+        "longest",
+        "substring",
+        "with",
+        "most",
+        "distinct",
+        "characters"
+      ],
+      "problemStatement": "Solve \"Longest Substring with At Most K Distinct Characters\" using the best-fitting dynamic size approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Longest Substring with At Most K Distinct Characters\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Rolling metrics, session windows, anomaly detection, rate limiting",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/longest-substring-with-at-most-k-distinct-characters",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Rolling metrics, session windows, anomaly detection, rate limiting",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Sliding Window",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/sliding-window-introduction",
+      "sourcePatternGroup": "Dynamic Size",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/sliding-window-introduction"
+    },
+    {
+      "id": "longest-substring-with-at-least-k-repeating-characters",
+      "title": "Longest Substring with At Least K Repeating Characters",
+      "slug": "longest-substring-with-at-least-k-repeating-characters",
+      "categoryId": "two-pointers-window",
+      "primaryPattern": "dynamic-size",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings"
+      ],
+      "visualizerType": "array-window",
+      "tags": [
+        "dynamic-size",
+        "sliding-window",
+        "longest",
+        "substring",
+        "with",
+        "least",
+        "repeating",
+        "characters"
+      ],
+      "problemStatement": "Solve \"Longest Substring with At Least K Repeating Characters\" using the best-fitting dynamic size approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Longest Substring with At Least K Repeating Characters\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Rolling metrics, session windows, anomaly detection, rate limiting",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/longest-substring-with-at-least-k-repeating-characters",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Rolling metrics, session windows, anomaly detection, rate limiting",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Sliding Window",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/sliding-window-introduction",
+      "sourcePatternGroup": "Dynamic Size",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/sliding-window-introduction"
+    },
+    {
+      "id": "minimum-window-substring",
+      "title": "Minimum Window Substring",
+      "slug": "minimum-window-substring",
+      "categoryId": "two-pointers-window",
+      "primaryPattern": "dynamic-size",
+      "difficulty": "hard",
+      "level": "level-4-google-hard",
+      "interviewValue": 9,
+      "prerequisites": [
+        "arrays-strings"
+      ],
+      "visualizerType": "array-window",
+      "tags": [
+        "dynamic-size",
+        "sliding-window",
+        "minimum",
+        "window",
+        "substring"
+      ],
+      "problemStatement": "Solve \"Minimum Window Substring\" using the best-fitting dynamic size approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Minimum Window Substring\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Rolling metrics, session windows, anomaly detection, rate limiting",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/minimum-window-substring",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Rolling metrics, session windows, anomaly detection, rate limiting",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Sliding Window",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/sliding-window-introduction",
+      "sourcePatternGroup": "Dynamic Size",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/sliding-window-introduction"
+    },
+    {
+      "id": "minimum-window-subsequence",
+      "title": "Minimum Window Subsequence",
+      "slug": "minimum-window-subsequence",
+      "categoryId": "two-pointers-window",
+      "primaryPattern": "dynamic-size",
+      "difficulty": "hard",
+      "level": "level-4-google-hard",
+      "interviewValue": 9,
+      "prerequisites": [
+        "arrays-strings"
+      ],
+      "visualizerType": "array-window",
+      "tags": [
+        "dynamic-size",
+        "sliding-window",
+        "minimum",
+        "window",
+        "subsequence"
+      ],
+      "problemStatement": "Solve \"Minimum Window Subsequence\" using the best-fitting dynamic size approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Minimum Window Subsequence\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Rolling metrics, session windows, anomaly detection, rate limiting",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/minimum-window-subsequence",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Rolling metrics, session windows, anomaly detection, rate limiting",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Sliding Window",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/sliding-window-introduction",
+      "sourcePatternGroup": "Dynamic Size",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/sliding-window-introduction"
+    },
+    {
+      "id": "subarrays-with-k-different-integers",
+      "title": "Subarrays with K Different Integers",
+      "slug": "subarrays-with-k-different-integers",
+      "categoryId": "two-pointers-window",
+      "primaryPattern": "dynamic-size",
+      "difficulty": "hard",
+      "level": "level-4-google-hard",
+      "interviewValue": 9,
+      "prerequisites": [
+        "arrays-strings"
+      ],
+      "visualizerType": "array-window",
+      "tags": [
+        "dynamic-size",
+        "sliding-window",
+        "subarrays",
+        "with",
+        "different",
+        "integers"
+      ],
+      "problemStatement": "Solve \"Subarrays with K Different Integers\" using the best-fitting dynamic size approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Subarrays with K Different Integers\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Rolling metrics, session windows, anomaly detection, rate limiting",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/subarrays-with-k-different-integers",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Rolling metrics, session windows, anomaly detection, rate limiting",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Sliding Window",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/sliding-window-introduction",
+      "sourcePatternGroup": "Dynamic Size",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/sliding-window-introduction"
+    }
+  ]
+}

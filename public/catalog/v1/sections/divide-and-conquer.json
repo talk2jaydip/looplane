@@ -1,0 +1,173 @@
+{
+  "section": {
+    "id": "divide-and-conquer",
+    "title": "Divide and Conquer",
+    "problemCount": 4,
+    "groupCount": 1,
+    "easyCount": 1,
+    "mediumCount": 3,
+    "hardCount": 0,
+    "file": "sections/divide-and-conquer.json"
+  },
+  "groups": [
+    {
+      "id": "divide-and-conquer--core-divide-and-conquer",
+      "title": "Core Divide and Conquer",
+      "sectionId": "divide-and-conquer",
+      "sectionTitle": "Divide and Conquer",
+      "problemCount": 4,
+      "easyCount": 1,
+      "mediumCount": 3,
+      "hardCount": 0
+    }
+  ],
+  "problems": [
+    {
+      "id": "longest-nice-substring",
+      "title": "Longest Nice Substring",
+      "slug": "longest-nice-substring",
+      "categoryId": "advanced-structures",
+      "primaryPattern": "core-divide-and-conquer",
+      "difficulty": "easy",
+      "level": "level-1-easy-core",
+      "interviewValue": 6,
+      "prerequisites": [],
+      "visualizerType": "array-window",
+      "tags": [
+        "core-divide-and-conquer",
+        "divide-and-conquer",
+        "longest",
+        "nice",
+        "substring"
+      ],
+      "problemStatement": "Solve \"Longest Nice Substring\" using the best-fitting core divide and conquer approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Longest Nice Substring\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Recursive decomposition, efficient merge/search strategies",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/longest-nice-substring",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Recursive decomposition, efficient merge/search strategies",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Divide and Conquer",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/divide-and-conquer-introduction",
+      "sourcePatternGroup": "Core Divide and Conquer",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/divide-and-conquer-introduction"
+    },
+    {
+      "id": "convert-sorted-list-to-binary-search-tree",
+      "title": "Convert Sorted List to Binary Search Tree",
+      "slug": "convert-sorted-list-to-binary-search-tree",
+      "categoryId": "advanced-structures",
+      "primaryPattern": "core-divide-and-conquer",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [],
+      "visualizerType": "array-window",
+      "tags": [
+        "core-divide-and-conquer",
+        "divide-and-conquer",
+        "convert",
+        "sorted",
+        "list",
+        "binary",
+        "search",
+        "tree"
+      ],
+      "problemStatement": "Solve \"Convert Sorted List to Binary Search Tree\" using the best-fitting core divide and conquer approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Convert Sorted List to Binary Search Tree\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Recursive decomposition, efficient merge/search strategies",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/convert-sorted-list-to-binary-search-tree",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Recursive decomposition, efficient merge/search strategies",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Divide and Conquer",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/divide-and-conquer-introduction",
+      "sourcePatternGroup": "Core Divide and Conquer",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/divide-and-conquer-introduction"
+    },
+    {
+      "id": "construct-quad-tree",
+      "title": "Construct Quad Tree",
+      "slug": "construct-quad-tree",
+      "categoryId": "advanced-structures",
+      "primaryPattern": "core-divide-and-conquer",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [],
+      "visualizerType": "array-window",
+      "tags": [
+        "core-divide-and-conquer",
+        "divide-and-conquer",
+        "construct",
+        "quad",
+        "tree"
+      ],
+      "problemStatement": "Solve \"Construct Quad Tree\" using the best-fitting core divide and conquer approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Construct Quad Tree\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Recursive decomposition, efficient merge/search strategies",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/construct-quad-tree",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Recursive decomposition, efficient merge/search strategies",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Divide and Conquer",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/divide-and-conquer-introduction",
+      "sourcePatternGroup": "Core Divide and Conquer",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/divide-and-conquer-introduction"
+    },
+    {
+      "id": "maximum-binary-tree",
+      "title": "Maximum Binary Tree",
+      "slug": "maximum-binary-tree",
+      "categoryId": "advanced-structures",
+      "primaryPattern": "core-divide-and-conquer",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [],
+      "visualizerType": "array-window",
+      "tags": [
+        "core-divide-and-conquer",
+        "divide-and-conquer",
+        "maximum",
+        "binary",
+        "tree"
+      ],
+      "problemStatement": "Solve \"Maximum Binary Tree\" using the best-fitting core divide and conquer approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Maximum Binary Tree\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Recursive decomposition, efficient merge/search strategies",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/maximum-binary-tree",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Recursive decomposition, efficient merge/search strategies",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Divide and Conquer",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/divide-and-conquer-introduction",
+      "sourcePatternGroup": "Core Divide and Conquer",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/divide-and-conquer-introduction"
+    }
+  ]
+}

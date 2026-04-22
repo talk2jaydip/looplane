@@ -1,0 +1,4118 @@
+{
+  "move-zeroes": {
+    "sectionId": "arrays",
+    "groupId": "arrays--array-manipulation",
+    "title": "Move Zeroes",
+    "difficulty": "easy",
+    "categoryId": "arrays-strings"
+  },
+  "remove-element": {
+    "sectionId": "arrays",
+    "groupId": "arrays--array-manipulation",
+    "title": "Remove Element",
+    "difficulty": "easy",
+    "categoryId": "arrays-strings"
+  },
+  "shuffle-the-array": {
+    "sectionId": "arrays",
+    "groupId": "arrays--array-manipulation",
+    "title": "Shuffle the Array",
+    "difficulty": "easy",
+    "categoryId": "arrays-strings"
+  },
+  "remove-duplicates-from-sorted-array": {
+    "sectionId": "arrays",
+    "groupId": "arrays--array-manipulation",
+    "title": "Remove Duplicates from Sorted Array",
+    "difficulty": "easy",
+    "categoryId": "arrays-strings"
+  },
+  "remove-duplicates-from-sorted-array-ii": {
+    "sectionId": "arrays",
+    "groupId": "arrays--array-manipulation",
+    "title": "Remove Duplicates from Sorted Array II",
+    "difficulty": "medium",
+    "categoryId": "arrays-strings"
+  },
+  "rotate-array": {
+    "sectionId": "arrays",
+    "groupId": "arrays--array-manipulation",
+    "title": "Rotate Array",
+    "difficulty": "medium",
+    "categoryId": "arrays-strings"
+  },
+  "max-consecutive-ones": {
+    "sectionId": "arrays",
+    "groupId": "arrays--finding-counting",
+    "title": "Max Consecutive Ones",
+    "difficulty": "easy",
+    "categoryId": "arrays-strings"
+  },
+  "third-maximum-number": {
+    "sectionId": "arrays",
+    "groupId": "arrays--finding-counting",
+    "title": "Third Maximum Number",
+    "difficulty": "easy",
+    "categoryId": "arrays-strings"
+  },
+  "missing-ranges": {
+    "sectionId": "arrays",
+    "groupId": "arrays--finding-counting",
+    "title": "Missing Ranges",
+    "difficulty": "easy",
+    "categoryId": "arrays-strings"
+  },
+  "majority-element": {
+    "sectionId": "arrays",
+    "groupId": "arrays--finding-counting",
+    "title": "Majority Element",
+    "difficulty": "easy",
+    "categoryId": "arrays-strings"
+  },
+  "majority-element-ii": {
+    "sectionId": "arrays",
+    "groupId": "arrays--finding-counting",
+    "title": "Majority Element II",
+    "difficulty": "medium",
+    "categoryId": "arrays-strings"
+  },
+  "best-time-to-buy-and-sell-stock": {
+    "sectionId": "arrays",
+    "groupId": "arrays--stock-problems",
+    "title": "Best Time to Buy and Sell Stock",
+    "difficulty": "easy",
+    "categoryId": "arrays-strings"
+  },
+  "best-time-to-buy-and-sell-stock-ii": {
+    "sectionId": "arrays",
+    "groupId": "arrays--stock-problems",
+    "title": "Best Time to Buy and Sell Stock II",
+    "difficulty": "medium",
+    "categoryId": "arrays-strings"
+  },
+  "number-of-zero-filled-subarrays": {
+    "sectionId": "arrays",
+    "groupId": "arrays--subarrays-subsequences",
+    "title": "Number of Zero-Filled Subarrays",
+    "difficulty": "medium",
+    "categoryId": "arrays-strings"
+  },
+  "increasing-triplet-subsequence": {
+    "sectionId": "arrays",
+    "groupId": "arrays--subarrays-subsequences",
+    "title": "Increasing Triplet Subsequence",
+    "difficulty": "medium",
+    "categoryId": "arrays-strings"
+  },
+  "product-of-array-except-self": {
+    "sectionId": "arrays",
+    "groupId": "arrays--advanced-techniques",
+    "title": "Product of Array Except Self",
+    "difficulty": "medium",
+    "categoryId": "arrays-strings"
+  },
+  "next-permutation": {
+    "sectionId": "arrays",
+    "groupId": "arrays--advanced-techniques",
+    "title": "Next Permutation",
+    "difficulty": "medium",
+    "categoryId": "arrays-strings"
+  },
+  "first-missing-positive": {
+    "sectionId": "arrays",
+    "groupId": "arrays--advanced-techniques",
+    "title": "First Missing Positive",
+    "difficulty": "hard",
+    "categoryId": "arrays-strings"
+  },
+  "reverse-string": {
+    "sectionId": "strings",
+    "groupId": "strings--string-basics",
+    "title": "Reverse String",
+    "difficulty": "easy",
+    "categoryId": "arrays-strings"
+  },
+  "length-of-last-word": {
+    "sectionId": "strings",
+    "groupId": "strings--string-basics",
+    "title": "Length of Last Word",
+    "difficulty": "easy",
+    "categoryId": "arrays-strings"
+  },
+  "find-the-index-of-the-first-occurrence-in-a-string": {
+    "sectionId": "strings",
+    "groupId": "strings--string-basics",
+    "title": "Find the Index of the First Occurrence in a String",
+    "difficulty": "easy",
+    "categoryId": "arrays-strings"
+  },
+  "valid-palindrome": {
+    "sectionId": "strings",
+    "groupId": "strings--palindromes",
+    "title": "Valid Palindrome",
+    "difficulty": "easy",
+    "categoryId": "arrays-strings"
+  },
+  "valid-palindrome-ii": {
+    "sectionId": "strings",
+    "groupId": "strings--palindromes",
+    "title": "Valid Palindrome II",
+    "difficulty": "easy",
+    "categoryId": "arrays-strings"
+  },
+  "longest-palindrome": {
+    "sectionId": "strings",
+    "groupId": "strings--palindromes",
+    "title": "Longest Palindrome",
+    "difficulty": "easy",
+    "categoryId": "arrays-strings"
+  },
+  "valid-anagram": {
+    "sectionId": "strings",
+    "groupId": "strings--anagrams-patterns",
+    "title": "Valid Anagram",
+    "difficulty": "easy",
+    "categoryId": "arrays-strings"
+  },
+  "rotate-string": {
+    "sectionId": "strings",
+    "groupId": "strings--anagrams-patterns",
+    "title": "Rotate String",
+    "difficulty": "easy",
+    "categoryId": "arrays-strings"
+  },
+  "is-subsequence": {
+    "sectionId": "strings",
+    "groupId": "strings--anagrams-patterns",
+    "title": "Is Subsequence",
+    "difficulty": "easy",
+    "categoryId": "arrays-strings"
+  },
+  "longest-common-prefix": {
+    "sectionId": "strings",
+    "groupId": "strings--anagrams-patterns",
+    "title": "Longest Common Prefix",
+    "difficulty": "easy",
+    "categoryId": "arrays-strings"
+  },
+  "zigzag-conversion": {
+    "sectionId": "strings",
+    "groupId": "strings--string-transformations",
+    "title": "Zigzag Conversion",
+    "difficulty": "medium",
+    "categoryId": "arrays-strings"
+  },
+  "reverse-words-in-a-string": {
+    "sectionId": "strings",
+    "groupId": "strings--string-transformations",
+    "title": "Reverse Words in a String",
+    "difficulty": "medium",
+    "categoryId": "arrays-strings"
+  },
+  "one-edit-distance": {
+    "sectionId": "strings",
+    "groupId": "strings--string-transformations",
+    "title": "One Edit Distance",
+    "difficulty": "medium",
+    "categoryId": "arrays-strings"
+  },
+  "count-and-say": {
+    "sectionId": "strings",
+    "groupId": "strings--string-transformations",
+    "title": "Count and Say",
+    "difficulty": "medium",
+    "categoryId": "arrays-strings"
+  },
+  "determine-if-two-strings-are-close": {
+    "sectionId": "strings",
+    "groupId": "strings--string-transformations",
+    "title": "Determine if Two Strings Are Close",
+    "difficulty": "medium",
+    "categoryId": "arrays-strings"
+  },
+  "add-bold-tag-in-string": {
+    "sectionId": "strings",
+    "groupId": "strings--string-transformations",
+    "title": "Add Bold Tag in String",
+    "difficulty": "medium",
+    "categoryId": "arrays-strings"
+  },
+  "guess-the-word": {
+    "sectionId": "strings",
+    "groupId": "strings--hard-string-problems",
+    "title": "Guess the Word",
+    "difficulty": "hard",
+    "categoryId": "arrays-strings"
+  },
+  "text-justification": {
+    "sectionId": "strings",
+    "groupId": "strings--hard-string-problems",
+    "title": "Text Justification",
+    "difficulty": "hard",
+    "categoryId": "arrays-strings"
+  },
+  "single-number": {
+    "sectionId": "bit-manipulation",
+    "groupId": "bit-manipulation--xor-tricks",
+    "title": "Single Number",
+    "difficulty": "easy",
+    "categoryId": "advanced-structures"
+  },
+  "missing-number": {
+    "sectionId": "bit-manipulation",
+    "groupId": "bit-manipulation--xor-tricks",
+    "title": "Missing Number",
+    "difficulty": "easy",
+    "categoryId": "advanced-structures"
+  },
+  "set-mismatch": {
+    "sectionId": "bit-manipulation",
+    "groupId": "bit-manipulation--xor-tricks",
+    "title": "Set Mismatch",
+    "difficulty": "easy",
+    "categoryId": "advanced-structures"
+  },
+  "single-number-ii": {
+    "sectionId": "bit-manipulation",
+    "groupId": "bit-manipulation--xor-tricks",
+    "title": "Single Number II",
+    "difficulty": "medium",
+    "categoryId": "advanced-structures"
+  },
+  "single-number-iii": {
+    "sectionId": "bit-manipulation",
+    "groupId": "bit-manipulation--xor-tricks",
+    "title": "Single Number III",
+    "difficulty": "medium",
+    "categoryId": "advanced-structures"
+  },
+  "number-of-1-bits": {
+    "sectionId": "bit-manipulation",
+    "groupId": "bit-manipulation--bit-counting",
+    "title": "Number of 1 Bits",
+    "difficulty": "easy",
+    "categoryId": "advanced-structures"
+  },
+  "counting-bits": {
+    "sectionId": "bit-manipulation",
+    "groupId": "bit-manipulation--bit-counting",
+    "title": "Counting Bits",
+    "difficulty": "easy",
+    "categoryId": "advanced-structures"
+  },
+  "hamming-distance": {
+    "sectionId": "bit-manipulation",
+    "groupId": "bit-manipulation--bit-counting",
+    "title": "Hamming Distance",
+    "difficulty": "easy",
+    "categoryId": "advanced-structures"
+  },
+  "power-of-two": {
+    "sectionId": "bit-manipulation",
+    "groupId": "bit-manipulation--bit-masking",
+    "title": "Power of Two",
+    "difficulty": "easy",
+    "categoryId": "advanced-structures"
+  },
+  "reverse-bits": {
+    "sectionId": "bit-manipulation",
+    "groupId": "bit-manipulation--bit-masking",
+    "title": "Reverse Bits",
+    "difficulty": "easy",
+    "categoryId": "advanced-structures"
+  },
+  "bitwise-and-of-numbers-range": {
+    "sectionId": "bit-manipulation",
+    "groupId": "bit-manipulation--bit-masking",
+    "title": "Bitwise AND of Numbers Range",
+    "difficulty": "medium",
+    "categoryId": "advanced-structures"
+  },
+  "sum-of-two-integers": {
+    "sectionId": "bit-manipulation",
+    "groupId": "bit-manipulation--bit-masking",
+    "title": "Sum of Two Integers",
+    "difficulty": "medium",
+    "categoryId": "advanced-structures"
+  },
+  "design-hashmap": {
+    "sectionId": "hash-tables",
+    "groupId": "hash-tables--frequency-counting",
+    "title": "Design HashMap",
+    "difficulty": "easy",
+    "categoryId": "hashing"
+  },
+  "maximum-number-of-balloons": {
+    "sectionId": "hash-tables",
+    "groupId": "hash-tables--frequency-counting",
+    "title": "Maximum Number of Balloons",
+    "difficulty": "easy",
+    "categoryId": "hashing"
+  },
+  "number-of-good-pairs": {
+    "sectionId": "hash-tables",
+    "groupId": "hash-tables--frequency-counting",
+    "title": "Number of Good Pairs",
+    "difficulty": "easy",
+    "categoryId": "hashing"
+  },
+  "ransom-note": {
+    "sectionId": "hash-tables",
+    "groupId": "hash-tables--frequency-counting",
+    "title": "Ransom Note",
+    "difficulty": "easy",
+    "categoryId": "hashing"
+  },
+  "first-unique-character-in-a-string": {
+    "sectionId": "hash-tables",
+    "groupId": "hash-tables--frequency-counting",
+    "title": "First Unique Character in a String",
+    "difficulty": "easy",
+    "categoryId": "hashing"
+  },
+  "find-all-numbers-disappeared-in-an-array": {
+    "sectionId": "hash-tables",
+    "groupId": "hash-tables--frequency-counting",
+    "title": "Find All Numbers Disappeared in an Array",
+    "difficulty": "easy",
+    "categoryId": "hashing"
+  },
+  "contains-duplicate": {
+    "sectionId": "hash-tables",
+    "groupId": "hash-tables--duplicate-detection",
+    "title": "Contains Duplicate",
+    "difficulty": "easy",
+    "categoryId": "hashing"
+  },
+  "contains-duplicate-ii": {
+    "sectionId": "hash-tables",
+    "groupId": "hash-tables--duplicate-detection",
+    "title": "Contains Duplicate II",
+    "difficulty": "easy",
+    "categoryId": "hashing"
+  },
+  "intersection-of-two-arrays-ii": {
+    "sectionId": "hash-tables",
+    "groupId": "hash-tables--duplicate-detection",
+    "title": "Intersection of Two Arrays II",
+    "difficulty": "easy",
+    "categoryId": "hashing"
+  },
+  "isomorphic-strings": {
+    "sectionId": "hash-tables",
+    "groupId": "hash-tables--pattern-matching",
+    "title": "Isomorphic Strings",
+    "difficulty": "easy",
+    "categoryId": "hashing"
+  },
+  "word-pattern": {
+    "sectionId": "hash-tables",
+    "groupId": "hash-tables--pattern-matching",
+    "title": "Word Pattern",
+    "difficulty": "easy",
+    "categoryId": "hashing"
+  },
+  "group-anagrams": {
+    "sectionId": "hash-tables",
+    "groupId": "hash-tables--pattern-matching",
+    "title": "Group Anagrams",
+    "difficulty": "medium",
+    "categoryId": "hashing"
+  },
+  "group-shifted-strings": {
+    "sectionId": "hash-tables",
+    "groupId": "hash-tables--pattern-matching",
+    "title": "Group Shifted Strings",
+    "difficulty": "medium",
+    "categoryId": "hashing"
+  },
+  "encode-and-decode-tinyurl": {
+    "sectionId": "hash-tables",
+    "groupId": "hash-tables--advanced-hashing",
+    "title": "Encode and Decode TinyURL",
+    "difficulty": "medium",
+    "categoryId": "hashing"
+  },
+  "reorganize-string": {
+    "sectionId": "hash-tables",
+    "groupId": "hash-tables--advanced-hashing",
+    "title": "Reorganize String",
+    "difficulty": "medium",
+    "categoryId": "hashing"
+  },
+  "longest-consecutive-sequence": {
+    "sectionId": "hash-tables",
+    "groupId": "hash-tables--advanced-hashing",
+    "title": "Longest Consecutive Sequence",
+    "difficulty": "medium",
+    "categoryId": "hashing"
+  },
+  "number-of-matching-subsequences": {
+    "sectionId": "hash-tables",
+    "groupId": "hash-tables--advanced-hashing",
+    "title": "Number of Matching Subsequences",
+    "difficulty": "medium",
+    "categoryId": "hashing"
+  },
+  "number-of-good-ways-to-split-a-string": {
+    "sectionId": "hash-tables",
+    "groupId": "hash-tables--advanced-hashing",
+    "title": "Number of Good Ways to Split a String",
+    "difficulty": "medium",
+    "categoryId": "hashing"
+  },
+  "split-array-into-consecutive-subsequences": {
+    "sectionId": "hash-tables",
+    "groupId": "hash-tables--advanced-hashing",
+    "title": "Split Array into Consecutive Subsequences",
+    "difficulty": "medium",
+    "categoryId": "hashing"
+  },
+  "minimum-deletions-to-make-character-frequencies-unique": {
+    "sectionId": "hash-tables",
+    "groupId": "hash-tables--advanced-hashing",
+    "title": "Minimum Deletions to Make Character Frequencies Unique",
+    "difficulty": "medium",
+    "categoryId": "hashing"
+  },
+  "squares-of-a-sorted-array": {
+    "sectionId": "two-pointers",
+    "groupId": "two-pointers--opposite-direction",
+    "title": "Squares of a Sorted Array",
+    "difficulty": "easy",
+    "categoryId": "two-pointers-window"
+  },
+  "merge-strings-alternately": {
+    "sectionId": "two-pointers",
+    "groupId": "two-pointers--opposite-direction",
+    "title": "Merge Strings Alternately",
+    "difficulty": "easy",
+    "categoryId": "two-pointers-window"
+  },
+  "valid-word-abbreviation": {
+    "sectionId": "two-pointers",
+    "groupId": "two-pointers--opposite-direction",
+    "title": "Valid Word Abbreviation",
+    "difficulty": "easy",
+    "categoryId": "two-pointers-window"
+  },
+  "two-sum": {
+    "sectionId": "two-pointers",
+    "groupId": "two-pointers--opposite-direction",
+    "title": "Two Sum",
+    "difficulty": "easy",
+    "categoryId": "two-pointers-window"
+  },
+  "two-sum-ii-input-array-is-sorted": {
+    "sectionId": "two-pointers",
+    "groupId": "two-pointers--opposite-direction",
+    "title": "Two Sum II - Input Array Is Sorted",
+    "difficulty": "medium",
+    "categoryId": "two-pointers-window"
+  },
+  "container-with-most-water": {
+    "sectionId": "two-pointers",
+    "groupId": "two-pointers--opposite-direction",
+    "title": "Container With Most Water",
+    "difficulty": "medium",
+    "categoryId": "two-pointers-window"
+  },
+  "3Sum": {
+    "sectionId": "two-pointers",
+    "groupId": "two-pointers--opposite-direction",
+    "title": "3Sum",
+    "difficulty": "medium",
+    "categoryId": "two-pointers-window"
+  },
+  "4Sum": {
+    "sectionId": "two-pointers",
+    "groupId": "two-pointers--opposite-direction",
+    "title": "4Sum",
+    "difficulty": "medium",
+    "categoryId": "two-pointers-window"
+  },
+  "trapping-rain-water": {
+    "sectionId": "two-pointers",
+    "groupId": "two-pointers--opposite-direction",
+    "title": "Trapping Rain Water",
+    "difficulty": "hard",
+    "categoryId": "two-pointers-window"
+  },
+  "count-subarrays-with-fixed-bounds": {
+    "sectionId": "two-pointers",
+    "groupId": "two-pointers--opposite-direction",
+    "title": "Count Subarrays With Fixed Bounds",
+    "difficulty": "hard",
+    "categoryId": "two-pointers-window"
+  },
+  "merge-sorted-array": {
+    "sectionId": "two-pointers",
+    "groupId": "two-pointers--same-direction",
+    "title": "Merge Sorted Array",
+    "difficulty": "easy",
+    "categoryId": "two-pointers-window"
+  },
+  "backspace-string-compare": {
+    "sectionId": "two-pointers",
+    "groupId": "two-pointers--same-direction",
+    "title": "Backspace String Compare",
+    "difficulty": "easy",
+    "categoryId": "two-pointers-window"
+  },
+  "count-binary-substrings": {
+    "sectionId": "two-pointers",
+    "groupId": "two-pointers--same-direction",
+    "title": "Count Binary Substrings",
+    "difficulty": "easy",
+    "categoryId": "two-pointers-window"
+  },
+  "string-compression": {
+    "sectionId": "two-pointers",
+    "groupId": "two-pointers--same-direction",
+    "title": "String Compression",
+    "difficulty": "medium",
+    "categoryId": "two-pointers-window"
+  },
+  "boats-to-save-people": {
+    "sectionId": "two-pointers",
+    "groupId": "two-pointers--same-direction",
+    "title": "Boats to Save People",
+    "difficulty": "medium",
+    "categoryId": "two-pointers-window"
+  },
+  "longest-palindromic-substring": {
+    "sectionId": "two-pointers",
+    "groupId": "two-pointers--same-direction",
+    "title": "Longest Palindromic Substring",
+    "difficulty": "medium",
+    "categoryId": "two-pointers-window"
+  },
+  "range-sum-query-immutable": {
+    "sectionId": "prefix-sum",
+    "groupId": "prefix-sum--basic-prefix-sum",
+    "title": "Range Sum Query - Immutable",
+    "difficulty": "easy",
+    "categoryId": "arrays-strings"
+  },
+  "running-sum-of-1d-array": {
+    "sectionId": "prefix-sum",
+    "groupId": "prefix-sum--basic-prefix-sum",
+    "title": "Running Sum of 1d Array",
+    "difficulty": "easy",
+    "categoryId": "arrays-strings"
+  },
+  "find-pivot-index": {
+    "sectionId": "prefix-sum",
+    "groupId": "prefix-sum--basic-prefix-sum",
+    "title": "Find Pivot Index",
+    "difficulty": "easy",
+    "categoryId": "arrays-strings"
+  },
+  "maximum-population-year": {
+    "sectionId": "prefix-sum",
+    "groupId": "prefix-sum--basic-prefix-sum",
+    "title": "Maximum Population Year",
+    "difficulty": "easy",
+    "categoryId": "arrays-strings"
+  },
+  "subarray-sum-equals-k": {
+    "sectionId": "prefix-sum",
+    "groupId": "prefix-sum--prefix-sum-hash-map",
+    "title": "Subarray Sum Equals K",
+    "difficulty": "medium",
+    "categoryId": "arrays-strings"
+  },
+  "subarray-sums-divisible-by-k": {
+    "sectionId": "prefix-sum",
+    "groupId": "prefix-sum--prefix-sum-hash-map",
+    "title": "Subarray Sums Divisible by K",
+    "difficulty": "medium",
+    "categoryId": "arrays-strings"
+  },
+  "continuous-subarray-sum": {
+    "sectionId": "prefix-sum",
+    "groupId": "prefix-sum--prefix-sum-hash-map",
+    "title": "Continuous Subarray Sum",
+    "difficulty": "medium",
+    "categoryId": "arrays-strings"
+  },
+  "contiguous-array": {
+    "sectionId": "prefix-sum",
+    "groupId": "prefix-sum--prefix-sum-hash-map",
+    "title": "Contiguous Array",
+    "difficulty": "medium",
+    "categoryId": "arrays-strings"
+  },
+  "range-addition": {
+    "sectionId": "prefix-sum",
+    "groupId": "prefix-sum--2d-prefix-sum",
+    "title": "Range Addition",
+    "difficulty": "medium",
+    "categoryId": "arrays-strings"
+  },
+  "range-sum-query-2d-immutable": {
+    "sectionId": "prefix-sum",
+    "groupId": "prefix-sum--2d-prefix-sum",
+    "title": "Range Sum Query 2D - Immutable",
+    "difficulty": "medium",
+    "categoryId": "arrays-strings"
+  },
+  "increment-submatrices-by-one": {
+    "sectionId": "prefix-sum",
+    "groupId": "prefix-sum--2d-prefix-sum",
+    "title": "Increment Submatrices by One",
+    "difficulty": "medium",
+    "categoryId": "arrays-strings"
+  },
+  "matrix-block-sum": {
+    "sectionId": "prefix-sum",
+    "groupId": "prefix-sum--2d-prefix-sum",
+    "title": "Matrix Block Sum",
+    "difficulty": "medium",
+    "categoryId": "arrays-strings"
+  },
+  "maximum-average-subarray-i": {
+    "sectionId": "sliding-window",
+    "groupId": "sliding-window--fixed-size",
+    "title": "Maximum Average Subarray I",
+    "difficulty": "easy",
+    "categoryId": "two-pointers-window"
+  },
+  "find-all-anagrams-in-a-string": {
+    "sectionId": "sliding-window",
+    "groupId": "sliding-window--fixed-size",
+    "title": "Find All Anagrams in a String",
+    "difficulty": "medium",
+    "categoryId": "two-pointers-window"
+  },
+  "permutation-in-string": {
+    "sectionId": "sliding-window",
+    "groupId": "sliding-window--fixed-size",
+    "title": "Permutation in String",
+    "difficulty": "medium",
+    "categoryId": "two-pointers-window"
+  },
+  "maximum-sum-of-distinct-subarrays-with-length-k": {
+    "sectionId": "sliding-window",
+    "groupId": "sliding-window--fixed-size",
+    "title": "Maximum Sum of Distinct Subarrays With Length K",
+    "difficulty": "medium",
+    "categoryId": "two-pointers-window"
+  },
+  "maximum-number-of-vowels-in-a-substring-of-given-length": {
+    "sectionId": "sliding-window",
+    "groupId": "sliding-window--fixed-size",
+    "title": "Maximum Number of Vowels in a Substring of Given Length",
+    "difficulty": "medium",
+    "categoryId": "two-pointers-window"
+  },
+  "substring-with-concatenation-of-all-words": {
+    "sectionId": "sliding-window",
+    "groupId": "sliding-window--fixed-size",
+    "title": "Substring with Concatenation of All Words",
+    "difficulty": "hard",
+    "categoryId": "two-pointers-window"
+  },
+  "longest-substring-without-repeating-characters": {
+    "sectionId": "sliding-window",
+    "groupId": "sliding-window--dynamic-size",
+    "title": "Longest Substring Without Repeating Characters",
+    "difficulty": "medium",
+    "categoryId": "two-pointers-window"
+  },
+  "longest-repeating-character-replacement": {
+    "sectionId": "sliding-window",
+    "groupId": "sliding-window--dynamic-size",
+    "title": "Longest Repeating Character Replacement",
+    "difficulty": "medium",
+    "categoryId": "two-pointers-window"
+  },
+  "minimum-size-subarray-sum": {
+    "sectionId": "sliding-window",
+    "groupId": "sliding-window--dynamic-size",
+    "title": "Minimum Size Subarray Sum",
+    "difficulty": "medium",
+    "categoryId": "two-pointers-window"
+  },
+  "max-consecutive-ones-iii": {
+    "sectionId": "sliding-window",
+    "groupId": "sliding-window--dynamic-size",
+    "title": "Max Consecutive Ones III",
+    "difficulty": "medium",
+    "categoryId": "two-pointers-window"
+  },
+  "count-number-of-nice-subarrays": {
+    "sectionId": "sliding-window",
+    "groupId": "sliding-window--dynamic-size",
+    "title": "Count Number of Nice Subarrays",
+    "difficulty": "medium",
+    "categoryId": "two-pointers-window"
+  },
+  "fruit-into-baskets": {
+    "sectionId": "sliding-window",
+    "groupId": "sliding-window--dynamic-size",
+    "title": "Fruit Into Baskets",
+    "difficulty": "medium",
+    "categoryId": "two-pointers-window"
+  },
+  "maximum-points-you-can-obtain-from-cards": {
+    "sectionId": "sliding-window",
+    "groupId": "sliding-window--dynamic-size",
+    "title": "Maximum Points You Can Obtain from Cards",
+    "difficulty": "medium",
+    "categoryId": "two-pointers-window"
+  },
+  "subarray-product-less-than-k": {
+    "sectionId": "sliding-window",
+    "groupId": "sliding-window--dynamic-size",
+    "title": "Subarray Product Less Than K",
+    "difficulty": "medium",
+    "categoryId": "two-pointers-window"
+  },
+  "frequency-of-the-most-frequent-element": {
+    "sectionId": "sliding-window",
+    "groupId": "sliding-window--dynamic-size",
+    "title": "Frequency of the Most Frequent Element",
+    "difficulty": "medium",
+    "categoryId": "two-pointers-window"
+  },
+  "longest-substring-with-at-most-two-distinct-characters": {
+    "sectionId": "sliding-window",
+    "groupId": "sliding-window--dynamic-size",
+    "title": "Longest Substring with At Most Two Distinct Characters",
+    "difficulty": "medium",
+    "categoryId": "two-pointers-window"
+  },
+  "longest-substring-with-at-most-k-distinct-characters": {
+    "sectionId": "sliding-window",
+    "groupId": "sliding-window--dynamic-size",
+    "title": "Longest Substring with At Most K Distinct Characters",
+    "difficulty": "medium",
+    "categoryId": "two-pointers-window"
+  },
+  "longest-substring-with-at-least-k-repeating-characters": {
+    "sectionId": "sliding-window",
+    "groupId": "sliding-window--dynamic-size",
+    "title": "Longest Substring with At Least K Repeating Characters",
+    "difficulty": "medium",
+    "categoryId": "two-pointers-window"
+  },
+  "minimum-window-substring": {
+    "sectionId": "sliding-window",
+    "groupId": "sliding-window--dynamic-size",
+    "title": "Minimum Window Substring",
+    "difficulty": "hard",
+    "categoryId": "two-pointers-window"
+  },
+  "minimum-window-subsequence": {
+    "sectionId": "sliding-window",
+    "groupId": "sliding-window--dynamic-size",
+    "title": "Minimum Window Subsequence",
+    "difficulty": "hard",
+    "categoryId": "two-pointers-window"
+  },
+  "subarrays-with-k-different-integers": {
+    "sectionId": "sliding-window",
+    "groupId": "sliding-window--dynamic-size",
+    "title": "Subarrays with K Different Integers",
+    "difficulty": "hard",
+    "categoryId": "two-pointers-window"
+  },
+  "maximum-subarray": {
+    "sectionId": "kadane-s-algorithm",
+    "groupId": "kadane-s-algorithm--classic-kadane",
+    "title": "Maximum Subarray",
+    "difficulty": "medium",
+    "categoryId": "arrays-strings"
+  },
+  "best-sightseeing-pair": {
+    "sectionId": "kadane-s-algorithm",
+    "groupId": "kadane-s-algorithm--classic-kadane",
+    "title": "Best Sightseeing Pair",
+    "difficulty": "medium",
+    "categoryId": "arrays-strings"
+  },
+  "maximum-sum-circular-subarray": {
+    "sectionId": "kadane-s-algorithm",
+    "groupId": "kadane-s-algorithm--kadane-variants",
+    "title": "Maximum Sum Circular Subarray",
+    "difficulty": "medium",
+    "categoryId": "arrays-strings"
+  },
+  "maximum-product-subarray": {
+    "sectionId": "kadane-s-algorithm",
+    "groupId": "kadane-s-algorithm--kadane-variants",
+    "title": "Maximum Product Subarray",
+    "difficulty": "medium",
+    "categoryId": "arrays-strings"
+  },
+  "longest-turbulent-subarray": {
+    "sectionId": "kadane-s-algorithm",
+    "groupId": "kadane-s-algorithm--kadane-variants",
+    "title": "Longest Turbulent Subarray",
+    "difficulty": "medium",
+    "categoryId": "arrays-strings"
+  },
+  "maximum-subarray-sum-with-one-deletion": {
+    "sectionId": "kadane-s-algorithm",
+    "groupId": "kadane-s-algorithm--kadane-with-constraints",
+    "title": "Maximum Subarray Sum with One Deletion",
+    "difficulty": "medium",
+    "categoryId": "arrays-strings"
+  },
+  "maximum-absolute-sum-of-any-subarray": {
+    "sectionId": "kadane-s-algorithm",
+    "groupId": "kadane-s-algorithm--kadane-with-constraints",
+    "title": "Maximum Absolute Sum of Any Subarray",
+    "difficulty": "medium",
+    "categoryId": "arrays-strings"
+  },
+  "spiral-matrix": {
+    "sectionId": "matrix",
+    "groupId": "matrix--matrix-traversal",
+    "title": "Spiral Matrix",
+    "difficulty": "medium",
+    "categoryId": "arrays-strings"
+  },
+  "spiral-matrix-ii": {
+    "sectionId": "matrix",
+    "groupId": "matrix--matrix-traversal",
+    "title": "Spiral Matrix II",
+    "difficulty": "medium",
+    "categoryId": "arrays-strings"
+  },
+  "diagonal-traverse": {
+    "sectionId": "matrix",
+    "groupId": "matrix--matrix-traversal",
+    "title": "Diagonal Traverse",
+    "difficulty": "medium",
+    "categoryId": "arrays-strings"
+  },
+  "valid-sudoku": {
+    "sectionId": "matrix",
+    "groupId": "matrix--matrix-traversal",
+    "title": "Valid Sudoku",
+    "difficulty": "medium",
+    "categoryId": "arrays-strings"
+  },
+  "transpose-matrix": {
+    "sectionId": "matrix",
+    "groupId": "matrix--matrix-transformation",
+    "title": "Transpose Matrix",
+    "difficulty": "easy",
+    "categoryId": "arrays-strings"
+  },
+  "rotate-image": {
+    "sectionId": "matrix",
+    "groupId": "matrix--matrix-transformation",
+    "title": "Rotate Image",
+    "difficulty": "medium",
+    "categoryId": "arrays-strings"
+  },
+  "set-matrix-zeroes": {
+    "sectionId": "matrix",
+    "groupId": "matrix--matrix-transformation",
+    "title": "Set Matrix Zeroes",
+    "difficulty": "medium",
+    "categoryId": "arrays-strings"
+  },
+  "candy-crush": {
+    "sectionId": "matrix",
+    "groupId": "matrix--matrix-transformation",
+    "title": "Candy Crush",
+    "difficulty": "medium",
+    "categoryId": "arrays-strings"
+  },
+  "game-of-life": {
+    "sectionId": "matrix",
+    "groupId": "matrix--matrix-transformation",
+    "title": "Game of Life",
+    "difficulty": "medium",
+    "categoryId": "arrays-strings"
+  },
+  "intersection-of-two-linked-lists": {
+    "sectionId": "linked-list",
+    "groupId": "linked-list--core-linked-list",
+    "title": "Intersection of Two Linked Lists",
+    "difficulty": "easy",
+    "categoryId": "linked-list"
+  },
+  "remove-duplicates-from-sorted-list": {
+    "sectionId": "linked-list",
+    "groupId": "linked-list--core-linked-list",
+    "title": "Remove Duplicates from Sorted List",
+    "difficulty": "easy",
+    "categoryId": "linked-list"
+  },
+  "design-linked-list": {
+    "sectionId": "linked-list",
+    "groupId": "linked-list--core-linked-list",
+    "title": "Design Linked List",
+    "difficulty": "medium",
+    "categoryId": "linked-list"
+  },
+  "remove-nth-node-from-end-of-list": {
+    "sectionId": "linked-list",
+    "groupId": "linked-list--core-linked-list",
+    "title": "Remove Nth Node From End of List",
+    "difficulty": "medium",
+    "categoryId": "linked-list"
+  },
+  "remove-duplicates-from-sorted-list-ii": {
+    "sectionId": "linked-list",
+    "groupId": "linked-list--core-linked-list",
+    "title": "Remove Duplicates from Sorted List II",
+    "difficulty": "medium",
+    "categoryId": "linked-list"
+  },
+  "swap-nodes-in-pairs": {
+    "sectionId": "linked-list",
+    "groupId": "linked-list--core-linked-list",
+    "title": "Swap Nodes in Pairs",
+    "difficulty": "medium",
+    "categoryId": "linked-list"
+  },
+  "copy-list-with-random-pointer": {
+    "sectionId": "linked-list",
+    "groupId": "linked-list--core-linked-list",
+    "title": "Copy List with Random Pointer",
+    "difficulty": "medium",
+    "categoryId": "linked-list"
+  },
+  "partition-list": {
+    "sectionId": "linked-list",
+    "groupId": "linked-list--core-linked-list",
+    "title": "Partition List",
+    "difficulty": "medium",
+    "categoryId": "linked-list"
+  },
+  "rotate-list": {
+    "sectionId": "linked-list",
+    "groupId": "linked-list--core-linked-list",
+    "title": "Rotate List",
+    "difficulty": "medium",
+    "categoryId": "linked-list"
+  },
+  "add-two-numbers": {
+    "sectionId": "linked-list",
+    "groupId": "linked-list--core-linked-list",
+    "title": "Add Two Numbers",
+    "difficulty": "medium",
+    "categoryId": "linked-list"
+  },
+  "flatten-a-multilevel-doubly-linked-list": {
+    "sectionId": "linked-list",
+    "groupId": "linked-list--core-linked-list",
+    "title": "Flatten a Multilevel Doubly Linked List",
+    "difficulty": "medium",
+    "categoryId": "linked-list"
+  },
+  "delete-the-middle-node-of-a-linked-list": {
+    "sectionId": "linked-list",
+    "groupId": "linked-list--core-linked-list",
+    "title": "Delete the Middle Node of a Linked List",
+    "difficulty": "medium",
+    "categoryId": "linked-list"
+  },
+  "odd-even-linked-list": {
+    "sectionId": "linked-list",
+    "groupId": "linked-list--core-linked-list",
+    "title": "Odd Even Linked List",
+    "difficulty": "medium",
+    "categoryId": "linked-list"
+  },
+  "reorder-list": {
+    "sectionId": "linked-list",
+    "groupId": "linked-list--core-linked-list",
+    "title": "Reorder List",
+    "difficulty": "medium",
+    "categoryId": "linked-list"
+  },
+  "add-two-numbers-ii": {
+    "sectionId": "linked-list",
+    "groupId": "linked-list--core-linked-list",
+    "title": "Add Two Numbers II",
+    "difficulty": "medium",
+    "categoryId": "linked-list"
+  },
+  "delete-node-in-a-linked-list": {
+    "sectionId": "linked-list",
+    "groupId": "linked-list--core-linked-list",
+    "title": "Delete Node in a Linked List",
+    "difficulty": "medium",
+    "categoryId": "linked-list"
+  },
+  "insert-into-a-sorted-circular-linked-list": {
+    "sectionId": "linked-list",
+    "groupId": "linked-list--core-linked-list",
+    "title": "Insert into a Sorted Circular Linked List",
+    "difficulty": "medium",
+    "categoryId": "linked-list"
+  },
+  "merge-in-between-linked-lists": {
+    "sectionId": "linked-list",
+    "groupId": "linked-list--core-linked-list",
+    "title": "Merge In Between Linked Lists",
+    "difficulty": "medium",
+    "categoryId": "linked-list"
+  },
+  "palindrome-linked-list": {
+    "sectionId": "linked-list",
+    "groupId": "linked-list--in-place-reversal",
+    "title": "Palindrome Linked List",
+    "difficulty": "easy",
+    "categoryId": "linked-list"
+  },
+  "reverse-linked-list": {
+    "sectionId": "linked-list",
+    "groupId": "linked-list--in-place-reversal",
+    "title": "Reverse Linked List",
+    "difficulty": "easy",
+    "categoryId": "linked-list"
+  },
+  "reverse-linked-list-ii": {
+    "sectionId": "linked-list",
+    "groupId": "linked-list--in-place-reversal",
+    "title": "Reverse Linked List II",
+    "difficulty": "medium",
+    "categoryId": "linked-list"
+  },
+  "reverse-nodes-in-k-group": {
+    "sectionId": "linked-list",
+    "groupId": "linked-list--in-place-reversal",
+    "title": "Reverse Nodes in k-Group",
+    "difficulty": "hard",
+    "categoryId": "linked-list"
+  },
+  "middle-of-the-linked-list": {
+    "sectionId": "linked-list",
+    "groupId": "linked-list--fast-and-slow-pointers",
+    "title": "Middle of the Linked List",
+    "difficulty": "easy",
+    "categoryId": "linked-list"
+  },
+  "happy-number": {
+    "sectionId": "linked-list",
+    "groupId": "linked-list--fast-and-slow-pointers",
+    "title": "Happy Number",
+    "difficulty": "easy",
+    "categoryId": "linked-list"
+  },
+  "linked-list-cycle-ii": {
+    "sectionId": "linked-list",
+    "groupId": "linked-list--fast-and-slow-pointers",
+    "title": "Linked List Cycle II",
+    "difficulty": "medium",
+    "categoryId": "linked-list"
+  },
+  "valid-parentheses": {
+    "sectionId": "stacks",
+    "groupId": "stacks--core-stack",
+    "title": "Valid Parentheses",
+    "difficulty": "easy",
+    "categoryId": "stack-queue"
+  },
+  "remove-all-adjacent-duplicates-in-string": {
+    "sectionId": "stacks",
+    "groupId": "stacks--core-stack",
+    "title": "Remove All Adjacent Duplicates In String",
+    "difficulty": "easy",
+    "categoryId": "stack-queue"
+  },
+  "baseball-game": {
+    "sectionId": "stacks",
+    "groupId": "stacks--core-stack",
+    "title": "Baseball Game",
+    "difficulty": "easy",
+    "categoryId": "stack-queue"
+  },
+  "maximum-nesting-depth-of-the-parentheses": {
+    "sectionId": "stacks",
+    "groupId": "stacks--core-stack",
+    "title": "Maximum Nesting Depth of the Parentheses",
+    "difficulty": "easy",
+    "categoryId": "stack-queue"
+  },
+  "min-stack": {
+    "sectionId": "stacks",
+    "groupId": "stacks--core-stack",
+    "title": "Min Stack",
+    "difficulty": "medium",
+    "categoryId": "stack-queue"
+  },
+  "remove-duplicate-letters": {
+    "sectionId": "stacks",
+    "groupId": "stacks--core-stack",
+    "title": "Remove Duplicate Letters",
+    "difficulty": "medium",
+    "categoryId": "stack-queue"
+  },
+  "removing-stars-from-a-string": {
+    "sectionId": "stacks",
+    "groupId": "stacks--core-stack",
+    "title": "Removing Stars From a String",
+    "difficulty": "medium",
+    "categoryId": "stack-queue"
+  },
+  "evaluate-reverse-polish-notation": {
+    "sectionId": "stacks",
+    "groupId": "stacks--core-stack",
+    "title": "Evaluate Reverse Polish Notation",
+    "difficulty": "medium",
+    "categoryId": "stack-queue"
+  },
+  "basic-calculator-ii": {
+    "sectionId": "stacks",
+    "groupId": "stacks--core-stack",
+    "title": "Basic Calculator II",
+    "difficulty": "medium",
+    "categoryId": "stack-queue"
+  },
+  "asteroid-collision": {
+    "sectionId": "stacks",
+    "groupId": "stacks--core-stack",
+    "title": "Asteroid Collision",
+    "difficulty": "medium",
+    "categoryId": "stack-queue"
+  },
+  "car-fleet": {
+    "sectionId": "stacks",
+    "groupId": "stacks--core-stack",
+    "title": "Car Fleet",
+    "difficulty": "medium",
+    "categoryId": "stack-queue"
+  },
+  "valid-parenthesis-string": {
+    "sectionId": "stacks",
+    "groupId": "stacks--core-stack",
+    "title": "Valid Parenthesis String",
+    "difficulty": "medium",
+    "categoryId": "stack-queue"
+  },
+  "validate-stack-sequences": {
+    "sectionId": "stacks",
+    "groupId": "stacks--core-stack",
+    "title": "Validate Stack Sequences",
+    "difficulty": "medium",
+    "categoryId": "stack-queue"
+  },
+  "minimum-remove-to-make-valid-parentheses": {
+    "sectionId": "stacks",
+    "groupId": "stacks--core-stack",
+    "title": "Minimum Remove to Make Valid Parentheses",
+    "difficulty": "medium",
+    "categoryId": "stack-queue"
+  },
+  "simplify-path": {
+    "sectionId": "stacks",
+    "groupId": "stacks--core-stack",
+    "title": "Simplify Path",
+    "difficulty": "medium",
+    "categoryId": "stack-queue"
+  },
+  "exclusive-time-of-functions": {
+    "sectionId": "stacks",
+    "groupId": "stacks--core-stack",
+    "title": "Exclusive Time of Functions",
+    "difficulty": "medium",
+    "categoryId": "stack-queue"
+  },
+  "basic-calculator": {
+    "sectionId": "stacks",
+    "groupId": "stacks--core-stack",
+    "title": "Basic Calculator",
+    "difficulty": "medium",
+    "categoryId": "stack-queue"
+  },
+  "longest-valid-parentheses": {
+    "sectionId": "stacks",
+    "groupId": "stacks--core-stack",
+    "title": "Longest Valid Parentheses",
+    "difficulty": "hard",
+    "categoryId": "stack-queue"
+  },
+  "next-greater-element-i": {
+    "sectionId": "stacks",
+    "groupId": "stacks--monotonic-stack",
+    "title": "Next Greater Element I",
+    "difficulty": "easy",
+    "categoryId": "stack-queue"
+  },
+  "final-prices-with-a-special-discount-in-a-shop": {
+    "sectionId": "stacks",
+    "groupId": "stacks--monotonic-stack",
+    "title": "Final Prices With a Special Discount in a Shop",
+    "difficulty": "easy",
+    "categoryId": "stack-queue"
+  },
+  "daily-temperatures": {
+    "sectionId": "stacks",
+    "groupId": "stacks--monotonic-stack",
+    "title": "Daily Temperatures",
+    "difficulty": "medium",
+    "categoryId": "stack-queue"
+  },
+  "online-stock-span": {
+    "sectionId": "stacks",
+    "groupId": "stacks--monotonic-stack",
+    "title": "Online Stock Span",
+    "difficulty": "medium",
+    "categoryId": "stack-queue"
+  },
+  "132-pattern": {
+    "sectionId": "stacks",
+    "groupId": "stacks--monotonic-stack",
+    "title": "132 Pattern",
+    "difficulty": "medium",
+    "categoryId": "stack-queue"
+  },
+  "next-greater-element-ii": {
+    "sectionId": "stacks",
+    "groupId": "stacks--monotonic-stack",
+    "title": "Next Greater Element II",
+    "difficulty": "medium",
+    "categoryId": "stack-queue"
+  },
+  "buildings-with-an-ocean-view": {
+    "sectionId": "stacks",
+    "groupId": "stacks--monotonic-stack",
+    "title": "Buildings With an Ocean View",
+    "difficulty": "medium",
+    "categoryId": "stack-queue"
+  },
+  "remove-k-digits": {
+    "sectionId": "stacks",
+    "groupId": "stacks--monotonic-stack",
+    "title": "Remove K Digits",
+    "difficulty": "medium",
+    "categoryId": "stack-queue"
+  },
+  "maximum-width-ramp": {
+    "sectionId": "stacks",
+    "groupId": "stacks--monotonic-stack",
+    "title": "Maximum Width Ramp",
+    "difficulty": "medium",
+    "categoryId": "stack-queue"
+  },
+  "max-chunks-to-make-sorted": {
+    "sectionId": "stacks",
+    "groupId": "stacks--monotonic-stack",
+    "title": "Max Chunks To Make Sorted",
+    "difficulty": "medium",
+    "categoryId": "stack-queue"
+  },
+  "sum-of-subarray-minimums": {
+    "sectionId": "stacks",
+    "groupId": "stacks--monotonic-stack",
+    "title": "Sum of Subarray Minimums",
+    "difficulty": "medium",
+    "categoryId": "stack-queue"
+  },
+  "sum-of-subarray-ranges": {
+    "sectionId": "stacks",
+    "groupId": "stacks--monotonic-stack",
+    "title": "Sum of Subarray Ranges",
+    "difficulty": "medium",
+    "categoryId": "stack-queue"
+  },
+  "shortest-unsorted-continuous-subarray": {
+    "sectionId": "stacks",
+    "groupId": "stacks--monotonic-stack",
+    "title": "Shortest Unsorted Continuous Subarray",
+    "difficulty": "medium",
+    "categoryId": "stack-queue"
+  },
+  "next-greater-node-in-linked-list": {
+    "sectionId": "stacks",
+    "groupId": "stacks--monotonic-stack",
+    "title": "Next Greater Node In Linked List",
+    "difficulty": "medium",
+    "categoryId": "stack-queue"
+  },
+  "create-maximum-number": {
+    "sectionId": "stacks",
+    "groupId": "stacks--monotonic-stack",
+    "title": "Create Maximum Number",
+    "difficulty": "hard",
+    "categoryId": "stack-queue"
+  },
+  "number-of-visible-people-in-a-queue": {
+    "sectionId": "stacks",
+    "groupId": "stacks--monotonic-stack",
+    "title": "Number of Visible People in a Queue",
+    "difficulty": "hard",
+    "categoryId": "stack-queue"
+  },
+  "largest-rectangle-in-histogram": {
+    "sectionId": "stacks",
+    "groupId": "stacks--monotonic-stack",
+    "title": "Largest Rectangle in Histogram",
+    "difficulty": "hard",
+    "categoryId": "stack-queue"
+  },
+  "number-of-recent-calls": {
+    "sectionId": "queues",
+    "groupId": "queues--core-queue",
+    "title": "Number of Recent Calls",
+    "difficulty": "easy",
+    "categoryId": "stack-queue"
+  },
+  "time-needed-to-buy-tickets": {
+    "sectionId": "queues",
+    "groupId": "queues--core-queue",
+    "title": "Time Needed to Buy Tickets",
+    "difficulty": "easy",
+    "categoryId": "stack-queue"
+  },
+  "moving-average-from-data-stream": {
+    "sectionId": "queues",
+    "groupId": "queues--core-queue",
+    "title": "Moving Average from Data Stream",
+    "difficulty": "easy",
+    "categoryId": "stack-queue"
+  },
+  "reveal-cards-in-increasing-order": {
+    "sectionId": "queues",
+    "groupId": "queues--core-queue",
+    "title": "Reveal Cards In Increasing Order",
+    "difficulty": "medium",
+    "categoryId": "stack-queue"
+  },
+  "first-unique-number": {
+    "sectionId": "queues",
+    "groupId": "queues--core-queue",
+    "title": "First Unique Number",
+    "difficulty": "medium",
+    "categoryId": "stack-queue"
+  },
+  "number-of-people-aware-of-a-secret": {
+    "sectionId": "queues",
+    "groupId": "queues--core-queue",
+    "title": "Number of People Aware of a Secret",
+    "difficulty": "medium",
+    "categoryId": "stack-queue"
+  },
+  "find-the-winner-of-the-circular-game": {
+    "sectionId": "queues",
+    "groupId": "queues--core-queue",
+    "title": "Find the Winner of the Circular Game",
+    "difficulty": "medium",
+    "categoryId": "stack-queue"
+  },
+  "continuous-subarrays": {
+    "sectionId": "queues",
+    "groupId": "queues--monotonic-queue",
+    "title": "Continuous Subarrays",
+    "difficulty": "medium",
+    "categoryId": "stack-queue"
+  },
+  "jump-game-vi": {
+    "sectionId": "queues",
+    "groupId": "queues--monotonic-queue",
+    "title": "Jump Game VI",
+    "difficulty": "medium",
+    "categoryId": "stack-queue"
+  },
+  "find-the-most-competitive-subsequence": {
+    "sectionId": "queues",
+    "groupId": "queues--monotonic-queue",
+    "title": "Find the Most Competitive Subsequence",
+    "difficulty": "medium",
+    "categoryId": "stack-queue"
+  },
+  "count-partitions-with-max-min-difference-at-most-k": {
+    "sectionId": "queues",
+    "groupId": "queues--monotonic-queue",
+    "title": "Count Partitions With Max-Min Difference at Most K",
+    "difficulty": "medium",
+    "categoryId": "stack-queue"
+  },
+  "longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit": {
+    "sectionId": "queues",
+    "groupId": "queues--monotonic-queue",
+    "title": "Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit",
+    "difficulty": "medium",
+    "categoryId": "stack-queue"
+  },
+  "sliding-window-maximum": {
+    "sectionId": "queues",
+    "groupId": "queues--monotonic-queue",
+    "title": "Sliding Window Maximum",
+    "difficulty": "hard",
+    "categoryId": "stack-queue"
+  },
+  "max-value-of-equation": {
+    "sectionId": "queues",
+    "groupId": "queues--monotonic-queue",
+    "title": "Max Value of Equation",
+    "difficulty": "hard",
+    "categoryId": "stack-queue"
+  },
+  "constrained-subsequence-sum": {
+    "sectionId": "queues",
+    "groupId": "queues--monotonic-queue",
+    "title": "Constrained Subsequence Sum",
+    "difficulty": "hard",
+    "categoryId": "stack-queue"
+  },
+  "shortest-subarray-with-sum-at-least-k": {
+    "sectionId": "queues",
+    "groupId": "queues--monotonic-queue",
+    "title": "Shortest Subarray with Sum at Least K",
+    "difficulty": "hard",
+    "categoryId": "stack-queue"
+  },
+  "sort-characters-by-frequency": {
+    "sectionId": "sorting",
+    "groupId": "sorting--bucket-sort",
+    "title": "Sort Characters By Frequency",
+    "difficulty": "medium",
+    "categoryId": "sorting"
+  },
+  "top-k-frequent-words": {
+    "sectionId": "sorting",
+    "groupId": "sorting--bucket-sort",
+    "title": "Top K Frequent Words",
+    "difficulty": "medium",
+    "categoryId": "sorting"
+  },
+  "maximum-gap": {
+    "sectionId": "sorting",
+    "groupId": "sorting--bucket-sort",
+    "title": "Maximum Gap",
+    "difficulty": "medium",
+    "categoryId": "sorting"
+  },
+  "contains-duplicate-iii": {
+    "sectionId": "sorting",
+    "groupId": "sorting--bucket-sort",
+    "title": "Contains Duplicate III",
+    "difficulty": "hard",
+    "categoryId": "sorting"
+  },
+  "sort-an-array": {
+    "sectionId": "sorting",
+    "groupId": "sorting--merge-sort",
+    "title": "Sort an Array",
+    "difficulty": "medium",
+    "categoryId": "sorting"
+  },
+  "sort-list": {
+    "sectionId": "sorting",
+    "groupId": "sorting--merge-sort",
+    "title": "Sort List",
+    "difficulty": "medium",
+    "categoryId": "sorting"
+  },
+  "reverse-pairs": {
+    "sectionId": "sorting",
+    "groupId": "sorting--merge-sort",
+    "title": "Reverse Pairs",
+    "difficulty": "hard",
+    "categoryId": "sorting"
+  },
+  "count-of-range-sum": {
+    "sectionId": "sorting",
+    "groupId": "sorting--merge-sort",
+    "title": "Count of Range Sum",
+    "difficulty": "hard",
+    "categoryId": "sorting"
+  },
+  "sort-colors": {
+    "sectionId": "sorting",
+    "groupId": "sorting--quick-sort-quickselect",
+    "title": "Sort Colors",
+    "difficulty": "medium",
+    "categoryId": "sorting"
+  },
+  "kth-largest-element-in-an-array": {
+    "sectionId": "sorting",
+    "groupId": "sorting--quick-sort-quickselect",
+    "title": "Kth Largest Element in an Array",
+    "difficulty": "medium",
+    "categoryId": "sorting"
+  },
+  "find-the-kth-largest-integer-in-the-array": {
+    "sectionId": "sorting",
+    "groupId": "sorting--quick-sort-quickselect",
+    "title": "Find the Kth Largest Integer in the Array",
+    "difficulty": "medium",
+    "categoryId": "sorting"
+  },
+  "merge-two-sorted-lists": {
+    "sectionId": "recursion-backtracking",
+    "groupId": "recursion-backtracking--recursion-basics",
+    "title": "Merge Two Sorted Lists",
+    "difficulty": "easy",
+    "categoryId": "backtracking"
+  },
+  "pow-x-n": {
+    "sectionId": "recursion-backtracking",
+    "groupId": "recursion-backtracking--recursion-basics",
+    "title": "Pow(x, n)",
+    "difficulty": "medium",
+    "categoryId": "backtracking"
+  },
+  "decode-string": {
+    "sectionId": "recursion-backtracking",
+    "groupId": "recursion-backtracking--recursion-basics",
+    "title": "Decode String",
+    "difficulty": "medium",
+    "categoryId": "backtracking"
+  },
+  "subsets": {
+    "sectionId": "recursion-backtracking",
+    "groupId": "recursion-backtracking--subsets-combinations",
+    "title": "Subsets",
+    "difficulty": "medium",
+    "categoryId": "backtracking"
+  },
+  "combination-sum": {
+    "sectionId": "recursion-backtracking",
+    "groupId": "recursion-backtracking--subsets-combinations",
+    "title": "Combination Sum",
+    "difficulty": "medium",
+    "categoryId": "backtracking"
+  },
+  "combination-sum-ii": {
+    "sectionId": "recursion-backtracking",
+    "groupId": "recursion-backtracking--subsets-combinations",
+    "title": "Combination Sum II",
+    "difficulty": "medium",
+    "categoryId": "backtracking"
+  },
+  "subsets-ii": {
+    "sectionId": "recursion-backtracking",
+    "groupId": "recursion-backtracking--subsets-combinations",
+    "title": "Subsets II",
+    "difficulty": "medium",
+    "categoryId": "backtracking"
+  },
+  "combination-sum-iii": {
+    "sectionId": "recursion-backtracking",
+    "groupId": "recursion-backtracking--subsets-combinations",
+    "title": "Combination Sum III",
+    "difficulty": "medium",
+    "categoryId": "backtracking"
+  },
+  "combinations": {
+    "sectionId": "recursion-backtracking",
+    "groupId": "recursion-backtracking--subsets-combinations",
+    "title": "Combinations",
+    "difficulty": "medium",
+    "categoryId": "backtracking"
+  },
+  "permutations": {
+    "sectionId": "recursion-backtracking",
+    "groupId": "recursion-backtracking--permutations",
+    "title": "Permutations",
+    "difficulty": "medium",
+    "categoryId": "backtracking"
+  },
+  "letter-combinations-of-a-phone-number": {
+    "sectionId": "recursion-backtracking",
+    "groupId": "recursion-backtracking--permutations",
+    "title": "Letter Combinations of a Phone Number",
+    "difficulty": "medium",
+    "categoryId": "backtracking"
+  },
+  "permutations-ii": {
+    "sectionId": "recursion-backtracking",
+    "groupId": "recursion-backtracking--permutations",
+    "title": "Permutations II",
+    "difficulty": "medium",
+    "categoryId": "backtracking"
+  },
+  "generate-parentheses": {
+    "sectionId": "recursion-backtracking",
+    "groupId": "recursion-backtracking--partitioning-parsing",
+    "title": "Generate Parentheses",
+    "difficulty": "medium",
+    "categoryId": "backtracking"
+  },
+  "palindrome-partitioning": {
+    "sectionId": "recursion-backtracking",
+    "groupId": "recursion-backtracking--partitioning-parsing",
+    "title": "Palindrome Partitioning",
+    "difficulty": "medium",
+    "categoryId": "backtracking"
+  },
+  "restore-ip-addresses": {
+    "sectionId": "recursion-backtracking",
+    "groupId": "recursion-backtracking--partitioning-parsing",
+    "title": "Restore IP Addresses",
+    "difficulty": "medium",
+    "categoryId": "backtracking"
+  },
+  "n-queens": {
+    "sectionId": "recursion-backtracking",
+    "groupId": "recursion-backtracking--hard-backtracking",
+    "title": "N-Queens",
+    "difficulty": "hard",
+    "categoryId": "backtracking"
+  },
+  "special-binary-string": {
+    "sectionId": "recursion-backtracking",
+    "groupId": "recursion-backtracking--hard-backtracking",
+    "title": "Special Binary String",
+    "difficulty": "hard",
+    "categoryId": "backtracking"
+  },
+  "integer-to-english-words": {
+    "sectionId": "recursion-backtracking",
+    "groupId": "recursion-backtracking--hard-backtracking",
+    "title": "Integer to English Words",
+    "difficulty": "hard",
+    "categoryId": "backtracking"
+  },
+  "unique-paths-iii": {
+    "sectionId": "recursion-backtracking",
+    "groupId": "recursion-backtracking--hard-backtracking",
+    "title": "Unique Paths III",
+    "difficulty": "hard",
+    "categoryId": "backtracking"
+  },
+  "remove-invalid-parentheses": {
+    "sectionId": "recursion-backtracking",
+    "groupId": "recursion-backtracking--hard-backtracking",
+    "title": "Remove Invalid Parentheses",
+    "difficulty": "hard",
+    "categoryId": "backtracking"
+  },
+  "sudoku-solver": {
+    "sectionId": "recursion-backtracking",
+    "groupId": "recursion-backtracking--hard-backtracking",
+    "title": "Sudoku Solver",
+    "difficulty": "hard",
+    "categoryId": "backtracking"
+  },
+  "longest-nice-substring": {
+    "sectionId": "divide-and-conquer",
+    "groupId": "divide-and-conquer--core-divide-and-conquer",
+    "title": "Longest Nice Substring",
+    "difficulty": "easy",
+    "categoryId": "advanced-structures"
+  },
+  "convert-sorted-list-to-binary-search-tree": {
+    "sectionId": "divide-and-conquer",
+    "groupId": "divide-and-conquer--core-divide-and-conquer",
+    "title": "Convert Sorted List to Binary Search Tree",
+    "difficulty": "medium",
+    "categoryId": "advanced-structures"
+  },
+  "construct-quad-tree": {
+    "sectionId": "divide-and-conquer",
+    "groupId": "divide-and-conquer--core-divide-and-conquer",
+    "title": "Construct Quad Tree",
+    "difficulty": "medium",
+    "categoryId": "advanced-structures"
+  },
+  "maximum-binary-tree": {
+    "sectionId": "divide-and-conquer",
+    "groupId": "divide-and-conquer--core-divide-and-conquer",
+    "title": "Maximum Binary Tree",
+    "difficulty": "medium",
+    "categoryId": "advanced-structures"
+  },
+  "binary-search": {
+    "sectionId": "binary-search",
+    "groupId": "binary-search--standard-binary-search",
+    "title": "Binary Search",
+    "difficulty": "easy",
+    "categoryId": "binary-search"
+  },
+  "first-bad-version": {
+    "sectionId": "binary-search",
+    "groupId": "binary-search--standard-binary-search",
+    "title": "First Bad Version",
+    "difficulty": "easy",
+    "categoryId": "binary-search"
+  },
+  "valid-perfect-square": {
+    "sectionId": "binary-search",
+    "groupId": "binary-search--standard-binary-search",
+    "title": "Valid Perfect Square",
+    "difficulty": "easy",
+    "categoryId": "binary-search"
+  },
+  "search-insert-position": {
+    "sectionId": "binary-search",
+    "groupId": "binary-search--standard-binary-search",
+    "title": "Search Insert Position",
+    "difficulty": "easy",
+    "categoryId": "binary-search"
+  },
+  "guess-number-higher-or-lower": {
+    "sectionId": "binary-search",
+    "groupId": "binary-search--standard-binary-search",
+    "title": "Guess Number Higher or Lower",
+    "difficulty": "easy",
+    "categoryId": "binary-search"
+  },
+  "find-smallest-letter-greater-than-target": {
+    "sectionId": "binary-search",
+    "groupId": "binary-search--standard-binary-search",
+    "title": "Find Smallest Letter Greater Than Target",
+    "difficulty": "easy",
+    "categoryId": "binary-search"
+  },
+  "find-first-and-last-position-of-element-in-sorted-array": {
+    "sectionId": "binary-search",
+    "groupId": "binary-search--standard-binary-search",
+    "title": "Find First and Last Position of Element in Sorted Array",
+    "difficulty": "medium",
+    "categoryId": "binary-search"
+  },
+  "search-in-rotated-sorted-array": {
+    "sectionId": "binary-search",
+    "groupId": "binary-search--modified-binary-search",
+    "title": "Search in Rotated Sorted Array",
+    "difficulty": "medium",
+    "categoryId": "binary-search"
+  },
+  "search-in-rotated-sorted-array-ii": {
+    "sectionId": "binary-search",
+    "groupId": "binary-search--modified-binary-search",
+    "title": "Search in Rotated Sorted Array II",
+    "difficulty": "medium",
+    "categoryId": "binary-search"
+  },
+  "find-minimum-in-rotated-sorted-array": {
+    "sectionId": "binary-search",
+    "groupId": "binary-search--modified-binary-search",
+    "title": "Find Minimum in Rotated Sorted Array",
+    "difficulty": "medium",
+    "categoryId": "binary-search"
+  },
+  "find-peak-element": {
+    "sectionId": "binary-search",
+    "groupId": "binary-search--modified-binary-search",
+    "title": "Find Peak Element",
+    "difficulty": "medium",
+    "categoryId": "binary-search"
+  },
+  "find-in-mountain-array": {
+    "sectionId": "binary-search",
+    "groupId": "binary-search--modified-binary-search",
+    "title": "Find in Mountain Array",
+    "difficulty": "hard",
+    "categoryId": "binary-search"
+  },
+  "koko-eating-bananas": {
+    "sectionId": "binary-search",
+    "groupId": "binary-search--binary-search-on-answer",
+    "title": "Koko Eating Bananas",
+    "difficulty": "medium",
+    "categoryId": "binary-search"
+  },
+  "capacity-to-ship-packages-within-d-days": {
+    "sectionId": "binary-search",
+    "groupId": "binary-search--binary-search-on-answer",
+    "title": "Capacity To Ship Packages Within D Days",
+    "difficulty": "medium",
+    "categoryId": "binary-search"
+  },
+  "minimum-number-of-days-to-make-m-bouquets": {
+    "sectionId": "binary-search",
+    "groupId": "binary-search--binary-search-on-answer",
+    "title": "Minimum Number of Days to Make m Bouquets",
+    "difficulty": "medium",
+    "categoryId": "binary-search"
+  },
+  "magnetic-force-between-two-balls": {
+    "sectionId": "binary-search",
+    "groupId": "binary-search--binary-search-on-answer",
+    "title": "Magnetic Force Between Two Balls",
+    "difficulty": "medium",
+    "categoryId": "binary-search"
+  },
+  "split-array-largest-sum": {
+    "sectionId": "binary-search",
+    "groupId": "binary-search--binary-search-on-answer",
+    "title": "Split Array Largest Sum",
+    "difficulty": "hard",
+    "categoryId": "binary-search"
+  },
+  "search-a-2d-matrix": {
+    "sectionId": "binary-search",
+    "groupId": "binary-search--binary-search-on-matrix",
+    "title": "Search a 2D Matrix",
+    "difficulty": "medium",
+    "categoryId": "binary-search"
+  },
+  "search-a-2d-matrix-ii": {
+    "sectionId": "binary-search",
+    "groupId": "binary-search--binary-search-on-matrix",
+    "title": "Search a 2D Matrix II",
+    "difficulty": "medium",
+    "categoryId": "binary-search"
+  },
+  "random-pick-with-weight": {
+    "sectionId": "binary-search",
+    "groupId": "binary-search--binary-search-advanced",
+    "title": "Random Pick with Weight",
+    "difficulty": "medium",
+    "categoryId": "binary-search"
+  },
+  "find-k-closest-elements": {
+    "sectionId": "binary-search",
+    "groupId": "binary-search--binary-search-advanced",
+    "title": "Find K Closest Elements",
+    "difficulty": "medium",
+    "categoryId": "binary-search"
+  },
+  "heaters": {
+    "sectionId": "binary-search",
+    "groupId": "binary-search--binary-search-advanced",
+    "title": "Heaters",
+    "difficulty": "medium",
+    "categoryId": "binary-search"
+  },
+  "median-of-two-sorted-arrays": {
+    "sectionId": "binary-search",
+    "groupId": "binary-search--binary-search-advanced",
+    "title": "Median of Two Sorted Arrays",
+    "difficulty": "hard",
+    "categoryId": "binary-search"
+  },
+  "find-k-th-smallest-pair-distance": {
+    "sectionId": "binary-search",
+    "groupId": "binary-search--binary-search-advanced",
+    "title": "Find K-th Smallest Pair Distance",
+    "difficulty": "hard",
+    "categoryId": "binary-search"
+  },
+  "maximum-depth-of-binary-tree": {
+    "sectionId": "binary-tree",
+    "groupId": "binary-tree--level-order",
+    "title": "Maximum Depth of Binary Tree",
+    "difficulty": "easy",
+    "categoryId": "trees-bst"
+  },
+  "average-of-levels-in-binary-tree": {
+    "sectionId": "binary-tree",
+    "groupId": "binary-tree--level-order",
+    "title": "Average of Levels in Binary Tree",
+    "difficulty": "easy",
+    "categoryId": "trees-bst"
+  },
+  "binary-tree-level-order-traversal": {
+    "sectionId": "binary-tree",
+    "groupId": "binary-tree--level-order",
+    "title": "Binary Tree Level Order Traversal",
+    "difficulty": "medium",
+    "categoryId": "trees-bst"
+  },
+  "binary-tree-right-side-view": {
+    "sectionId": "binary-tree",
+    "groupId": "binary-tree--level-order",
+    "title": "Binary Tree Right Side View",
+    "difficulty": "medium",
+    "categoryId": "trees-bst"
+  },
+  "binary-tree-zigzag-level-order-traversal": {
+    "sectionId": "binary-tree",
+    "groupId": "binary-tree--level-order",
+    "title": "Binary Tree Zigzag Level Order Traversal",
+    "difficulty": "medium",
+    "categoryId": "trees-bst"
+  },
+  "populating-next-right-pointers-in-each-node-ii": {
+    "sectionId": "binary-tree",
+    "groupId": "binary-tree--level-order",
+    "title": "Populating Next Right Pointers in Each Node II",
+    "difficulty": "medium",
+    "categoryId": "trees-bst"
+  },
+  "maximum-width-of-binary-tree": {
+    "sectionId": "binary-tree",
+    "groupId": "binary-tree--level-order",
+    "title": "Maximum Width of Binary Tree",
+    "difficulty": "medium",
+    "categoryId": "trees-bst"
+  },
+  "binary-tree-vertical-order-traversal": {
+    "sectionId": "binary-tree",
+    "groupId": "binary-tree--level-order",
+    "title": "Binary Tree Vertical Order Traversal",
+    "difficulty": "medium",
+    "categoryId": "trees-bst"
+  },
+  "populating-next-right-pointers-in-each-node": {
+    "sectionId": "binary-tree",
+    "groupId": "binary-tree--level-order",
+    "title": "Populating Next Right Pointers in Each Node",
+    "difficulty": "medium",
+    "categoryId": "trees-bst"
+  },
+  "check-completeness-of-a-binary-tree": {
+    "sectionId": "binary-tree",
+    "groupId": "binary-tree--level-order",
+    "title": "Check Completeness of a Binary Tree",
+    "difficulty": "medium",
+    "categoryId": "trees-bst"
+  },
+  "binary-tree-preorder-traversal": {
+    "sectionId": "binary-tree",
+    "groupId": "binary-tree--pre-order",
+    "title": "Binary Tree Preorder Traversal",
+    "difficulty": "easy",
+    "categoryId": "trees-bst"
+  },
+  "same-tree": {
+    "sectionId": "binary-tree",
+    "groupId": "binary-tree--pre-order",
+    "title": "Same Tree",
+    "difficulty": "easy",
+    "categoryId": "trees-bst"
+  },
+  "symmetric-tree": {
+    "sectionId": "binary-tree",
+    "groupId": "binary-tree--pre-order",
+    "title": "Symmetric Tree",
+    "difficulty": "easy",
+    "categoryId": "trees-bst"
+  },
+  "binary-tree-paths": {
+    "sectionId": "binary-tree",
+    "groupId": "binary-tree--pre-order",
+    "title": "Binary Tree Paths",
+    "difficulty": "easy",
+    "categoryId": "trees-bst"
+  },
+  "convert-sorted-array-to-binary-search-tree": {
+    "sectionId": "binary-tree",
+    "groupId": "binary-tree--pre-order",
+    "title": "Convert Sorted Array to Binary Search Tree",
+    "difficulty": "easy",
+    "categoryId": "trees-bst"
+  },
+  "count-complete-tree-nodes": {
+    "sectionId": "binary-tree",
+    "groupId": "binary-tree--pre-order",
+    "title": "Count Complete Tree Nodes",
+    "difficulty": "easy",
+    "categoryId": "trees-bst"
+  },
+  "sum-of-left-leaves": {
+    "sectionId": "binary-tree",
+    "groupId": "binary-tree--pre-order",
+    "title": "Sum of Left Leaves",
+    "difficulty": "easy",
+    "categoryId": "trees-bst"
+  },
+  "subtree-of-another-tree": {
+    "sectionId": "binary-tree",
+    "groupId": "binary-tree--pre-order",
+    "title": "Subtree of Another Tree",
+    "difficulty": "easy",
+    "categoryId": "trees-bst"
+  },
+  "path-sum-ii": {
+    "sectionId": "binary-tree",
+    "groupId": "binary-tree--pre-order",
+    "title": "Path Sum II",
+    "difficulty": "medium",
+    "categoryId": "trees-bst"
+  },
+  "path-sum-iii": {
+    "sectionId": "binary-tree",
+    "groupId": "binary-tree--pre-order",
+    "title": "Path Sum III",
+    "difficulty": "medium",
+    "categoryId": "trees-bst"
+  },
+  "longest-univalue-path": {
+    "sectionId": "binary-tree",
+    "groupId": "binary-tree--pre-order",
+    "title": "Longest Univalue Path",
+    "difficulty": "medium",
+    "categoryId": "trees-bst"
+  },
+  "maximum-difference-between-node-and-ancestor": {
+    "sectionId": "binary-tree",
+    "groupId": "binary-tree--pre-order",
+    "title": "Maximum Difference Between Node and Ancestor",
+    "difficulty": "medium",
+    "categoryId": "trees-bst"
+  },
+  "construct-binary-tree-from-preorder-and-inorder-traversal": {
+    "sectionId": "binary-tree",
+    "groupId": "binary-tree--pre-order",
+    "title": "Construct Binary Tree from Preorder and Inorder Traversal",
+    "difficulty": "medium",
+    "categoryId": "trees-bst"
+  },
+  "construct-binary-tree-from-inorder-and-postorder-traversal": {
+    "sectionId": "binary-tree",
+    "groupId": "binary-tree--pre-order",
+    "title": "Construct Binary Tree from Inorder and Postorder Traversal",
+    "difficulty": "medium",
+    "categoryId": "trees-bst"
+  },
+  "serialize-and-deserialize-binary-tree": {
+    "sectionId": "binary-tree",
+    "groupId": "binary-tree--pre-order",
+    "title": "Serialize and Deserialize Binary Tree",
+    "difficulty": "hard",
+    "categoryId": "trees-bst"
+  },
+  "binary-tree-inorder-traversal": {
+    "sectionId": "binary-tree",
+    "groupId": "binary-tree--in-order",
+    "title": "Binary Tree Inorder Traversal",
+    "difficulty": "easy",
+    "categoryId": "trees-bst"
+  },
+  "minimum-distance-between-bst-nodes": {
+    "sectionId": "binary-tree",
+    "groupId": "binary-tree--in-order",
+    "title": "Minimum Distance Between BST Nodes",
+    "difficulty": "easy",
+    "categoryId": "trees-bst"
+  },
+  "minimum-absolute-difference-in-bst": {
+    "sectionId": "binary-tree",
+    "groupId": "binary-tree--in-order",
+    "title": "Minimum Absolute Difference in BST",
+    "difficulty": "easy",
+    "categoryId": "trees-bst"
+  },
+  "validate-binary-search-tree": {
+    "sectionId": "binary-tree",
+    "groupId": "binary-tree--in-order",
+    "title": "Validate Binary Search Tree",
+    "difficulty": "medium",
+    "categoryId": "trees-bst"
+  },
+  "kth-smallest-element-in-a-bst": {
+    "sectionId": "binary-tree",
+    "groupId": "binary-tree--in-order",
+    "title": "Kth Smallest Element in a BST",
+    "difficulty": "medium",
+    "categoryId": "trees-bst"
+  },
+  "binary-search-tree-iterator": {
+    "sectionId": "binary-tree",
+    "groupId": "binary-tree--in-order",
+    "title": "Binary Search Tree Iterator",
+    "difficulty": "medium",
+    "categoryId": "trees-bst"
+  },
+  "balance-a-binary-search-tree": {
+    "sectionId": "binary-tree",
+    "groupId": "binary-tree--in-order",
+    "title": "Balance a Binary Search Tree",
+    "difficulty": "medium",
+    "categoryId": "trees-bst"
+  },
+  "binary-tree-postorder-traversal": {
+    "sectionId": "binary-tree",
+    "groupId": "binary-tree--post-order",
+    "title": "Binary Tree Postorder Traversal",
+    "difficulty": "easy",
+    "categoryId": "trees-bst"
+  },
+  "invert-binary-tree": {
+    "sectionId": "binary-tree",
+    "groupId": "binary-tree--post-order",
+    "title": "Invert Binary Tree",
+    "difficulty": "easy",
+    "categoryId": "trees-bst"
+  },
+  "diameter-of-binary-tree": {
+    "sectionId": "binary-tree",
+    "groupId": "binary-tree--post-order",
+    "title": "Diameter of Binary Tree",
+    "difficulty": "easy",
+    "categoryId": "trees-bst"
+  },
+  "balanced-binary-tree": {
+    "sectionId": "binary-tree",
+    "groupId": "binary-tree--post-order",
+    "title": "Balanced Binary Tree",
+    "difficulty": "easy",
+    "categoryId": "trees-bst"
+  },
+  "delete-nodes-and-return-forest": {
+    "sectionId": "binary-tree",
+    "groupId": "binary-tree--post-order",
+    "title": "Delete Nodes And Return Forest",
+    "difficulty": "medium",
+    "categoryId": "trees-bst"
+  },
+  "lowest-common-ancestor-of-a-binary-tree": {
+    "sectionId": "binary-tree",
+    "groupId": "binary-tree--post-order",
+    "title": "Lowest Common Ancestor of a Binary Tree",
+    "difficulty": "medium",
+    "categoryId": "trees-bst"
+  },
+  "find-duplicate-subtrees": {
+    "sectionId": "binary-tree",
+    "groupId": "binary-tree--post-order",
+    "title": "Find Duplicate Subtrees",
+    "difficulty": "medium",
+    "categoryId": "trees-bst"
+  },
+  "flatten-binary-tree-to-linked-list": {
+    "sectionId": "binary-tree",
+    "groupId": "binary-tree--post-order",
+    "title": "Flatten Binary Tree to Linked List",
+    "difficulty": "medium",
+    "categoryId": "trees-bst"
+  },
+  "distribute-coins-in-binary-tree": {
+    "sectionId": "binary-tree",
+    "groupId": "binary-tree--post-order",
+    "title": "Distribute Coins in Binary Tree",
+    "difficulty": "medium",
+    "categoryId": "trees-bst"
+  },
+  "count-good-nodes-in-binary-tree": {
+    "sectionId": "binary-tree",
+    "groupId": "binary-tree--post-order",
+    "title": "Count Good Nodes in Binary Tree",
+    "difficulty": "medium",
+    "categoryId": "trees-bst"
+  },
+  "sum-root-to-leaf-numbers": {
+    "sectionId": "binary-tree",
+    "groupId": "binary-tree--post-order",
+    "title": "Sum Root to Leaf Numbers",
+    "difficulty": "medium",
+    "categoryId": "trees-bst"
+  },
+  "boundary-of-binary-tree": {
+    "sectionId": "binary-tree",
+    "groupId": "binary-tree--post-order",
+    "title": "Boundary of Binary Tree",
+    "difficulty": "medium",
+    "categoryId": "trees-bst"
+  },
+  "step-by-step-directions-from-a-binary-tree-node-to-another": {
+    "sectionId": "binary-tree",
+    "groupId": "binary-tree--post-order",
+    "title": "Step-By-Step Directions From a Binary Tree Node to Another",
+    "difficulty": "medium",
+    "categoryId": "trees-bst"
+  },
+  "binary-tree-maximum-path-sum": {
+    "sectionId": "binary-tree",
+    "groupId": "binary-tree--post-order",
+    "title": "Binary Tree Maximum Path Sum",
+    "difficulty": "hard",
+    "categoryId": "trees-bst"
+  },
+  "search-in-a-binary-search-tree": {
+    "sectionId": "bst-ordered-set",
+    "groupId": "bst-ordered-set--basic-bst-operations",
+    "title": "Search in a Binary Search Tree",
+    "difficulty": "easy",
+    "categoryId": "trees-bst"
+  },
+  "closest-binary-search-tree-value": {
+    "sectionId": "bst-ordered-set",
+    "groupId": "bst-ordered-set--basic-bst-operations",
+    "title": "Closest Binary Search Tree Value",
+    "difficulty": "easy",
+    "categoryId": "trees-bst"
+  },
+  "two-sum-iv-input-is-a-bst": {
+    "sectionId": "bst-ordered-set",
+    "groupId": "bst-ordered-set--basic-bst-operations",
+    "title": "Two Sum IV - Input is a BST",
+    "difficulty": "easy",
+    "categoryId": "trees-bst"
+  },
+  "range-sum-of-bst": {
+    "sectionId": "bst-ordered-set",
+    "groupId": "bst-ordered-set--basic-bst-operations",
+    "title": "Range Sum of BST",
+    "difficulty": "easy",
+    "categoryId": "trees-bst"
+  },
+  "trim-a-binary-search-tree": {
+    "sectionId": "bst-ordered-set",
+    "groupId": "bst-ordered-set--bst-modification",
+    "title": "Trim a Binary Search Tree",
+    "difficulty": "medium",
+    "categoryId": "trees-bst"
+  },
+  "insert-into-a-binary-search-tree": {
+    "sectionId": "bst-ordered-set",
+    "groupId": "bst-ordered-set--bst-modification",
+    "title": "Insert into a Binary Search Tree",
+    "difficulty": "medium",
+    "categoryId": "trees-bst"
+  },
+  "delete-node-in-a-bst": {
+    "sectionId": "bst-ordered-set",
+    "groupId": "bst-ordered-set--bst-modification",
+    "title": "Delete Node in a BST",
+    "difficulty": "medium",
+    "categoryId": "trees-bst"
+  },
+  "recover-binary-search-tree": {
+    "sectionId": "bst-ordered-set",
+    "groupId": "bst-ordered-set--bst-modification",
+    "title": "Recover Binary Search Tree",
+    "difficulty": "medium",
+    "categoryId": "trees-bst"
+  },
+  "inorder-successor-in-bst": {
+    "sectionId": "bst-ordered-set",
+    "groupId": "bst-ordered-set--bst-navigation",
+    "title": "Inorder Successor in BST",
+    "difficulty": "medium",
+    "categoryId": "trees-bst"
+  },
+  "inorder-successor-in-bst-ii": {
+    "sectionId": "bst-ordered-set",
+    "groupId": "bst-ordered-set--bst-navigation",
+    "title": "Inorder Successor in BST II",
+    "difficulty": "medium",
+    "categoryId": "trees-bst"
+  },
+  "lowest-common-ancestor-of-a-binary-search-tree": {
+    "sectionId": "bst-ordered-set",
+    "groupId": "bst-ordered-set--bst-navigation",
+    "title": "Lowest Common Ancestor of a Binary Search Tree",
+    "difficulty": "medium",
+    "categoryId": "trees-bst"
+  },
+  "construct-binary-search-tree-from-preorder-traversal": {
+    "sectionId": "bst-ordered-set",
+    "groupId": "bst-ordered-set--bst-construction",
+    "title": "Construct Binary Search Tree from Preorder Traversal",
+    "difficulty": "medium",
+    "categoryId": "trees-bst"
+  },
+  "convert-binary-search-tree-to-sorted-doubly-linked-list": {
+    "sectionId": "bst-ordered-set",
+    "groupId": "bst-ordered-set--bst-construction",
+    "title": "Convert Binary Search Tree to Sorted Doubly Linked List",
+    "difficulty": "medium",
+    "categoryId": "trees-bst"
+  },
+  "largest-bst-subtree": {
+    "sectionId": "bst-ordered-set",
+    "groupId": "bst-ordered-set--bst-construction",
+    "title": "Largest BST Subtree",
+    "difficulty": "medium",
+    "categoryId": "trees-bst"
+  },
+  "my-calendar-i": {
+    "sectionId": "bst-ordered-set",
+    "groupId": "bst-ordered-set--ordered-set-applications",
+    "title": "My Calendar I",
+    "difficulty": "medium",
+    "categoryId": "trees-bst"
+  },
+  "my-calendar-ii": {
+    "sectionId": "bst-ordered-set",
+    "groupId": "bst-ordered-set--ordered-set-applications",
+    "title": "My Calendar II",
+    "difficulty": "medium",
+    "categoryId": "trees-bst"
+  },
+  "stock-price-fluctuation": {
+    "sectionId": "bst-ordered-set",
+    "groupId": "bst-ordered-set--ordered-set-applications",
+    "title": "Stock Price Fluctuation",
+    "difficulty": "medium",
+    "categoryId": "trees-bst"
+  },
+  "implement-trie-prefix-tree": {
+    "sectionId": "tries",
+    "groupId": "tries--trie-implementation",
+    "title": "Implement Trie (Prefix Tree)",
+    "difficulty": "medium",
+    "categoryId": "advanced-structures"
+  },
+  "design-add-and-search-words-data-structure": {
+    "sectionId": "tries",
+    "groupId": "tries--prefix-search",
+    "title": "Design Add and Search Words Data Structure",
+    "difficulty": "medium",
+    "categoryId": "advanced-structures"
+  },
+  "search-suggestions-system": {
+    "sectionId": "tries",
+    "groupId": "tries--prefix-search",
+    "title": "Search Suggestions System",
+    "difficulty": "medium",
+    "categoryId": "advanced-structures"
+  },
+  "longest-word-in-dictionary": {
+    "sectionId": "tries",
+    "groupId": "tries--prefix-search",
+    "title": "Longest Word in Dictionary",
+    "difficulty": "medium",
+    "categoryId": "advanced-structures"
+  },
+  "replace-words": {
+    "sectionId": "tries",
+    "groupId": "tries--trie-string-operations",
+    "title": "Replace Words",
+    "difficulty": "medium",
+    "categoryId": "advanced-structures"
+  },
+  "remove-sub-folders-from-the-filesystem": {
+    "sectionId": "tries",
+    "groupId": "tries--trie-string-operations",
+    "title": "Remove Sub-Folders from the Filesystem",
+    "difficulty": "medium",
+    "categoryId": "advanced-structures"
+  },
+  "find-the-length-of-the-longest-common-prefix": {
+    "sectionId": "tries",
+    "groupId": "tries--trie-string-operations",
+    "title": "Find the Length of the Longest Common Prefix",
+    "difficulty": "medium",
+    "categoryId": "advanced-structures"
+  },
+  "words-within-two-edits-of-dictionary": {
+    "sectionId": "tries",
+    "groupId": "tries--trie-string-operations",
+    "title": "Words Within Two Edits of Dictionary",
+    "difficulty": "medium",
+    "categoryId": "advanced-structures"
+  },
+  "maximum-xor-of-two-numbers-in-an-array": {
+    "sectionId": "tries",
+    "groupId": "tries--trie-bit-operations",
+    "title": "Maximum XOR of Two Numbers in an Array",
+    "difficulty": "medium",
+    "categoryId": "advanced-structures"
+  },
+  "word-search-ii": {
+    "sectionId": "tries",
+    "groupId": "tries--hard-trie",
+    "title": "Word Search II",
+    "difficulty": "hard",
+    "categoryId": "advanced-structures"
+  },
+  "stream-of-characters": {
+    "sectionId": "tries",
+    "groupId": "tries--hard-trie",
+    "title": "Stream of Characters",
+    "difficulty": "hard",
+    "categoryId": "advanced-structures"
+  },
+  "concatenated-words": {
+    "sectionId": "tries",
+    "groupId": "tries--hard-trie",
+    "title": "Concatenated Words",
+    "difficulty": "hard",
+    "categoryId": "advanced-structures"
+  },
+  "word-squares": {
+    "sectionId": "tries",
+    "groupId": "tries--hard-trie",
+    "title": "Word Squares",
+    "difficulty": "hard",
+    "categoryId": "advanced-structures"
+  },
+  "palindrome-pairs": {
+    "sectionId": "tries",
+    "groupId": "tries--hard-trie",
+    "title": "Palindrome Pairs",
+    "difficulty": "hard",
+    "categoryId": "advanced-structures"
+  },
+  "last-stone-weight": {
+    "sectionId": "heaps",
+    "groupId": "heaps--core-heap",
+    "title": "Last Stone Weight",
+    "difficulty": "easy",
+    "categoryId": "heap-priority"
+  },
+  "furthest-building-you-can-reach": {
+    "sectionId": "heaps",
+    "groupId": "heaps--core-heap",
+    "title": "Furthest Building You Can Reach",
+    "difficulty": "medium",
+    "categoryId": "heap-priority"
+  },
+  "single-threaded-cpu": {
+    "sectionId": "heaps",
+    "groupId": "heaps--core-heap",
+    "title": "Single-Threaded CPU",
+    "difficulty": "medium",
+    "categoryId": "heap-priority"
+  },
+  "process-tasks-using-servers": {
+    "sectionId": "heaps",
+    "groupId": "heaps--core-heap",
+    "title": "Process Tasks Using Servers",
+    "difficulty": "medium",
+    "categoryId": "heap-priority"
+  },
+  "minimum-cost-to-connect-sticks": {
+    "sectionId": "heaps",
+    "groupId": "heaps--core-heap",
+    "title": "Minimum Cost to Connect Sticks",
+    "difficulty": "medium",
+    "categoryId": "heap-priority"
+  },
+  "longest-happy-string": {
+    "sectionId": "heaps",
+    "groupId": "heaps--core-heap",
+    "title": "Longest Happy String",
+    "difficulty": "medium",
+    "categoryId": "heap-priority"
+  },
+  "maximum-performance-of-a-team": {
+    "sectionId": "heaps",
+    "groupId": "heaps--core-heap",
+    "title": "Maximum Performance of a Team",
+    "difficulty": "hard",
+    "categoryId": "heap-priority"
+  },
+  "find-median-from-data-stream": {
+    "sectionId": "heaps",
+    "groupId": "heaps--two-heaps",
+    "title": "Find Median from Data Stream",
+    "difficulty": "hard",
+    "categoryId": "heap-priority"
+  },
+  "ipo": {
+    "sectionId": "heaps",
+    "groupId": "heaps--two-heaps",
+    "title": "IPO",
+    "difficulty": "hard",
+    "categoryId": "heap-priority"
+  },
+  "sliding-window-median": {
+    "sectionId": "heaps",
+    "groupId": "heaps--two-heaps",
+    "title": "Sliding Window Median",
+    "difficulty": "hard",
+    "categoryId": "heap-priority"
+  },
+  "find-k-pairs-with-smallest-sums": {
+    "sectionId": "heaps",
+    "groupId": "heaps--k-way-merge",
+    "title": "Find K Pairs with Smallest Sums",
+    "difficulty": "medium",
+    "categoryId": "heap-priority"
+  },
+  "kth-smallest-element-in-a-sorted-matrix": {
+    "sectionId": "heaps",
+    "groupId": "heaps--k-way-merge",
+    "title": "Kth Smallest Element in a Sorted Matrix",
+    "difficulty": "medium",
+    "categoryId": "heap-priority"
+  },
+  "merge-k-sorted-lists": {
+    "sectionId": "heaps",
+    "groupId": "heaps--k-way-merge",
+    "title": "Merge k Sorted Lists",
+    "difficulty": "hard",
+    "categoryId": "heap-priority"
+  },
+  "smallest-range-covering-elements-from-k-lists": {
+    "sectionId": "heaps",
+    "groupId": "heaps--k-way-merge",
+    "title": "Smallest Range Covering Elements from K Lists",
+    "difficulty": "hard",
+    "categoryId": "heap-priority"
+  },
+  "kth-largest-element-in-a-stream": {
+    "sectionId": "heaps",
+    "groupId": "heaps--top-k-elements",
+    "title": "Kth Largest Element in a Stream",
+    "difficulty": "easy",
+    "categoryId": "heap-priority"
+  },
+  "top-k-frequent-elements": {
+    "sectionId": "heaps",
+    "groupId": "heaps--top-k-elements",
+    "title": "Top K Frequent Elements",
+    "difficulty": "medium",
+    "categoryId": "heap-priority"
+  },
+  "k-closest-points-to-origin": {
+    "sectionId": "heaps",
+    "groupId": "heaps--top-k-elements",
+    "title": "K Closest Points to Origin",
+    "difficulty": "medium",
+    "categoryId": "heap-priority"
+  },
+  "summary-ranges": {
+    "sectionId": "intervals",
+    "groupId": "intervals--interval-basics",
+    "title": "Summary Ranges",
+    "difficulty": "easy",
+    "categoryId": "intervals-greedy"
+  },
+  "merge-intervals": {
+    "sectionId": "intervals",
+    "groupId": "intervals--merge-insert",
+    "title": "Merge Intervals",
+    "difficulty": "medium",
+    "categoryId": "intervals-greedy"
+  },
+  "insert-interval": {
+    "sectionId": "intervals",
+    "groupId": "intervals--merge-insert",
+    "title": "Insert Interval",
+    "difficulty": "medium",
+    "categoryId": "intervals-greedy"
+  },
+  "interval-list-intersections": {
+    "sectionId": "intervals",
+    "groupId": "intervals--merge-insert",
+    "title": "Interval List Intersections",
+    "difficulty": "medium",
+    "categoryId": "intervals-greedy"
+  },
+  "non-overlapping-intervals": {
+    "sectionId": "intervals",
+    "groupId": "intervals--greedy-intervals",
+    "title": "Non-overlapping Intervals",
+    "difficulty": "medium",
+    "categoryId": "intervals-greedy"
+  },
+  "minimum-number-of-arrows-to-burst-balloons": {
+    "sectionId": "intervals",
+    "groupId": "intervals--greedy-intervals",
+    "title": "Minimum Number of Arrows to Burst Balloons",
+    "difficulty": "medium",
+    "categoryId": "intervals-greedy"
+  },
+  "meeting-rooms": {
+    "sectionId": "intervals",
+    "groupId": "intervals--meeting-rooms",
+    "title": "Meeting Rooms",
+    "difficulty": "easy",
+    "categoryId": "intervals-greedy"
+  },
+  "meeting-rooms-ii": {
+    "sectionId": "intervals",
+    "groupId": "intervals--meeting-rooms",
+    "title": "Meeting Rooms II",
+    "difficulty": "medium",
+    "categoryId": "intervals-greedy"
+  },
+  "employee-free-time": {
+    "sectionId": "intervals",
+    "groupId": "intervals--meeting-rooms",
+    "title": "Employee Free Time",
+    "difficulty": "hard",
+    "categoryId": "intervals-greedy"
+  },
+  "data-stream-as-disjoint-intervals": {
+    "sectionId": "intervals",
+    "groupId": "intervals--hard-intervals",
+    "title": "Data Stream as Disjoint Intervals",
+    "difficulty": "hard",
+    "categoryId": "intervals-greedy"
+  },
+  "implement-queue-using-stacks": {
+    "sectionId": "data-structure-design",
+    "groupId": "data-structure-design--stack-queue-design",
+    "title": "Implement Queue using Stacks",
+    "difficulty": "easy",
+    "categoryId": "advanced-structures"
+  },
+  "implement-stack-using-queues": {
+    "sectionId": "data-structure-design",
+    "groupId": "data-structure-design--stack-queue-design",
+    "title": "Implement Stack using Queues",
+    "difficulty": "easy",
+    "categoryId": "advanced-structures"
+  },
+  "design-circular-queue": {
+    "sectionId": "data-structure-design",
+    "groupId": "data-structure-design--stack-queue-design",
+    "title": "Design Circular Queue",
+    "difficulty": "medium",
+    "categoryId": "advanced-structures"
+  },
+  "design-circular-deque": {
+    "sectionId": "data-structure-design",
+    "groupId": "data-structure-design--stack-queue-design",
+    "title": "Design Circular Deque",
+    "difficulty": "medium",
+    "categoryId": "advanced-structures"
+  },
+  "logger-rate-limiter": {
+    "sectionId": "data-structure-design",
+    "groupId": "data-structure-design--rate-limiting-counters",
+    "title": "Logger Rate Limiter",
+    "difficulty": "easy",
+    "categoryId": "advanced-structures"
+  },
+  "design-hit-counter": {
+    "sectionId": "data-structure-design",
+    "groupId": "data-structure-design--rate-limiting-counters",
+    "title": "Design Hit Counter",
+    "difficulty": "medium",
+    "categoryId": "advanced-structures"
+  },
+  "time-based-key-value-store": {
+    "sectionId": "data-structure-design",
+    "groupId": "data-structure-design--key-value-stores",
+    "title": "Time Based Key-Value Store",
+    "difficulty": "medium",
+    "categoryId": "advanced-structures"
+  },
+  "snapshot-array": {
+    "sectionId": "data-structure-design",
+    "groupId": "data-structure-design--key-value-stores",
+    "title": "Snapshot Array",
+    "difficulty": "medium",
+    "categoryId": "advanced-structures"
+  },
+  "encode-and-decode-strings": {
+    "sectionId": "data-structure-design",
+    "groupId": "data-structure-design--key-value-stores",
+    "title": "Encode and Decode Strings",
+    "difficulty": "medium",
+    "categoryId": "advanced-structures"
+  },
+  "insert-delete-getrandom-o1": {
+    "sectionId": "data-structure-design",
+    "groupId": "data-structure-design--randomized-design",
+    "title": "Insert Delete GetRandom O(1)",
+    "difficulty": "medium",
+    "categoryId": "advanced-structures"
+  },
+  "design-browser-history": {
+    "sectionId": "data-structure-design",
+    "groupId": "data-structure-design--history-navigation",
+    "title": "Design Browser History",
+    "difficulty": "medium",
+    "categoryId": "advanced-structures"
+  },
+  "lru-cache": {
+    "sectionId": "data-structure-design",
+    "groupId": "data-structure-design--cache-design",
+    "title": "LRU Cache",
+    "difficulty": "medium",
+    "categoryId": "advanced-structures"
+  },
+  "lfu-cache": {
+    "sectionId": "data-structure-design",
+    "groupId": "data-structure-design--cache-design",
+    "title": "LFU Cache",
+    "difficulty": "hard",
+    "categoryId": "advanced-structures"
+  },
+  "design-twitter": {
+    "sectionId": "data-structure-design",
+    "groupId": "data-structure-design--complex-system-design",
+    "title": "Design Twitter",
+    "difficulty": "medium",
+    "categoryId": "advanced-structures"
+  },
+  "design-a-food-rating-system": {
+    "sectionId": "data-structure-design",
+    "groupId": "data-structure-design--complex-system-design",
+    "title": "Design a Food Rating System",
+    "difficulty": "medium",
+    "categoryId": "advanced-structures"
+  },
+  "maximum-frequency-stack": {
+    "sectionId": "data-structure-design",
+    "groupId": "data-structure-design--complex-system-design",
+    "title": "Maximum Frequency Stack",
+    "difficulty": "hard",
+    "categoryId": "advanced-structures"
+  },
+  "max-stack": {
+    "sectionId": "data-structure-design",
+    "groupId": "data-structure-design--complex-system-design",
+    "title": "Max Stack",
+    "difficulty": "hard",
+    "categoryId": "advanced-structures"
+  },
+  "all-oone-data-structure": {
+    "sectionId": "data-structure-design",
+    "groupId": "data-structure-design--complex-system-design",
+    "title": "All O`one Data Structure",
+    "difficulty": "hard",
+    "categoryId": "advanced-structures"
+  },
+  "range-module": {
+    "sectionId": "data-structure-design",
+    "groupId": "data-structure-design--complex-system-design",
+    "title": "Range Module",
+    "difficulty": "hard",
+    "categoryId": "advanced-structures"
+  },
+  "design-search-autocomplete-system": {
+    "sectionId": "data-structure-design",
+    "groupId": "data-structure-design--complex-system-design",
+    "title": "Design Search Autocomplete System",
+    "difficulty": "hard",
+    "categoryId": "advanced-structures"
+  },
+  "design-in-memory-file-system": {
+    "sectionId": "data-structure-design",
+    "groupId": "data-structure-design--complex-system-design",
+    "title": "Design In-Memory File System",
+    "difficulty": "hard",
+    "categoryId": "advanced-structures"
+  },
+  "design-a-text-editor": {
+    "sectionId": "data-structure-design",
+    "groupId": "data-structure-design--complex-system-design",
+    "title": "Design a Text Editor",
+    "difficulty": "hard",
+    "categoryId": "advanced-structures"
+  },
+  "assign-cookies": {
+    "sectionId": "greedy",
+    "groupId": "greedy--selection-greedy",
+    "title": "Assign Cookies",
+    "difficulty": "easy",
+    "categoryId": "intervals-greedy"
+  },
+  "apple-redistribution-into-boxes": {
+    "sectionId": "greedy",
+    "groupId": "greedy--selection-greedy",
+    "title": "Apple Redistribution into Boxes",
+    "difficulty": "easy",
+    "categoryId": "intervals-greedy"
+  },
+  "jump-game-ii": {
+    "sectionId": "greedy",
+    "groupId": "greedy--jump-problems",
+    "title": "Jump Game II",
+    "difficulty": "medium",
+    "categoryId": "intervals-greedy"
+  },
+  "jump-game": {
+    "sectionId": "greedy",
+    "groupId": "greedy--jump-problems",
+    "title": "Jump Game",
+    "difficulty": "medium",
+    "categoryId": "intervals-greedy"
+  },
+  "jump-game-vii": {
+    "sectionId": "greedy",
+    "groupId": "greedy--jump-problems",
+    "title": "Jump Game VII",
+    "difficulty": "medium",
+    "categoryId": "intervals-greedy"
+  },
+  "minimum-add-to-make-parentheses-valid": {
+    "sectionId": "greedy",
+    "groupId": "greedy--parentheses-string",
+    "title": "Minimum Add to Make Parentheses Valid",
+    "difficulty": "medium",
+    "categoryId": "intervals-greedy"
+  },
+  "maximum-score-from-removing-substrings": {
+    "sectionId": "greedy",
+    "groupId": "greedy--parentheses-string",
+    "title": "Maximum Score From Removing Substrings",
+    "difficulty": "medium",
+    "categoryId": "intervals-greedy"
+  },
+  "gas-station": {
+    "sectionId": "greedy",
+    "groupId": "greedy--scheduling",
+    "title": "Gas Station",
+    "difficulty": "medium",
+    "categoryId": "intervals-greedy"
+  },
+  "task-scheduler": {
+    "sectionId": "greedy",
+    "groupId": "greedy--scheduling",
+    "title": "Task Scheduler",
+    "difficulty": "medium",
+    "categoryId": "intervals-greedy"
+  },
+  "queue-reconstruction-by-height": {
+    "sectionId": "greedy",
+    "groupId": "greedy--scheduling",
+    "title": "Queue Reconstruction by Height",
+    "difficulty": "medium",
+    "categoryId": "intervals-greedy"
+  },
+  "avoid-flood-in-the-city": {
+    "sectionId": "greedy",
+    "groupId": "greedy--scheduling",
+    "title": "Avoid Flood in The City",
+    "difficulty": "medium",
+    "categoryId": "intervals-greedy"
+  },
+  "most-profit-assigning-work": {
+    "sectionId": "greedy",
+    "groupId": "greedy--scheduling",
+    "title": "Most Profit Assigning Work",
+    "difficulty": "medium",
+    "categoryId": "intervals-greedy"
+  },
+  "maximum-swap": {
+    "sectionId": "greedy",
+    "groupId": "greedy--array-greedy",
+    "title": "Maximum Swap",
+    "difficulty": "medium",
+    "categoryId": "intervals-greedy"
+  },
+  "maximum-matrix-sum": {
+    "sectionId": "greedy",
+    "groupId": "greedy--array-greedy",
+    "title": "Maximum Matrix Sum",
+    "difficulty": "medium",
+    "categoryId": "intervals-greedy"
+  },
+  "candy": {
+    "sectionId": "greedy",
+    "groupId": "greedy--hard-greedy",
+    "title": "Candy",
+    "difficulty": "hard",
+    "categoryId": "intervals-greedy"
+  },
+  "minimum-number-of-refueling-stops": {
+    "sectionId": "greedy",
+    "groupId": "greedy--hard-greedy",
+    "title": "Minimum Number of Refueling Stops",
+    "difficulty": "hard",
+    "categoryId": "intervals-greedy"
+  },
+  "minimum-cost-to-hire-k-workers": {
+    "sectionId": "greedy",
+    "groupId": "greedy--hard-greedy",
+    "title": "Minimum Cost to Hire K Workers",
+    "difficulty": "hard",
+    "categoryId": "intervals-greedy"
+  },
+  "set-intersection-size-at-least-two": {
+    "sectionId": "greedy",
+    "groupId": "greedy--hard-greedy",
+    "title": "Set Intersection Size At Least Two",
+    "difficulty": "hard",
+    "categoryId": "intervals-greedy"
+  },
+  "flood-fill": {
+    "sectionId": "graphs",
+    "groupId": "graphs--dfs-problems",
+    "title": "Flood Fill",
+    "difficulty": "easy",
+    "categoryId": "graphs"
+  },
+  "number-of-islands": {
+    "sectionId": "graphs",
+    "groupId": "graphs--dfs-problems",
+    "title": "Number of Islands",
+    "difficulty": "medium",
+    "categoryId": "graphs"
+  },
+  "number-of-distinct-islands": {
+    "sectionId": "graphs",
+    "groupId": "graphs--dfs-problems",
+    "title": "Number of Distinct Islands",
+    "difficulty": "medium",
+    "categoryId": "graphs"
+  },
+  "time-needed-to-inform-all-employees": {
+    "sectionId": "graphs",
+    "groupId": "graphs--dfs-problems",
+    "title": "Time Needed to Inform All Employees",
+    "difficulty": "medium",
+    "categoryId": "graphs"
+  },
+  "all-paths-from-source-to-target": {
+    "sectionId": "graphs",
+    "groupId": "graphs--dfs-problems",
+    "title": "All Paths From Source to Target",
+    "difficulty": "medium",
+    "categoryId": "graphs"
+  },
+  "clone-graph": {
+    "sectionId": "graphs",
+    "groupId": "graphs--dfs-problems",
+    "title": "Clone Graph",
+    "difficulty": "medium",
+    "categoryId": "graphs"
+  },
+  "is-graph-bipartite": {
+    "sectionId": "graphs",
+    "groupId": "graphs--dfs-problems",
+    "title": "Is Graph Bipartite?",
+    "difficulty": "medium",
+    "categoryId": "graphs"
+  },
+  "all-nodes-distance-k-in-binary-tree": {
+    "sectionId": "graphs",
+    "groupId": "graphs--dfs-problems",
+    "title": "All Nodes Distance K in Binary Tree",
+    "difficulty": "medium",
+    "categoryId": "graphs"
+  },
+  "employee-importance": {
+    "sectionId": "graphs",
+    "groupId": "graphs--dfs-problems",
+    "title": "Employee Importance",
+    "difficulty": "medium",
+    "categoryId": "graphs"
+  },
+  "surrounded-regions": {
+    "sectionId": "graphs",
+    "groupId": "graphs--dfs-problems",
+    "title": "Surrounded Regions",
+    "difficulty": "medium",
+    "categoryId": "graphs"
+  },
+  "pacific-atlantic-water-flow": {
+    "sectionId": "graphs",
+    "groupId": "graphs--dfs-problems",
+    "title": "Pacific Atlantic Water Flow",
+    "difficulty": "medium",
+    "categoryId": "graphs"
+  },
+  "word-search": {
+    "sectionId": "graphs",
+    "groupId": "graphs--dfs-problems",
+    "title": "Word Search",
+    "difficulty": "medium",
+    "categoryId": "graphs"
+  },
+  "number-of-enclaves": {
+    "sectionId": "graphs",
+    "groupId": "graphs--dfs-problems",
+    "title": "Number of Enclaves",
+    "difficulty": "medium",
+    "categoryId": "graphs"
+  },
+  "making-a-large-island": {
+    "sectionId": "graphs",
+    "groupId": "graphs--dfs-problems",
+    "title": "Making A Large Island",
+    "difficulty": "hard",
+    "categoryId": "graphs"
+  },
+  "critical-connections-in-a-network": {
+    "sectionId": "graphs",
+    "groupId": "graphs--dfs-problems",
+    "title": "Critical Connections in a Network",
+    "difficulty": "hard",
+    "categoryId": "graphs"
+  },
+  "longest-path-with-different-adjacent-characters": {
+    "sectionId": "graphs",
+    "groupId": "graphs--dfs-problems",
+    "title": "Longest Path With Different Adjacent Characters",
+    "difficulty": "hard",
+    "categoryId": "graphs"
+  },
+  "rotting-oranges": {
+    "sectionId": "graphs",
+    "groupId": "graphs--bfs-problems",
+    "title": "Rotting Oranges",
+    "difficulty": "medium",
+    "categoryId": "graphs"
+  },
+  "01-matrix": {
+    "sectionId": "graphs",
+    "groupId": "graphs--bfs-problems",
+    "title": "01 Matrix",
+    "difficulty": "medium",
+    "categoryId": "graphs"
+  },
+  "open-the-lock": {
+    "sectionId": "graphs",
+    "groupId": "graphs--bfs-problems",
+    "title": "Open the Lock",
+    "difficulty": "medium",
+    "categoryId": "graphs"
+  },
+  "snakes-and-ladders": {
+    "sectionId": "graphs",
+    "groupId": "graphs--bfs-problems",
+    "title": "Snakes and Ladders",
+    "difficulty": "medium",
+    "categoryId": "graphs"
+  },
+  "minimum-genetic-mutation": {
+    "sectionId": "graphs",
+    "groupId": "graphs--bfs-problems",
+    "title": "Minimum Genetic Mutation",
+    "difficulty": "medium",
+    "categoryId": "graphs"
+  },
+  "walls-and-gates": {
+    "sectionId": "graphs",
+    "groupId": "graphs--bfs-problems",
+    "title": "Walls and Gates",
+    "difficulty": "medium",
+    "categoryId": "graphs"
+  },
+  "minimum-knight-moves": {
+    "sectionId": "graphs",
+    "groupId": "graphs--bfs-problems",
+    "title": "Minimum Knight Moves",
+    "difficulty": "medium",
+    "categoryId": "graphs"
+  },
+  "shortest-path-in-binary-matrix": {
+    "sectionId": "graphs",
+    "groupId": "graphs--bfs-problems",
+    "title": "Shortest Path in Binary Matrix",
+    "difficulty": "medium",
+    "categoryId": "graphs"
+  },
+  "path-with-maximum-minimum-value": {
+    "sectionId": "graphs",
+    "groupId": "graphs--bfs-problems",
+    "title": "Path With Maximum Minimum Value",
+    "difficulty": "medium",
+    "categoryId": "graphs"
+  },
+  "word-ladder": {
+    "sectionId": "graphs",
+    "groupId": "graphs--bfs-problems",
+    "title": "Word Ladder",
+    "difficulty": "hard",
+    "categoryId": "graphs"
+  },
+  "bus-routes": {
+    "sectionId": "graphs",
+    "groupId": "graphs--bfs-problems",
+    "title": "Bus Routes",
+    "difficulty": "hard",
+    "categoryId": "graphs"
+  },
+  "minimum-obstacle-removal-to-reach-corner": {
+    "sectionId": "graphs",
+    "groupId": "graphs--bfs-problems",
+    "title": "Minimum Obstacle Removal to Reach Corner",
+    "difficulty": "hard",
+    "categoryId": "graphs"
+  },
+  "course-schedule": {
+    "sectionId": "graphs",
+    "groupId": "graphs--topological-sort",
+    "title": "Course Schedule",
+    "difficulty": "medium",
+    "categoryId": "graphs"
+  },
+  "course-schedule-ii": {
+    "sectionId": "graphs",
+    "groupId": "graphs--topological-sort",
+    "title": "Course Schedule II",
+    "difficulty": "medium",
+    "categoryId": "graphs"
+  },
+  "find-all-possible-recipes-from-given-supplies": {
+    "sectionId": "graphs",
+    "groupId": "graphs--topological-sort",
+    "title": "Find All Possible Recipes from Given Supplies",
+    "difficulty": "medium",
+    "categoryId": "graphs"
+  },
+  "alien-dictionary": {
+    "sectionId": "graphs",
+    "groupId": "graphs--topological-sort",
+    "title": "Alien Dictionary",
+    "difficulty": "hard",
+    "categoryId": "graphs"
+  },
+  "sequence-reconstruction": {
+    "sectionId": "graphs",
+    "groupId": "graphs--topological-sort",
+    "title": "Sequence Reconstruction",
+    "difficulty": "hard",
+    "categoryId": "graphs"
+  },
+  "number-of-connected-components-in-an-undirected-graph": {
+    "sectionId": "graphs",
+    "groupId": "graphs--union-find",
+    "title": "Number of Connected Components in an Undirected Graph",
+    "difficulty": "medium",
+    "categoryId": "graphs"
+  },
+  "number-of-provinces": {
+    "sectionId": "graphs",
+    "groupId": "graphs--union-find",
+    "title": "Number of Provinces",
+    "difficulty": "medium",
+    "categoryId": "graphs"
+  },
+  "redundant-connection": {
+    "sectionId": "graphs",
+    "groupId": "graphs--union-find",
+    "title": "Redundant Connection",
+    "difficulty": "medium",
+    "categoryId": "graphs"
+  },
+  "accounts-merge": {
+    "sectionId": "graphs",
+    "groupId": "graphs--union-find",
+    "title": "Accounts Merge",
+    "difficulty": "medium",
+    "categoryId": "graphs"
+  },
+  "lexicographically-smallest-equivalent-string": {
+    "sectionId": "graphs",
+    "groupId": "graphs--union-find",
+    "title": "Lexicographically Smallest Equivalent String",
+    "difficulty": "medium",
+    "categoryId": "graphs"
+  },
+  "most-stones-removed-with-same-row-or-column": {
+    "sectionId": "graphs",
+    "groupId": "graphs--union-find",
+    "title": "Most Stones Removed with Same Row or Column",
+    "difficulty": "medium",
+    "categoryId": "graphs"
+  },
+  "regions-cut-by-slashes": {
+    "sectionId": "graphs",
+    "groupId": "graphs--union-find",
+    "title": "Regions Cut By Slashes",
+    "difficulty": "medium",
+    "categoryId": "graphs"
+  },
+  "min-cost-to-connect-all-points": {
+    "sectionId": "graphs",
+    "groupId": "graphs--minimum-spanning-tree",
+    "title": "Min Cost to Connect All Points",
+    "difficulty": "medium",
+    "categoryId": "graphs"
+  },
+  "connecting-cities-with-minimum-cost": {
+    "sectionId": "graphs",
+    "groupId": "graphs--minimum-spanning-tree",
+    "title": "Connecting Cities With Minimum Cost",
+    "difficulty": "medium",
+    "categoryId": "graphs"
+  },
+  "optimize-water-distribution-in-a-village": {
+    "sectionId": "graphs",
+    "groupId": "graphs--minimum-spanning-tree",
+    "title": "Optimize Water Distribution in a Village",
+    "difficulty": "hard",
+    "categoryId": "graphs"
+  },
+  "find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree": {
+    "sectionId": "graphs",
+    "groupId": "graphs--minimum-spanning-tree",
+    "title": "Find Critical and Pseudo-Critical Edges in Minimum Spanning Tree",
+    "difficulty": "hard",
+    "categoryId": "graphs"
+  },
+  "maximize-spanning-tree-stability-with-upgrades": {
+    "sectionId": "graphs",
+    "groupId": "graphs--minimum-spanning-tree",
+    "title": "Maximize Spanning Tree Stability with Upgrades",
+    "difficulty": "hard",
+    "categoryId": "graphs"
+  },
+  "network-delay-time": {
+    "sectionId": "graphs",
+    "groupId": "graphs--shortest-path",
+    "title": "Network Delay Time",
+    "difficulty": "medium",
+    "categoryId": "graphs"
+  },
+  "cheapest-flights-within-k-stops": {
+    "sectionId": "graphs",
+    "groupId": "graphs--shortest-path",
+    "title": "Cheapest Flights Within K Stops",
+    "difficulty": "medium",
+    "categoryId": "graphs"
+  },
+  "path-with-maximum-probability": {
+    "sectionId": "graphs",
+    "groupId": "graphs--shortest-path",
+    "title": "Path with Maximum Probability",
+    "difficulty": "medium",
+    "categoryId": "graphs"
+  },
+  "path-with-minimum-effort": {
+    "sectionId": "graphs",
+    "groupId": "graphs--shortest-path",
+    "title": "Path With Minimum Effort",
+    "difficulty": "medium",
+    "categoryId": "graphs"
+  },
+  "the-maze-ii": {
+    "sectionId": "graphs",
+    "groupId": "graphs--shortest-path",
+    "title": "The Maze II",
+    "difficulty": "medium",
+    "categoryId": "graphs"
+  },
+  "minimum-cost-to-convert-string-i": {
+    "sectionId": "graphs",
+    "groupId": "graphs--shortest-path",
+    "title": "Minimum Cost to Convert String I",
+    "difficulty": "medium",
+    "categoryId": "graphs"
+  },
+  "minimum-cost-path-with-edge-reversals": {
+    "sectionId": "graphs",
+    "groupId": "graphs--shortest-path",
+    "title": "Minimum Cost Path with Edge Reversals",
+    "difficulty": "medium",
+    "categoryId": "graphs"
+  },
+  "find-minimum-time-to-reach-last-room-i": {
+    "sectionId": "graphs",
+    "groupId": "graphs--shortest-path",
+    "title": "Find Minimum Time to Reach Last Room I",
+    "difficulty": "medium",
+    "categoryId": "graphs"
+  },
+  "swim-in-rising-water": {
+    "sectionId": "graphs",
+    "groupId": "graphs--shortest-path",
+    "title": "Swim in Rising Water",
+    "difficulty": "hard",
+    "categoryId": "graphs"
+  },
+  "minimum-cost-to-make-at-least-one-valid-path-in-a-grid": {
+    "sectionId": "graphs",
+    "groupId": "graphs--shortest-path",
+    "title": "Minimum Cost to Make at Least One Valid Path in a Grid",
+    "difficulty": "hard",
+    "categoryId": "graphs"
+  },
+  "minimum-weighted-subgraph-with-the-required-paths": {
+    "sectionId": "graphs",
+    "groupId": "graphs--shortest-path",
+    "title": "Minimum Weighted Subgraph With the Required Paths",
+    "difficulty": "hard",
+    "categoryId": "graphs"
+  },
+  "reconstruct-itinerary": {
+    "sectionId": "graphs",
+    "groupId": "graphs--eulerian-circuit",
+    "title": "Reconstruct Itinerary",
+    "difficulty": "hard",
+    "categoryId": "graphs"
+  },
+  "cracking-the-safe": {
+    "sectionId": "graphs",
+    "groupId": "graphs--eulerian-circuit",
+    "title": "Cracking the Safe",
+    "difficulty": "hard",
+    "categoryId": "graphs"
+  },
+  "valid-arrangement-of-pairs": {
+    "sectionId": "graphs",
+    "groupId": "graphs--eulerian-circuit",
+    "title": "Valid Arrangement of Pairs",
+    "difficulty": "hard",
+    "categoryId": "graphs"
+  },
+  "fibonacci-number": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--1-d-dp",
+    "title": "Fibonacci Number",
+    "difficulty": "easy",
+    "categoryId": "dynamic-programming"
+  },
+  "climbing-stairs": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--1-d-dp",
+    "title": "Climbing Stairs",
+    "difficulty": "easy",
+    "categoryId": "dynamic-programming"
+  },
+  "min-cost-climbing-stairs": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--1-d-dp",
+    "title": "Min Cost Climbing Stairs",
+    "difficulty": "easy",
+    "categoryId": "dynamic-programming"
+  },
+  "house-robber": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--1-d-dp",
+    "title": "House Robber",
+    "difficulty": "medium",
+    "categoryId": "dynamic-programming"
+  },
+  "house-robber-ii": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--1-d-dp",
+    "title": "House Robber II",
+    "difficulty": "medium",
+    "categoryId": "dynamic-programming"
+  },
+  "maximum-length-of-pair-chain": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--1-d-dp",
+    "title": "Maximum Length of Pair Chain",
+    "difficulty": "medium",
+    "categoryId": "dynamic-programming"
+  },
+  "delete-and-earn": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--1-d-dp",
+    "title": "Delete and Earn",
+    "difficulty": "medium",
+    "categoryId": "dynamic-programming"
+  },
+  "integer-break": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--1-d-dp",
+    "title": "Integer Break",
+    "difficulty": "medium",
+    "categoryId": "dynamic-programming"
+  },
+  "greatest-sum-divisible-by-three": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--1-d-dp",
+    "title": "Greatest Sum Divisible by Three",
+    "difficulty": "medium",
+    "categoryId": "dynamic-programming"
+  },
+  "number-of-ways-to-paint-n-3-grid": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--1-d-dp",
+    "title": "Number of Ways to Paint N \u00d7 3 Grid",
+    "difficulty": "hard",
+    "categoryId": "dynamic-programming"
+  },
+  "partition-equal-subset-sum": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--0-1-knapsack",
+    "title": "Partition Equal Subset Sum",
+    "difficulty": "medium",
+    "categoryId": "dynamic-programming"
+  },
+  "target-sum": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--0-1-knapsack",
+    "title": "Target Sum",
+    "difficulty": "medium",
+    "categoryId": "dynamic-programming"
+  },
+  "last-stone-weight-ii": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--0-1-knapsack",
+    "title": "Last Stone Weight II",
+    "difficulty": "medium",
+    "categoryId": "dynamic-programming"
+  },
+  "ones-and-zeroes": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--0-1-knapsack",
+    "title": "Ones and Zeroes",
+    "difficulty": "medium",
+    "categoryId": "dynamic-programming"
+  },
+  "profitable-schemes": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--0-1-knapsack",
+    "title": "Profitable Schemes",
+    "difficulty": "hard",
+    "categoryId": "dynamic-programming"
+  },
+  "coin-change": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--unbounded-knapsack",
+    "title": "Coin Change",
+    "difficulty": "medium",
+    "categoryId": "dynamic-programming"
+  },
+  "coin-change-ii": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--unbounded-knapsack",
+    "title": "Coin Change II",
+    "difficulty": "medium",
+    "categoryId": "dynamic-programming"
+  },
+  "perfect-squares": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--unbounded-knapsack",
+    "title": "Perfect Squares",
+    "difficulty": "medium",
+    "categoryId": "dynamic-programming"
+  },
+  "minimum-cost-for-tickets": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--unbounded-knapsack",
+    "title": "Minimum Cost For Tickets",
+    "difficulty": "medium",
+    "categoryId": "dynamic-programming"
+  },
+  "longest-increasing-subsequence": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--lis",
+    "title": "Longest Increasing Subsequence",
+    "difficulty": "medium",
+    "categoryId": "dynamic-programming"
+  },
+  "number-of-longest-increasing-subsequence": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--lis",
+    "title": "Number of Longest Increasing Subsequence",
+    "difficulty": "medium",
+    "categoryId": "dynamic-programming"
+  },
+  "longest-string-chain": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--lis",
+    "title": "Longest String Chain",
+    "difficulty": "medium",
+    "categoryId": "dynamic-programming"
+  },
+  "longest-arithmetic-subsequence": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--lis",
+    "title": "Longest Arithmetic Subsequence",
+    "difficulty": "medium",
+    "categoryId": "dynamic-programming"
+  },
+  "russian-doll-envelopes": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--lis",
+    "title": "Russian Doll Envelopes",
+    "difficulty": "hard",
+    "categoryId": "dynamic-programming"
+  },
+  "pascals-triangle": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--2d-grid-dp",
+    "title": "Pascal's Triangle",
+    "difficulty": "easy",
+    "categoryId": "dynamic-programming"
+  },
+  "unique-paths-ii": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--2d-grid-dp",
+    "title": "Unique Paths II",
+    "difficulty": "medium",
+    "categoryId": "dynamic-programming"
+  },
+  "minimum-path-sum": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--2d-grid-dp",
+    "title": "Minimum Path Sum",
+    "difficulty": "medium",
+    "categoryId": "dynamic-programming"
+  },
+  "triangle": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--2d-grid-dp",
+    "title": "Triangle",
+    "difficulty": "medium",
+    "categoryId": "dynamic-programming"
+  },
+  "count-square-submatrices-with-all-ones": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--2d-grid-dp",
+    "title": "Count Square Submatrices with All Ones",
+    "difficulty": "medium",
+    "categoryId": "dynamic-programming"
+  },
+  "maximum-number-of-points-with-cost": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--2d-grid-dp",
+    "title": "Maximum Number of Points with Cost",
+    "difficulty": "medium",
+    "categoryId": "dynamic-programming"
+  },
+  "unique-paths": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--2d-grid-dp",
+    "title": "Unique Paths",
+    "difficulty": "medium",
+    "categoryId": "dynamic-programming"
+  },
+  "maximal-square": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--2d-grid-dp",
+    "title": "Maximal Square",
+    "difficulty": "medium",
+    "categoryId": "dynamic-programming"
+  },
+  "paint-house": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--2d-grid-dp",
+    "title": "Paint House",
+    "difficulty": "medium",
+    "categoryId": "dynamic-programming"
+  },
+  "minimum-falling-path-sum": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--2d-grid-dp",
+    "title": "Minimum Falling Path Sum",
+    "difficulty": "medium",
+    "categoryId": "dynamic-programming"
+  },
+  "burst-balloons": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--2d-grid-dp",
+    "title": "Burst Balloons",
+    "difficulty": "hard",
+    "categoryId": "dynamic-programming"
+  },
+  "maximum-profit-in-job-scheduling": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--2d-grid-dp",
+    "title": "Maximum Profit in Job Scheduling",
+    "difficulty": "hard",
+    "categoryId": "dynamic-programming"
+  },
+  "cherry-pickup": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--2d-grid-dp",
+    "title": "Cherry Pickup",
+    "difficulty": "hard",
+    "categoryId": "dynamic-programming"
+  },
+  "longest-increasing-path-in-a-matrix": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--2d-grid-dp",
+    "title": "Longest Increasing Path in a Matrix",
+    "difficulty": "hard",
+    "categoryId": "dynamic-programming"
+  },
+  "remove-boxes": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--2d-grid-dp",
+    "title": "Remove Boxes",
+    "difficulty": "hard",
+    "categoryId": "dynamic-programming"
+  },
+  "maximal-rectangle": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--2d-grid-dp",
+    "title": "Maximal Rectangle",
+    "difficulty": "hard",
+    "categoryId": "dynamic-programming"
+  },
+  "dungeon-game": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--2d-grid-dp",
+    "title": "Dungeon Game",
+    "difficulty": "hard",
+    "categoryId": "dynamic-programming"
+  },
+  "painting-a-grid-with-three-different-colors": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--2d-grid-dp",
+    "title": "Painting a Grid With Three Different Colors",
+    "difficulty": "hard",
+    "categoryId": "dynamic-programming"
+  },
+  "minimum-cost-path-with-teleportations": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--2d-grid-dp",
+    "title": "Minimum Cost Path with Teleportations",
+    "difficulty": "hard",
+    "categoryId": "dynamic-programming"
+  },
+  "frog-jump": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--2d-grid-dp",
+    "title": "Frog Jump",
+    "difficulty": "hard",
+    "categoryId": "dynamic-programming"
+  },
+  "optimal-account-balancing": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--2d-grid-dp",
+    "title": "Optimal Account Balancing",
+    "difficulty": "hard",
+    "categoryId": "dynamic-programming"
+  },
+  "minimum-difficulty-of-a-job-schedule": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--2d-grid-dp",
+    "title": "Minimum Difficulty of a Job Schedule",
+    "difficulty": "hard",
+    "categoryId": "dynamic-programming"
+  },
+  "minimum-cost-to-cut-a-stick": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--2d-grid-dp",
+    "title": "Minimum Cost to Cut a Stick",
+    "difficulty": "hard",
+    "categoryId": "dynamic-programming"
+  },
+  "longest-common-subsequence": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--string-dp",
+    "title": "Longest Common Subsequence",
+    "difficulty": "medium",
+    "categoryId": "dynamic-programming"
+  },
+  "edit-distance": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--string-dp",
+    "title": "Edit Distance",
+    "difficulty": "medium",
+    "categoryId": "dynamic-programming"
+  },
+  "longest-palindromic-subsequence": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--string-dp",
+    "title": "Longest Palindromic Subsequence",
+    "difficulty": "medium",
+    "categoryId": "dynamic-programming"
+  },
+  "decode-ways": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--string-dp",
+    "title": "Decode Ways",
+    "difficulty": "medium",
+    "categoryId": "dynamic-programming"
+  },
+  "word-break": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--string-dp",
+    "title": "Word Break",
+    "difficulty": "medium",
+    "categoryId": "dynamic-programming"
+  },
+  "interleaving-string": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--string-dp",
+    "title": "Interleaving String",
+    "difficulty": "medium",
+    "categoryId": "dynamic-programming"
+  },
+  "minimum-deletions-to-make-string-balanced": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--string-dp",
+    "title": "Minimum Deletions to Make String Balanced",
+    "difficulty": "medium",
+    "categoryId": "dynamic-programming"
+  },
+  "wildcard-matching": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--string-dp",
+    "title": "Wildcard Matching",
+    "difficulty": "hard",
+    "categoryId": "dynamic-programming"
+  },
+  "distinct-subsequences": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--string-dp",
+    "title": "Distinct Subsequences",
+    "difficulty": "hard",
+    "categoryId": "dynamic-programming"
+  },
+  "palindrome-partitioning-ii": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--string-dp",
+    "title": "Palindrome Partitioning II",
+    "difficulty": "hard",
+    "categoryId": "dynamic-programming"
+  },
+  "word-break-ii": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--string-dp",
+    "title": "Word Break II",
+    "difficulty": "hard",
+    "categoryId": "dynamic-programming"
+  },
+  "regular-expression-matching": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--string-dp",
+    "title": "Regular Expression Matching",
+    "difficulty": "hard",
+    "categoryId": "dynamic-programming"
+  },
+  "strange-printer": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--string-dp",
+    "title": "Strange Printer",
+    "difficulty": "hard",
+    "categoryId": "dynamic-programming"
+  },
+  "shortest-common-supersequence": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--string-dp",
+    "title": "Shortest Common Supersequence",
+    "difficulty": "hard",
+    "categoryId": "dynamic-programming"
+  },
+  "house-robber-iii": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--tree-graph-dp",
+    "title": "House Robber III",
+    "difficulty": "medium",
+    "categoryId": "dynamic-programming"
+  },
+  "unique-binary-search-trees-ii": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--tree-graph-dp",
+    "title": "Unique Binary Search Trees II",
+    "difficulty": "medium",
+    "categoryId": "dynamic-programming"
+  },
+  "number-of-ways-to-arrive-at-destination": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--tree-graph-dp",
+    "title": "Number of Ways to Arrive at Destination",
+    "difficulty": "medium",
+    "categoryId": "dynamic-programming"
+  },
+  "binary-tree-cameras": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--tree-graph-dp",
+    "title": "Binary Tree Cameras",
+    "difficulty": "hard",
+    "categoryId": "dynamic-programming"
+  },
+  "sum-of-distances-in-tree": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--tree-graph-dp",
+    "title": "Sum of Distances in Tree",
+    "difficulty": "hard",
+    "categoryId": "dynamic-programming"
+  },
+  "minimum-number-of-work-sessions-to-finish-the-tasks": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--bitmask-dp",
+    "title": "Minimum Number of Work Sessions to Finish the Tasks",
+    "difficulty": "medium",
+    "categoryId": "dynamic-programming"
+  },
+  "fair-distribution-of-cookies": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--bitmask-dp",
+    "title": "Fair Distribution of Cookies",
+    "difficulty": "medium",
+    "categoryId": "dynamic-programming"
+  },
+  "campus-bikes-ii": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--bitmask-dp",
+    "title": "Campus Bikes II",
+    "difficulty": "medium",
+    "categoryId": "dynamic-programming"
+  },
+  "partition-to-k-equal-sum-subsets": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--bitmask-dp",
+    "title": "Partition to K Equal Sum Subsets",
+    "difficulty": "medium",
+    "categoryId": "dynamic-programming"
+  },
+  "shortest-path-visiting-all-nodes": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--bitmask-dp",
+    "title": "Shortest Path Visiting All Nodes",
+    "difficulty": "hard",
+    "categoryId": "dynamic-programming"
+  },
+  "count-numbers-with-unique-digits": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--digit-dp",
+    "title": "Count Numbers with Unique Digits",
+    "difficulty": "medium",
+    "categoryId": "dynamic-programming"
+  },
+  "number-of-digit-one": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--digit-dp",
+    "title": "Number of Digit One",
+    "difficulty": "hard",
+    "categoryId": "dynamic-programming"
+  },
+  "numbers-at-most-n-given-digit-set": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--digit-dp",
+    "title": "Numbers At Most N Given Digit Set",
+    "difficulty": "hard",
+    "categoryId": "dynamic-programming"
+  },
+  "knight-probability-in-chessboard": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--probability-dp",
+    "title": "Knight Probability in Chessboard",
+    "difficulty": "medium",
+    "categoryId": "dynamic-programming"
+  },
+  "soup-servings": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--probability-dp",
+    "title": "Soup Servings",
+    "difficulty": "medium",
+    "categoryId": "dynamic-programming"
+  },
+  "new-21-game": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--probability-dp",
+    "title": "New 21 Game",
+    "difficulty": "medium",
+    "categoryId": "dynamic-programming"
+  },
+  "best-time-to-buy-and-sell-stock-with-cooldown": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--state-machine-dp",
+    "title": "Best Time to Buy and Sell Stock with Cooldown",
+    "difficulty": "medium",
+    "categoryId": "dynamic-programming"
+  },
+  "best-time-to-buy-and-sell-stock-with-transaction-fee": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--state-machine-dp",
+    "title": "Best Time to Buy and Sell Stock with Transaction Fee",
+    "difficulty": "medium",
+    "categoryId": "dynamic-programming"
+  },
+  "best-time-to-buy-and-sell-stock-iii": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--state-machine-dp",
+    "title": "Best Time to Buy and Sell Stock III",
+    "difficulty": "hard",
+    "categoryId": "dynamic-programming"
+  },
+  "best-time-to-buy-and-sell-stock-iv": {
+    "sectionId": "dynamic-programming",
+    "groupId": "dynamic-programming--state-machine-dp",
+    "title": "Best Time to Buy and Sell Stock IV",
+    "difficulty": "hard",
+    "categoryId": "dynamic-programming"
+  },
+  "palindrome-number": {
+    "sectionId": "maths-geometry",
+    "groupId": "maths-geometry--number-basics",
+    "title": "Palindrome Number",
+    "difficulty": "easy",
+    "categoryId": "advanced-structures"
+  },
+  "plus-one": {
+    "sectionId": "maths-geometry",
+    "groupId": "maths-geometry--number-basics",
+    "title": "Plus One",
+    "difficulty": "easy",
+    "categoryId": "advanced-structures"
+  },
+  "roman-to-integer": {
+    "sectionId": "maths-geometry",
+    "groupId": "maths-geometry--number-basics",
+    "title": "Roman to Integer",
+    "difficulty": "easy",
+    "categoryId": "advanced-structures"
+  },
+  "excel-sheet-column-title": {
+    "sectionId": "maths-geometry",
+    "groupId": "maths-geometry--number-basics",
+    "title": "Excel Sheet Column Title",
+    "difficulty": "easy",
+    "categoryId": "advanced-structures"
+  },
+  "greatest-common-divisor-of-strings": {
+    "sectionId": "maths-geometry",
+    "groupId": "maths-geometry--number-basics",
+    "title": "Greatest Common Divisor of Strings",
+    "difficulty": "easy",
+    "categoryId": "advanced-structures"
+  },
+  "ugly-number": {
+    "sectionId": "maths-geometry",
+    "groupId": "maths-geometry--number-properties",
+    "title": "Ugly Number",
+    "difficulty": "easy",
+    "categoryId": "advanced-structures"
+  },
+  "ugly-number-ii": {
+    "sectionId": "maths-geometry",
+    "groupId": "maths-geometry--number-properties",
+    "title": "Ugly Number II",
+    "difficulty": "medium",
+    "categoryId": "advanced-structures"
+  },
+  "count-primes": {
+    "sectionId": "maths-geometry",
+    "groupId": "maths-geometry--number-properties",
+    "title": "Count Primes",
+    "difficulty": "medium",
+    "categoryId": "advanced-structures"
+  },
+  "count-good-numbers": {
+    "sectionId": "maths-geometry",
+    "groupId": "maths-geometry--number-properties",
+    "title": "Count Good Numbers",
+    "difficulty": "medium",
+    "categoryId": "advanced-structures"
+  },
+  "reverse-integer": {
+    "sectionId": "maths-geometry",
+    "groupId": "maths-geometry--math-operations",
+    "title": "Reverse Integer",
+    "difficulty": "medium",
+    "categoryId": "advanced-structures"
+  },
+  "factorial-trailing-zeroes": {
+    "sectionId": "maths-geometry",
+    "groupId": "maths-geometry--math-operations",
+    "title": "Factorial Trailing Zeroes",
+    "difficulty": "medium",
+    "categoryId": "advanced-structures"
+  },
+  "multiply-strings": {
+    "sectionId": "maths-geometry",
+    "groupId": "maths-geometry--math-operations",
+    "title": "Multiply Strings",
+    "difficulty": "medium",
+    "categoryId": "advanced-structures"
+  },
+  "find-the-duplicate-number": {
+    "sectionId": "maths-geometry",
+    "groupId": "maths-geometry--math-operations",
+    "title": "Find the Duplicate Number",
+    "difficulty": "medium",
+    "categoryId": "advanced-structures"
+  },
+  "valid-square": {
+    "sectionId": "maths-geometry",
+    "groupId": "maths-geometry--geometry",
+    "title": "Valid Square",
+    "difficulty": "medium",
+    "categoryId": "advanced-structures"
+  },
+  "minimum-area-rectangle-ii": {
+    "sectionId": "maths-geometry",
+    "groupId": "maths-geometry--geometry",
+    "title": "Minimum Area Rectangle II",
+    "difficulty": "medium",
+    "categoryId": "advanced-structures"
+  },
+  "valid-triangle-number": {
+    "sectionId": "maths-geometry",
+    "groupId": "maths-geometry--geometry",
+    "title": "Valid Triangle Number",
+    "difficulty": "medium",
+    "categoryId": "advanced-structures"
+  },
+  "minimum-area-rectangle": {
+    "sectionId": "maths-geometry",
+    "groupId": "maths-geometry--geometry",
+    "title": "Minimum Area Rectangle",
+    "difficulty": "medium",
+    "categoryId": "advanced-structures"
+  },
+  "max-points-on-a-line": {
+    "sectionId": "maths-geometry",
+    "groupId": "maths-geometry--geometry",
+    "title": "Max Points on a Line",
+    "difficulty": "hard",
+    "categoryId": "advanced-structures"
+  },
+  "repeated-substring-pattern": {
+    "sectionId": "advanced-topics",
+    "groupId": "advanced-topics--string-matching",
+    "title": "Repeated Substring Pattern",
+    "difficulty": "easy",
+    "categoryId": "advanced-structures"
+  },
+  "repeated-string-match": {
+    "sectionId": "advanced-topics",
+    "groupId": "advanced-topics--string-matching",
+    "title": "Repeated String Match",
+    "difficulty": "medium",
+    "categoryId": "advanced-structures"
+  },
+  "number-of-distinct-substrings-in-a-string": {
+    "sectionId": "advanced-topics",
+    "groupId": "advanced-topics--string-matching",
+    "title": "Number of Distinct Substrings in a String",
+    "difficulty": "medium",
+    "categoryId": "advanced-structures"
+  },
+  "shortest-palindrome": {
+    "sectionId": "advanced-topics",
+    "groupId": "advanced-topics--string-matching",
+    "title": "Shortest Palindrome",
+    "difficulty": "hard",
+    "categoryId": "advanced-structures"
+  },
+  "longest-happy-prefix": {
+    "sectionId": "advanced-topics",
+    "groupId": "advanced-topics--string-matching",
+    "title": "Longest Happy Prefix",
+    "difficulty": "hard",
+    "categoryId": "advanced-structures"
+  },
+  "longest-duplicate-substring": {
+    "sectionId": "advanced-topics",
+    "groupId": "advanced-topics--string-matching",
+    "title": "Longest Duplicate Substring",
+    "difficulty": "hard",
+    "categoryId": "advanced-structures"
+  },
+  "range-sum-query-mutable": {
+    "sectionId": "advanced-topics",
+    "groupId": "advanced-topics--advanced-data-structures",
+    "title": "Range Sum Query - Mutable",
+    "difficulty": "medium",
+    "categoryId": "advanced-structures"
+  },
+  "range-sum-query-2d-mutable": {
+    "sectionId": "advanced-topics",
+    "groupId": "advanced-topics--advanced-data-structures",
+    "title": "Range Sum Query 2D - Mutable",
+    "difficulty": "medium",
+    "categoryId": "advanced-structures"
+  },
+  "count-of-smaller-numbers-after-self": {
+    "sectionId": "advanced-topics",
+    "groupId": "advanced-topics--advanced-data-structures",
+    "title": "Count of Smaller Numbers After Self",
+    "difficulty": "hard",
+    "categoryId": "advanced-structures"
+  },
+  "falling-squares": {
+    "sectionId": "advanced-topics",
+    "groupId": "advanced-topics--advanced-data-structures",
+    "title": "Falling Squares",
+    "difficulty": "hard",
+    "categoryId": "advanced-structures"
+  },
+  "block-placement-queries": {
+    "sectionId": "advanced-topics",
+    "groupId": "advanced-topics--advanced-data-structures",
+    "title": "Block Placement Queries",
+    "difficulty": "hard",
+    "categoryId": "advanced-structures"
+  },
+  "longest-balanced-subarray-ii": {
+    "sectionId": "advanced-topics",
+    "groupId": "advanced-topics--advanced-data-structures",
+    "title": "Longest Balanced Subarray II",
+    "difficulty": "hard",
+    "categoryId": "advanced-structures"
+  },
+  "number-of-pairs-satisfying-inequality": {
+    "sectionId": "advanced-topics",
+    "groupId": "advanced-topics--advanced-data-structures",
+    "title": "Number of Pairs Satisfying Inequality",
+    "difficulty": "hard",
+    "categoryId": "advanced-structures"
+  },
+  "minimum-interval-to-include-each-query": {
+    "sectionId": "advanced-topics",
+    "groupId": "advanced-topics--line-sweep",
+    "title": "Minimum Interval to Include Each Query",
+    "difficulty": "hard",
+    "categoryId": "advanced-structures"
+  },
+  "the-skyline-problem": {
+    "sectionId": "advanced-topics",
+    "groupId": "advanced-topics--line-sweep",
+    "title": "The Skyline Problem",
+    "difficulty": "hard",
+    "categoryId": "advanced-structures"
+  },
+  "rectangle-area-ii": {
+    "sectionId": "advanced-topics",
+    "groupId": "advanced-topics--line-sweep",
+    "title": "Rectangle Area II",
+    "difficulty": "hard",
+    "categoryId": "advanced-structures"
+  },
+  "perfect-rectangle": {
+    "sectionId": "advanced-topics",
+    "groupId": "advanced-topics--line-sweep",
+    "title": "Perfect Rectangle",
+    "difficulty": "hard",
+    "categoryId": "advanced-structures"
+  }
+}

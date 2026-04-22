@@ -1,0 +1,281 @@
+{
+  "version": 1,
+  "generatedAt": "2026-04-11T11:10:26.809820Z",
+  "counts": {
+    "problems": 588,
+    "sections": 27,
+    "groups": 111
+  },
+  "sections": [
+    {
+      "id": "dynamic-programming",
+      "title": "Dynamic Programming",
+      "problemCount": 81,
+      "groupCount": 11,
+      "easyCount": 4,
+      "mediumCount": 47,
+      "hardCount": 30,
+      "file": "sections/dynamic-programming.json"
+    },
+    {
+      "id": "graphs",
+      "title": "Graphs",
+      "problemCount": 59,
+      "groupCount": 7,
+      "easyCount": 1,
+      "mediumCount": 41,
+      "hardCount": 17,
+      "file": "sections/graphs.json"
+    },
+    {
+      "id": "binary-tree",
+      "title": "Binary Tree",
+      "problemCount": 46,
+      "groupCount": 4,
+      "easyCount": 17,
+      "mediumCount": 27,
+      "hardCount": 2,
+      "file": "sections/binary-tree.json"
+    },
+    {
+      "id": "stacks",
+      "title": "Stacks",
+      "problemCount": 35,
+      "groupCount": 2,
+      "easyCount": 6,
+      "mediumCount": 25,
+      "hardCount": 4,
+      "file": "sections/stacks.json"
+    },
+    {
+      "id": "linked-list",
+      "title": "Linked List",
+      "problemCount": 25,
+      "groupCount": 3,
+      "easyCount": 6,
+      "mediumCount": 18,
+      "hardCount": 1,
+      "file": "sections/linked-list.json"
+    },
+    {
+      "id": "binary-search",
+      "title": "Binary Search",
+      "problemCount": 24,
+      "groupCount": 5,
+      "easyCount": 6,
+      "mediumCount": 14,
+      "hardCount": 4,
+      "file": "sections/binary-search.json"
+    },
+    {
+      "id": "data-structure-design",
+      "title": "Data Structure Design",
+      "problemCount": 22,
+      "groupCount": 7,
+      "easyCount": 3,
+      "mediumCount": 11,
+      "hardCount": 8,
+      "file": "sections/data-structure-design.json"
+    },
+    {
+      "id": "recursion-backtracking",
+      "title": "Recursion & Backtracking",
+      "problemCount": 21,
+      "groupCount": 5,
+      "easyCount": 1,
+      "mediumCount": 14,
+      "hardCount": 6,
+      "file": "sections/recursion-backtracking.json"
+    },
+    {
+      "id": "sliding-window",
+      "title": "Sliding Window",
+      "problemCount": 21,
+      "groupCount": 2,
+      "easyCount": 1,
+      "mediumCount": 16,
+      "hardCount": 4,
+      "file": "sections/sliding-window.json"
+    },
+    {
+      "id": "hash-tables",
+      "title": "Hash Tables",
+      "problemCount": 20,
+      "groupCount": 4,
+      "easyCount": 11,
+      "mediumCount": 9,
+      "hardCount": 0,
+      "file": "sections/hash-tables.json"
+    },
+    {
+      "id": "arrays",
+      "title": "Arrays",
+      "problemCount": 18,
+      "groupCount": 5,
+      "easyCount": 9,
+      "mediumCount": 8,
+      "hardCount": 1,
+      "file": "sections/arrays.json"
+    },
+    {
+      "id": "greedy",
+      "title": "Greedy",
+      "problemCount": 18,
+      "groupCount": 6,
+      "easyCount": 2,
+      "mediumCount": 12,
+      "hardCount": 4,
+      "file": "sections/greedy.json"
+    },
+    {
+      "id": "maths-geometry",
+      "title": "Maths / Geometry",
+      "problemCount": 18,
+      "groupCount": 4,
+      "easyCount": 6,
+      "mediumCount": 11,
+      "hardCount": 1,
+      "file": "sections/maths-geometry.json"
+    },
+    {
+      "id": "strings",
+      "title": "Strings",
+      "problemCount": 18,
+      "groupCount": 5,
+      "easyCount": 10,
+      "mediumCount": 6,
+      "hardCount": 2,
+      "file": "sections/strings.json"
+    },
+    {
+      "id": "advanced-topics",
+      "title": "Advanced Topics",
+      "problemCount": 17,
+      "groupCount": 3,
+      "easyCount": 1,
+      "mediumCount": 4,
+      "hardCount": 12,
+      "file": "sections/advanced-topics.json"
+    },
+    {
+      "id": "bst-ordered-set",
+      "title": "BST / Ordered Set",
+      "problemCount": 17,
+      "groupCount": 5,
+      "easyCount": 4,
+      "mediumCount": 13,
+      "hardCount": 0,
+      "file": "sections/bst-ordered-set.json"
+    },
+    {
+      "id": "heaps",
+      "title": "Heaps",
+      "problemCount": 17,
+      "groupCount": 4,
+      "easyCount": 2,
+      "mediumCount": 9,
+      "hardCount": 6,
+      "file": "sections/heaps.json"
+    },
+    {
+      "id": "queues",
+      "title": "Queues",
+      "problemCount": 16,
+      "groupCount": 2,
+      "easyCount": 3,
+      "mediumCount": 9,
+      "hardCount": 4,
+      "file": "sections/queues.json"
+    },
+    {
+      "id": "two-pointers",
+      "title": "Two Pointers",
+      "problemCount": 16,
+      "groupCount": 2,
+      "easyCount": 7,
+      "mediumCount": 7,
+      "hardCount": 2,
+      "file": "sections/two-pointers.json"
+    },
+    {
+      "id": "tries",
+      "title": "Tries",
+      "problemCount": 14,
+      "groupCount": 5,
+      "easyCount": 0,
+      "mediumCount": 9,
+      "hardCount": 5,
+      "file": "sections/tries.json"
+    },
+    {
+      "id": "bit-manipulation",
+      "title": "Bit Manipulation",
+      "problemCount": 12,
+      "groupCount": 3,
+      "easyCount": 8,
+      "mediumCount": 4,
+      "hardCount": 0,
+      "file": "sections/bit-manipulation.json"
+    },
+    {
+      "id": "prefix-sum",
+      "title": "Prefix Sum",
+      "problemCount": 12,
+      "groupCount": 3,
+      "easyCount": 4,
+      "mediumCount": 8,
+      "hardCount": 0,
+      "file": "sections/prefix-sum.json"
+    },
+    {
+      "id": "sorting",
+      "title": "Sorting",
+      "problemCount": 11,
+      "groupCount": 3,
+      "easyCount": 0,
+      "mediumCount": 8,
+      "hardCount": 3,
+      "file": "sections/sorting.json"
+    },
+    {
+      "id": "intervals",
+      "title": "Intervals",
+      "problemCount": 10,
+      "groupCount": 5,
+      "easyCount": 2,
+      "mediumCount": 6,
+      "hardCount": 2,
+      "file": "sections/intervals.json"
+    },
+    {
+      "id": "matrix",
+      "title": "Matrix",
+      "problemCount": 9,
+      "groupCount": 2,
+      "easyCount": 1,
+      "mediumCount": 8,
+      "hardCount": 0,
+      "file": "sections/matrix.json"
+    },
+    {
+      "id": "kadane-s-algorithm",
+      "title": "Kadane's Algorithm",
+      "problemCount": 7,
+      "groupCount": 3,
+      "easyCount": 0,
+      "mediumCount": 7,
+      "hardCount": 0,
+      "file": "sections/kadane-s-algorithm.json"
+    },
+    {
+      "id": "divide-and-conquer",
+      "title": "Divide and Conquer",
+      "problemCount": 4,
+      "groupCount": 1,
+      "easyCount": 1,
+      "mediumCount": 3,
+      "hardCount": 0,
+      "file": "sections/divide-and-conquer.json"
+    }
+  ]
+}

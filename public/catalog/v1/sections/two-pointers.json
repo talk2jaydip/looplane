@@ -1,0 +1,643 @@
+{
+  "section": {
+    "id": "two-pointers",
+    "title": "Two Pointers",
+    "problemCount": 16,
+    "groupCount": 2,
+    "easyCount": 7,
+    "mediumCount": 7,
+    "hardCount": 2,
+    "file": "sections/two-pointers.json"
+  },
+  "groups": [
+    {
+      "id": "two-pointers--opposite-direction",
+      "title": "Opposite Direction",
+      "sectionId": "two-pointers",
+      "sectionTitle": "Two Pointers",
+      "problemCount": 10,
+      "easyCount": 4,
+      "mediumCount": 4,
+      "hardCount": 2
+    },
+    {
+      "id": "two-pointers--same-direction",
+      "title": "Same Direction",
+      "sectionId": "two-pointers",
+      "sectionTitle": "Two Pointers",
+      "problemCount": 6,
+      "easyCount": 3,
+      "mediumCount": 3,
+      "hardCount": 0
+    }
+  ],
+  "problems": [
+    {
+      "id": "squares-of-a-sorted-array",
+      "title": "Squares of a Sorted Array",
+      "slug": "squares-of-a-sorted-array",
+      "categoryId": "two-pointers-window",
+      "primaryPattern": "opposite-direction",
+      "difficulty": "easy",
+      "level": "level-1-easy-core",
+      "interviewValue": 6,
+      "prerequisites": [
+        "arrays-strings"
+      ],
+      "visualizerType": "array-window",
+      "tags": [
+        "opposite-direction",
+        "two-pointers",
+        "squares",
+        "sorted",
+        "array"
+      ],
+      "problemStatement": "Solve \"Squares of a Sorted Array\" using the best-fitting opposite direction approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Squares of a Sorted Array\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Sorted pair search, compaction, interval-end scanning, partitioning",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/squares-of-a-sorted-array",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Sorted pair search, compaction, interval-end scanning, partitioning",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Two Pointers",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/two-pointers-introduction",
+      "sourcePatternGroup": "Opposite Direction",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/two-pointers-introduction"
+    },
+    {
+      "id": "merge-strings-alternately",
+      "title": "Merge Strings Alternately",
+      "slug": "merge-strings-alternately",
+      "categoryId": "two-pointers-window",
+      "primaryPattern": "opposite-direction",
+      "difficulty": "easy",
+      "level": "level-1-easy-core",
+      "interviewValue": 6,
+      "prerequisites": [
+        "arrays-strings"
+      ],
+      "visualizerType": "array-window",
+      "tags": [
+        "opposite-direction",
+        "two-pointers",
+        "merge",
+        "strings",
+        "alternately"
+      ],
+      "problemStatement": "Solve \"Merge Strings Alternately\" using the best-fitting opposite direction approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Merge Strings Alternately\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Sorted pair search, compaction, interval-end scanning, partitioning",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/merge-strings-alternately",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Sorted pair search, compaction, interval-end scanning, partitioning",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Two Pointers",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/two-pointers-introduction",
+      "sourcePatternGroup": "Opposite Direction",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/two-pointers-introduction"
+    },
+    {
+      "id": "valid-word-abbreviation",
+      "title": "Valid Word Abbreviation",
+      "slug": "valid-word-abbreviation",
+      "categoryId": "two-pointers-window",
+      "primaryPattern": "opposite-direction",
+      "difficulty": "easy",
+      "level": "level-1-easy-core",
+      "interviewValue": 6,
+      "prerequisites": [
+        "arrays-strings"
+      ],
+      "visualizerType": "array-window",
+      "tags": [
+        "opposite-direction",
+        "two-pointers",
+        "valid",
+        "word",
+        "abbreviation"
+      ],
+      "problemStatement": "Solve \"Valid Word Abbreviation\" using the best-fitting opposite direction approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Valid Word Abbreviation\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Sorted pair search, compaction, interval-end scanning, partitioning",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/valid-word-abbreviation",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Sorted pair search, compaction, interval-end scanning, partitioning",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Two Pointers",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/two-pointers-introduction",
+      "sourcePatternGroup": "Opposite Direction",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/two-pointers-introduction"
+    },
+    {
+      "id": "two-sum",
+      "title": "Two Sum",
+      "slug": "two-sum",
+      "categoryId": "two-pointers-window",
+      "primaryPattern": "opposite-direction",
+      "difficulty": "easy",
+      "level": "level-1-easy-core",
+      "interviewValue": 6,
+      "prerequisites": [
+        "arrays-strings"
+      ],
+      "visualizerType": "array-window",
+      "tags": [
+        "opposite-direction",
+        "two-pointers",
+        "two",
+        "sum"
+      ],
+      "problemStatement": "Solve \"Two Sum\" using the best-fitting opposite direction approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Two Sum\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Sorted pair search, compaction, interval-end scanning, partitioning",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/two-sum",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Sorted pair search, compaction, interval-end scanning, partitioning",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Two Pointers",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/two-pointers-introduction",
+      "sourcePatternGroup": "Opposite Direction",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/two-pointers-introduction"
+    },
+    {
+      "id": "two-sum-ii-input-array-is-sorted",
+      "title": "Two Sum II - Input Array Is Sorted",
+      "slug": "two-sum-ii-input-array-is-sorted",
+      "categoryId": "two-pointers-window",
+      "primaryPattern": "opposite-direction",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings"
+      ],
+      "visualizerType": "array-window",
+      "tags": [
+        "opposite-direction",
+        "two-pointers",
+        "two",
+        "sum",
+        "input",
+        "array",
+        "sorted"
+      ],
+      "problemStatement": "Solve \"Two Sum II - Input Array Is Sorted\" using the best-fitting opposite direction approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Two Sum II - Input Array Is Sorted\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Sorted pair search, compaction, interval-end scanning, partitioning",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/two-sum-ii-input-array-is-sorted",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Sorted pair search, compaction, interval-end scanning, partitioning",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Two Pointers",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/two-pointers-introduction",
+      "sourcePatternGroup": "Opposite Direction",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/two-pointers-introduction"
+    },
+    {
+      "id": "container-with-most-water",
+      "title": "Container With Most Water",
+      "slug": "container-with-most-water",
+      "categoryId": "two-pointers-window",
+      "primaryPattern": "opposite-direction",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings"
+      ],
+      "visualizerType": "array-window",
+      "tags": [
+        "opposite-direction",
+        "two-pointers",
+        "container",
+        "with",
+        "most",
+        "water"
+      ],
+      "problemStatement": "Solve \"Container With Most Water\" using the best-fitting opposite direction approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Container With Most Water\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Sorted pair search, compaction, interval-end scanning, partitioning",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/container-with-most-water",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Sorted pair search, compaction, interval-end scanning, partitioning",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Two Pointers",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/two-pointers-introduction",
+      "sourcePatternGroup": "Opposite Direction",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/two-pointers-introduction"
+    },
+    {
+      "id": "3Sum",
+      "title": "3Sum",
+      "slug": "3Sum",
+      "categoryId": "two-pointers-window",
+      "primaryPattern": "opposite-direction",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings"
+      ],
+      "visualizerType": "array-window",
+      "tags": [
+        "opposite-direction",
+        "two-pointers",
+        "3Sum"
+      ],
+      "problemStatement": "Solve \"3Sum\" using the best-fitting opposite direction approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for 3Sum\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Sorted pair search, compaction, interval-end scanning, partitioning",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/3Sum",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Sorted pair search, compaction, interval-end scanning, partitioning",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Two Pointers",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/two-pointers-introduction",
+      "sourcePatternGroup": "Opposite Direction",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/two-pointers-introduction"
+    },
+    {
+      "id": "4Sum",
+      "title": "4Sum",
+      "slug": "4Sum",
+      "categoryId": "two-pointers-window",
+      "primaryPattern": "opposite-direction",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings"
+      ],
+      "visualizerType": "array-window",
+      "tags": [
+        "opposite-direction",
+        "two-pointers",
+        "4Sum"
+      ],
+      "problemStatement": "Solve \"4Sum\" using the best-fitting opposite direction approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for 4Sum\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Sorted pair search, compaction, interval-end scanning, partitioning",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/4Sum",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Sorted pair search, compaction, interval-end scanning, partitioning",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Two Pointers",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/two-pointers-introduction",
+      "sourcePatternGroup": "Opposite Direction",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/two-pointers-introduction"
+    },
+    {
+      "id": "trapping-rain-water",
+      "title": "Trapping Rain Water",
+      "slug": "trapping-rain-water",
+      "categoryId": "two-pointers-window",
+      "primaryPattern": "opposite-direction",
+      "difficulty": "hard",
+      "level": "level-4-google-hard",
+      "interviewValue": 9,
+      "prerequisites": [
+        "arrays-strings"
+      ],
+      "visualizerType": "array-window",
+      "tags": [
+        "opposite-direction",
+        "two-pointers",
+        "trapping",
+        "rain",
+        "water"
+      ],
+      "problemStatement": "Solve \"Trapping Rain Water\" using the best-fitting opposite direction approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Trapping Rain Water\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Sorted pair search, compaction, interval-end scanning, partitioning",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/trapping-rain-water",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Sorted pair search, compaction, interval-end scanning, partitioning",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Two Pointers",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/two-pointers-introduction",
+      "sourcePatternGroup": "Opposite Direction",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/two-pointers-introduction"
+    },
+    {
+      "id": "count-subarrays-with-fixed-bounds",
+      "title": "Count Subarrays With Fixed Bounds",
+      "slug": "count-subarrays-with-fixed-bounds",
+      "categoryId": "two-pointers-window",
+      "primaryPattern": "opposite-direction",
+      "difficulty": "hard",
+      "level": "level-4-google-hard",
+      "interviewValue": 9,
+      "prerequisites": [
+        "arrays-strings"
+      ],
+      "visualizerType": "array-window",
+      "tags": [
+        "opposite-direction",
+        "two-pointers",
+        "count",
+        "subarrays",
+        "with",
+        "fixed",
+        "bounds"
+      ],
+      "problemStatement": "Solve \"Count Subarrays With Fixed Bounds\" using the best-fitting opposite direction approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Count Subarrays With Fixed Bounds\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Sorted pair search, compaction, interval-end scanning, partitioning",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/count-subarrays-with-fixed-bounds",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Sorted pair search, compaction, interval-end scanning, partitioning",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Two Pointers",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/two-pointers-introduction",
+      "sourcePatternGroup": "Opposite Direction",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/two-pointers-introduction"
+    },
+    {
+      "id": "merge-sorted-array",
+      "title": "Merge Sorted Array",
+      "slug": "merge-sorted-array",
+      "categoryId": "two-pointers-window",
+      "primaryPattern": "same-direction",
+      "difficulty": "easy",
+      "level": "level-1-easy-core",
+      "interviewValue": 6,
+      "prerequisites": [
+        "arrays-strings"
+      ],
+      "visualizerType": "array-window",
+      "tags": [
+        "same-direction",
+        "two-pointers",
+        "merge",
+        "sorted",
+        "array"
+      ],
+      "problemStatement": "Solve \"Merge Sorted Array\" using the best-fitting same direction approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Merge Sorted Array\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Sorted pair search, compaction, interval-end scanning, partitioning",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/merge-sorted-array",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Sorted pair search, compaction, interval-end scanning, partitioning",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Two Pointers",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/two-pointers-introduction",
+      "sourcePatternGroup": "Same Direction",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/two-pointers-introduction"
+    },
+    {
+      "id": "backspace-string-compare",
+      "title": "Backspace String Compare",
+      "slug": "backspace-string-compare",
+      "categoryId": "two-pointers-window",
+      "primaryPattern": "same-direction",
+      "difficulty": "easy",
+      "level": "level-1-easy-core",
+      "interviewValue": 6,
+      "prerequisites": [
+        "arrays-strings"
+      ],
+      "visualizerType": "array-window",
+      "tags": [
+        "same-direction",
+        "two-pointers",
+        "backspace",
+        "string",
+        "compare"
+      ],
+      "problemStatement": "Solve \"Backspace String Compare\" using the best-fitting same direction approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Backspace String Compare\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Sorted pair search, compaction, interval-end scanning, partitioning",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/backspace-string-compare",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Sorted pair search, compaction, interval-end scanning, partitioning",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Two Pointers",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/two-pointers-introduction",
+      "sourcePatternGroup": "Same Direction",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/two-pointers-introduction"
+    },
+    {
+      "id": "count-binary-substrings",
+      "title": "Count Binary Substrings",
+      "slug": "count-binary-substrings",
+      "categoryId": "two-pointers-window",
+      "primaryPattern": "same-direction",
+      "difficulty": "easy",
+      "level": "level-1-easy-core",
+      "interviewValue": 6,
+      "prerequisites": [
+        "arrays-strings"
+      ],
+      "visualizerType": "array-window",
+      "tags": [
+        "same-direction",
+        "two-pointers",
+        "count",
+        "binary",
+        "substrings"
+      ],
+      "problemStatement": "Solve \"Count Binary Substrings\" using the best-fitting same direction approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Count Binary Substrings\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Sorted pair search, compaction, interval-end scanning, partitioning",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/count-binary-substrings",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Sorted pair search, compaction, interval-end scanning, partitioning",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Two Pointers",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/two-pointers-introduction",
+      "sourcePatternGroup": "Same Direction",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/two-pointers-introduction"
+    },
+    {
+      "id": "string-compression",
+      "title": "String Compression",
+      "slug": "string-compression",
+      "categoryId": "two-pointers-window",
+      "primaryPattern": "same-direction",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings"
+      ],
+      "visualizerType": "array-window",
+      "tags": [
+        "same-direction",
+        "two-pointers",
+        "string",
+        "compression"
+      ],
+      "problemStatement": "Solve \"String Compression\" using the best-fitting same direction approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for String Compression\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Sorted pair search, compaction, interval-end scanning, partitioning",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/string-compression",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Sorted pair search, compaction, interval-end scanning, partitioning",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Two Pointers",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/two-pointers-introduction",
+      "sourcePatternGroup": "Same Direction",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/two-pointers-introduction"
+    },
+    {
+      "id": "boats-to-save-people",
+      "title": "Boats to Save People",
+      "slug": "boats-to-save-people",
+      "categoryId": "two-pointers-window",
+      "primaryPattern": "same-direction",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings"
+      ],
+      "visualizerType": "array-window",
+      "tags": [
+        "same-direction",
+        "two-pointers",
+        "boats",
+        "save",
+        "people"
+      ],
+      "problemStatement": "Solve \"Boats to Save People\" using the best-fitting same direction approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Boats to Save People\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Sorted pair search, compaction, interval-end scanning, partitioning",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/boats-to-save-people",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Sorted pair search, compaction, interval-end scanning, partitioning",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Two Pointers",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/two-pointers-introduction",
+      "sourcePatternGroup": "Same Direction",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/two-pointers-introduction"
+    },
+    {
+      "id": "longest-palindromic-substring",
+      "title": "Longest Palindromic Substring",
+      "slug": "longest-palindromic-substring",
+      "categoryId": "two-pointers-window",
+      "primaryPattern": "same-direction",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings"
+      ],
+      "visualizerType": "array-window",
+      "tags": [
+        "same-direction",
+        "two-pointers",
+        "longest",
+        "palindromic",
+        "substring"
+      ],
+      "problemStatement": "Solve \"Longest Palindromic Substring\" using the best-fitting same direction approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Longest Palindromic Substring\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Sorted pair search, compaction, interval-end scanning, partitioning",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/longest-palindromic-substring",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Sorted pair search, compaction, interval-end scanning, partitioning",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Two Pointers",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/two-pointers-introduction",
+      "sourcePatternGroup": "Same Direction",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/two-pointers-introduction"
+    }
+  ]
+}

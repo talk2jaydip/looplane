@@ -1,0 +1,3298 @@
+{
+  "section": {
+    "id": "dynamic-programming",
+    "title": "Dynamic Programming",
+    "problemCount": 81,
+    "groupCount": 11,
+    "easyCount": 4,
+    "mediumCount": 47,
+    "hardCount": 30,
+    "file": "sections/dynamic-programming.json"
+  },
+  "groups": [
+    {
+      "id": "dynamic-programming--2d-grid-dp",
+      "title": "2D (Grid) DP",
+      "sectionId": "dynamic-programming",
+      "sectionTitle": "Dynamic Programming",
+      "problemCount": 23,
+      "easyCount": 1,
+      "mediumCount": 9,
+      "hardCount": 13
+    },
+    {
+      "id": "dynamic-programming--string-dp",
+      "title": "String DP",
+      "sectionId": "dynamic-programming",
+      "sectionTitle": "Dynamic Programming",
+      "problemCount": 14,
+      "easyCount": 0,
+      "mediumCount": 7,
+      "hardCount": 7
+    },
+    {
+      "id": "dynamic-programming--1-d-dp",
+      "title": "1-D DP",
+      "sectionId": "dynamic-programming",
+      "sectionTitle": "Dynamic Programming",
+      "problemCount": 10,
+      "easyCount": 3,
+      "mediumCount": 6,
+      "hardCount": 1
+    },
+    {
+      "id": "dynamic-programming--0-1-knapsack",
+      "title": "0/1 Knapsack",
+      "sectionId": "dynamic-programming",
+      "sectionTitle": "Dynamic Programming",
+      "problemCount": 5,
+      "easyCount": 0,
+      "mediumCount": 4,
+      "hardCount": 1
+    },
+    {
+      "id": "dynamic-programming--bitmask-dp",
+      "title": "Bitmask DP",
+      "sectionId": "dynamic-programming",
+      "sectionTitle": "Dynamic Programming",
+      "problemCount": 5,
+      "easyCount": 0,
+      "mediumCount": 4,
+      "hardCount": 1
+    },
+    {
+      "id": "dynamic-programming--lis",
+      "title": "LIS",
+      "sectionId": "dynamic-programming",
+      "sectionTitle": "Dynamic Programming",
+      "problemCount": 5,
+      "easyCount": 0,
+      "mediumCount": 4,
+      "hardCount": 1
+    },
+    {
+      "id": "dynamic-programming--tree-graph-dp",
+      "title": "Tree / Graph DP",
+      "sectionId": "dynamic-programming",
+      "sectionTitle": "Dynamic Programming",
+      "problemCount": 5,
+      "easyCount": 0,
+      "mediumCount": 3,
+      "hardCount": 2
+    },
+    {
+      "id": "dynamic-programming--state-machine-dp",
+      "title": "State Machine DP",
+      "sectionId": "dynamic-programming",
+      "sectionTitle": "Dynamic Programming",
+      "problemCount": 4,
+      "easyCount": 0,
+      "mediumCount": 2,
+      "hardCount": 2
+    },
+    {
+      "id": "dynamic-programming--unbounded-knapsack",
+      "title": "Unbounded Knapsack",
+      "sectionId": "dynamic-programming",
+      "sectionTitle": "Dynamic Programming",
+      "problemCount": 4,
+      "easyCount": 0,
+      "mediumCount": 4,
+      "hardCount": 0
+    },
+    {
+      "id": "dynamic-programming--digit-dp",
+      "title": "Digit DP",
+      "sectionId": "dynamic-programming",
+      "sectionTitle": "Dynamic Programming",
+      "problemCount": 3,
+      "easyCount": 0,
+      "mediumCount": 1,
+      "hardCount": 2
+    },
+    {
+      "id": "dynamic-programming--probability-dp",
+      "title": "Probability DP",
+      "sectionId": "dynamic-programming",
+      "sectionTitle": "Dynamic Programming",
+      "problemCount": 3,
+      "easyCount": 0,
+      "mediumCount": 3,
+      "hardCount": 0
+    }
+  ],
+  "problems": [
+    {
+      "id": "fibonacci-number",
+      "title": "Fibonacci Number",
+      "slug": "fibonacci-number",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "1-d-dp",
+      "difficulty": "easy",
+      "level": "level-1-easy-core",
+      "interviewValue": 6,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "1-d-dp",
+        "dynamic-programming",
+        "fibonacci",
+        "number"
+      ],
+      "problemStatement": "Solve \"Fibonacci Number\" using the best-fitting 1-d dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Fibonacci Number\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/fibonacci-number",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "1-D DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction"
+    },
+    {
+      "id": "climbing-stairs",
+      "title": "Climbing Stairs",
+      "slug": "climbing-stairs",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "1-d-dp",
+      "difficulty": "easy",
+      "level": "level-1-easy-core",
+      "interviewValue": 6,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "1-d-dp",
+        "dynamic-programming",
+        "climbing",
+        "stairs"
+      ],
+      "problemStatement": "Solve \"Climbing Stairs\" using the best-fitting 1-d dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Climbing Stairs\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/climbing-stairs",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "1-D DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction"
+    },
+    {
+      "id": "min-cost-climbing-stairs",
+      "title": "Min Cost Climbing Stairs",
+      "slug": "min-cost-climbing-stairs",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "1-d-dp",
+      "difficulty": "easy",
+      "level": "level-1-easy-core",
+      "interviewValue": 6,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "1-d-dp",
+        "dynamic-programming",
+        "min",
+        "cost",
+        "climbing",
+        "stairs"
+      ],
+      "problemStatement": "Solve \"Min Cost Climbing Stairs\" using the best-fitting 1-d dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Min Cost Climbing Stairs\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/min-cost-climbing-stairs",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "1-D DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction"
+    },
+    {
+      "id": "house-robber",
+      "title": "House Robber",
+      "slug": "house-robber",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "1-d-dp",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "1-d-dp",
+        "dynamic-programming",
+        "house",
+        "robber"
+      ],
+      "problemStatement": "Solve \"House Robber\" using the best-fitting 1-d dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for House Robber\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/house-robber",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "1-D DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction"
+    },
+    {
+      "id": "house-robber-ii",
+      "title": "House Robber II",
+      "slug": "house-robber-ii",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "1-d-dp",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "1-d-dp",
+        "dynamic-programming",
+        "house",
+        "robber"
+      ],
+      "problemStatement": "Solve \"House Robber II\" using the best-fitting 1-d dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for House Robber II\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/house-robber-ii",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "1-D DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction"
+    },
+    {
+      "id": "maximum-length-of-pair-chain",
+      "title": "Maximum Length of Pair Chain",
+      "slug": "maximum-length-of-pair-chain",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "1-d-dp",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "1-d-dp",
+        "dynamic-programming",
+        "maximum",
+        "length",
+        "pair",
+        "chain"
+      ],
+      "problemStatement": "Solve \"Maximum Length of Pair Chain\" using the best-fitting 1-d dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Maximum Length of Pair Chain\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/maximum-length-of-pair-chain",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "1-D DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction"
+    },
+    {
+      "id": "delete-and-earn",
+      "title": "Delete and Earn",
+      "slug": "delete-and-earn",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "1-d-dp",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "1-d-dp",
+        "dynamic-programming",
+        "delete",
+        "and",
+        "earn"
+      ],
+      "problemStatement": "Solve \"Delete and Earn\" using the best-fitting 1-d dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Delete and Earn\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/delete-and-earn",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "1-D DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction"
+    },
+    {
+      "id": "integer-break",
+      "title": "Integer Break",
+      "slug": "integer-break",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "1-d-dp",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "1-d-dp",
+        "dynamic-programming",
+        "integer",
+        "break"
+      ],
+      "problemStatement": "Solve \"Integer Break\" using the best-fitting 1-d dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Integer Break\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/integer-break",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "1-D DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction"
+    },
+    {
+      "id": "greatest-sum-divisible-by-three",
+      "title": "Greatest Sum Divisible by Three",
+      "slug": "greatest-sum-divisible-by-three",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "1-d-dp",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "1-d-dp",
+        "dynamic-programming",
+        "greatest",
+        "sum",
+        "divisible",
+        "three"
+      ],
+      "problemStatement": "Solve \"Greatest Sum Divisible by Three\" using the best-fitting 1-d dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Greatest Sum Divisible by Three\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/greatest-sum-divisible-by-three",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "1-D DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction"
+    },
+    {
+      "id": "number-of-ways-to-paint-n-3-grid",
+      "title": "Number of Ways to Paint N \u00d7 3 Grid",
+      "slug": "number-of-ways-to-paint-n-3-grid",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "1-d-dp",
+      "difficulty": "hard",
+      "level": "level-4-google-hard",
+      "interviewValue": 9,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "1-d-dp",
+        "dynamic-programming",
+        "number",
+        "ways",
+        "paint",
+        "grid"
+      ],
+      "problemStatement": "Solve \"Number of Ways to Paint N \u00d7 3 Grid\" using the best-fitting 1-d dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Number of Ways to Paint N \u00d7 3 Grid\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/number-of-ways-to-paint-n-3-grid",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "1-D DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction"
+    },
+    {
+      "id": "partition-equal-subset-sum",
+      "title": "Partition Equal Subset Sum",
+      "slug": "partition-equal-subset-sum",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "0-1-knapsack",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "0-1-knapsack",
+        "dynamic-programming",
+        "partition",
+        "equal",
+        "subset",
+        "sum"
+      ],
+      "problemStatement": "Solve \"Partition Equal Subset Sum\" using the best-fitting 0/1 knapsack approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Partition Equal Subset Sum\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/partition-equal-subset-sum",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "0/1 Knapsack",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/01-knapsack-dp-introduction"
+    },
+    {
+      "id": "target-sum",
+      "title": "Target Sum",
+      "slug": "target-sum",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "0-1-knapsack",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "0-1-knapsack",
+        "dynamic-programming",
+        "target",
+        "sum"
+      ],
+      "problemStatement": "Solve \"Target Sum\" using the best-fitting 0/1 knapsack approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Target Sum\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/target-sum",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "0/1 Knapsack",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/01-knapsack-dp-introduction"
+    },
+    {
+      "id": "last-stone-weight-ii",
+      "title": "Last Stone Weight II",
+      "slug": "last-stone-weight-ii",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "0-1-knapsack",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "0-1-knapsack",
+        "dynamic-programming",
+        "last",
+        "stone",
+        "weight"
+      ],
+      "problemStatement": "Solve \"Last Stone Weight II\" using the best-fitting 0/1 knapsack approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Last Stone Weight II\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/last-stone-weight-ii",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "0/1 Knapsack",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/01-knapsack-dp-introduction"
+    },
+    {
+      "id": "ones-and-zeroes",
+      "title": "Ones and Zeroes",
+      "slug": "ones-and-zeroes",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "0-1-knapsack",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "0-1-knapsack",
+        "dynamic-programming",
+        "ones",
+        "and",
+        "zeroes"
+      ],
+      "problemStatement": "Solve \"Ones and Zeroes\" using the best-fitting 0/1 knapsack approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Ones and Zeroes\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/ones-and-zeroes",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "0/1 Knapsack",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/01-knapsack-dp-introduction"
+    },
+    {
+      "id": "profitable-schemes",
+      "title": "Profitable Schemes",
+      "slug": "profitable-schemes",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "0-1-knapsack",
+      "difficulty": "hard",
+      "level": "level-4-google-hard",
+      "interviewValue": 9,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "0-1-knapsack",
+        "dynamic-programming",
+        "profitable",
+        "schemes"
+      ],
+      "problemStatement": "Solve \"Profitable Schemes\" using the best-fitting 0/1 knapsack approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Profitable Schemes\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/profitable-schemes",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "0/1 Knapsack",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/01-knapsack-dp-introduction"
+    },
+    {
+      "id": "coin-change",
+      "title": "Coin Change",
+      "slug": "coin-change",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "unbounded-knapsack",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "unbounded-knapsack",
+        "dynamic-programming",
+        "coin",
+        "change"
+      ],
+      "problemStatement": "Solve \"Coin Change\" using the best-fitting unbounded knapsack approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Coin Change\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/coin-change",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "Unbounded Knapsack",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/unbounded-knapsack-dp-introduction"
+    },
+    {
+      "id": "coin-change-ii",
+      "title": "Coin Change II",
+      "slug": "coin-change-ii",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "unbounded-knapsack",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "unbounded-knapsack",
+        "dynamic-programming",
+        "coin",
+        "change"
+      ],
+      "problemStatement": "Solve \"Coin Change II\" using the best-fitting unbounded knapsack approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Coin Change II\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/coin-change-ii",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "Unbounded Knapsack",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/unbounded-knapsack-dp-introduction"
+    },
+    {
+      "id": "perfect-squares",
+      "title": "Perfect Squares",
+      "slug": "perfect-squares",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "unbounded-knapsack",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "unbounded-knapsack",
+        "dynamic-programming",
+        "perfect",
+        "squares"
+      ],
+      "problemStatement": "Solve \"Perfect Squares\" using the best-fitting unbounded knapsack approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Perfect Squares\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/perfect-squares",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "Unbounded Knapsack",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/unbounded-knapsack-dp-introduction"
+    },
+    {
+      "id": "minimum-cost-for-tickets",
+      "title": "Minimum Cost For Tickets",
+      "slug": "minimum-cost-for-tickets",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "unbounded-knapsack",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "unbounded-knapsack",
+        "dynamic-programming",
+        "minimum",
+        "cost",
+        "for",
+        "tickets"
+      ],
+      "problemStatement": "Solve \"Minimum Cost For Tickets\" using the best-fitting unbounded knapsack approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Minimum Cost For Tickets\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/minimum-cost-for-tickets",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "Unbounded Knapsack",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/unbounded-knapsack-dp-introduction"
+    },
+    {
+      "id": "longest-increasing-subsequence",
+      "title": "Longest Increasing Subsequence",
+      "slug": "longest-increasing-subsequence",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "lis",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "lis",
+        "dynamic-programming",
+        "longest",
+        "increasing",
+        "subsequence"
+      ],
+      "problemStatement": "Solve \"Longest Increasing Subsequence\" using the best-fitting lis approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Longest Increasing Subsequence\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/longest-increasing-subsequence",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "LIS",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction"
+    },
+    {
+      "id": "number-of-longest-increasing-subsequence",
+      "title": "Number of Longest Increasing Subsequence",
+      "slug": "number-of-longest-increasing-subsequence",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "lis",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "lis",
+        "dynamic-programming",
+        "number",
+        "longest",
+        "increasing",
+        "subsequence"
+      ],
+      "problemStatement": "Solve \"Number of Longest Increasing Subsequence\" using the best-fitting lis approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Number of Longest Increasing Subsequence\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/number-of-longest-increasing-subsequence",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "LIS",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction"
+    },
+    {
+      "id": "longest-string-chain",
+      "title": "Longest String Chain",
+      "slug": "longest-string-chain",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "lis",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "lis",
+        "dynamic-programming",
+        "longest",
+        "string",
+        "chain"
+      ],
+      "problemStatement": "Solve \"Longest String Chain\" using the best-fitting lis approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Longest String Chain\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/longest-string-chain",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "LIS",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction"
+    },
+    {
+      "id": "longest-arithmetic-subsequence",
+      "title": "Longest Arithmetic Subsequence",
+      "slug": "longest-arithmetic-subsequence",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "lis",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "lis",
+        "dynamic-programming",
+        "longest",
+        "arithmetic",
+        "subsequence"
+      ],
+      "problemStatement": "Solve \"Longest Arithmetic Subsequence\" using the best-fitting lis approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Longest Arithmetic Subsequence\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/longest-arithmetic-subsequence",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "LIS",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction"
+    },
+    {
+      "id": "russian-doll-envelopes",
+      "title": "Russian Doll Envelopes",
+      "slug": "russian-doll-envelopes",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "lis",
+      "difficulty": "hard",
+      "level": "level-4-google-hard",
+      "interviewValue": 9,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "lis",
+        "dynamic-programming",
+        "russian",
+        "doll",
+        "envelopes"
+      ],
+      "problemStatement": "Solve \"Russian Doll Envelopes\" using the best-fitting lis approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Russian Doll Envelopes\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/russian-doll-envelopes",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "LIS",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction"
+    },
+    {
+      "id": "pascals-triangle",
+      "title": "Pascal's Triangle",
+      "slug": "pascals-triangle",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "2d-grid-dp",
+      "difficulty": "easy",
+      "level": "level-1-easy-core",
+      "interviewValue": 6,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "2d-grid-dp",
+        "dynamic-programming",
+        "pascals",
+        "triangle"
+      ],
+      "problemStatement": "Solve \"Pascal's Triangle\" using the best-fitting 2d (grid) dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Pascal's Triangle\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/pascals-triangle",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "2D (Grid) DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/2d-grid-dp-introduction"
+    },
+    {
+      "id": "unique-paths-ii",
+      "title": "Unique Paths II",
+      "slug": "unique-paths-ii",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "2d-grid-dp",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "2d-grid-dp",
+        "dynamic-programming",
+        "unique",
+        "paths"
+      ],
+      "problemStatement": "Solve \"Unique Paths II\" using the best-fitting 2d (grid) dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Unique Paths II\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/unique-paths-ii",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "2D (Grid) DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/2d-grid-dp-introduction"
+    },
+    {
+      "id": "minimum-path-sum",
+      "title": "Minimum Path Sum",
+      "slug": "minimum-path-sum",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "2d-grid-dp",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "2d-grid-dp",
+        "dynamic-programming",
+        "minimum",
+        "path",
+        "sum"
+      ],
+      "problemStatement": "Solve \"Minimum Path Sum\" using the best-fitting 2d (grid) dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Minimum Path Sum\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/minimum-path-sum",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "2D (Grid) DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/2d-grid-dp-introduction"
+    },
+    {
+      "id": "triangle",
+      "title": "Triangle",
+      "slug": "triangle",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "2d-grid-dp",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "2d-grid-dp",
+        "dynamic-programming",
+        "triangle"
+      ],
+      "problemStatement": "Solve \"Triangle\" using the best-fitting 2d (grid) dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Triangle\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/triangle",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "2D (Grid) DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/2d-grid-dp-introduction"
+    },
+    {
+      "id": "count-square-submatrices-with-all-ones",
+      "title": "Count Square Submatrices with All Ones",
+      "slug": "count-square-submatrices-with-all-ones",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "2d-grid-dp",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "2d-grid-dp",
+        "dynamic-programming",
+        "count",
+        "square",
+        "submatrices",
+        "with",
+        "all",
+        "ones"
+      ],
+      "problemStatement": "Solve \"Count Square Submatrices with All Ones\" using the best-fitting 2d (grid) dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Count Square Submatrices with All Ones\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/count-square-submatrices-with-all-ones",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "2D (Grid) DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/2d-grid-dp-introduction"
+    },
+    {
+      "id": "maximum-number-of-points-with-cost",
+      "title": "Maximum Number of Points with Cost",
+      "slug": "maximum-number-of-points-with-cost",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "2d-grid-dp",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "2d-grid-dp",
+        "dynamic-programming",
+        "maximum",
+        "number",
+        "points",
+        "with",
+        "cost"
+      ],
+      "problemStatement": "Solve \"Maximum Number of Points with Cost\" using the best-fitting 2d (grid) dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Maximum Number of Points with Cost\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/maximum-number-of-points-with-cost",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "2D (Grid) DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/2d-grid-dp-introduction"
+    },
+    {
+      "id": "unique-paths",
+      "title": "Unique Paths",
+      "slug": "unique-paths",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "2d-grid-dp",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "2d-grid-dp",
+        "dynamic-programming",
+        "unique",
+        "paths"
+      ],
+      "problemStatement": "Solve \"Unique Paths\" using the best-fitting 2d (grid) dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Unique Paths\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/unique-paths",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "2D (Grid) DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/2d-grid-dp-introduction"
+    },
+    {
+      "id": "maximal-square",
+      "title": "Maximal Square",
+      "slug": "maximal-square",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "2d-grid-dp",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "2d-grid-dp",
+        "dynamic-programming",
+        "maximal",
+        "square"
+      ],
+      "problemStatement": "Solve \"Maximal Square\" using the best-fitting 2d (grid) dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Maximal Square\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/maximal-square",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "2D (Grid) DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/2d-grid-dp-introduction"
+    },
+    {
+      "id": "paint-house",
+      "title": "Paint House",
+      "slug": "paint-house",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "2d-grid-dp",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "2d-grid-dp",
+        "dynamic-programming",
+        "paint",
+        "house"
+      ],
+      "problemStatement": "Solve \"Paint House\" using the best-fitting 2d (grid) dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Paint House\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/paint-house",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "2D (Grid) DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/2d-grid-dp-introduction"
+    },
+    {
+      "id": "minimum-falling-path-sum",
+      "title": "Minimum Falling Path Sum",
+      "slug": "minimum-falling-path-sum",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "2d-grid-dp",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "2d-grid-dp",
+        "dynamic-programming",
+        "minimum",
+        "falling",
+        "path",
+        "sum"
+      ],
+      "problemStatement": "Solve \"Minimum Falling Path Sum\" using the best-fitting 2d (grid) dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Minimum Falling Path Sum\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/minimum-falling-path-sum",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "2D (Grid) DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/2d-grid-dp-introduction"
+    },
+    {
+      "id": "burst-balloons",
+      "title": "Burst Balloons",
+      "slug": "burst-balloons",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "2d-grid-dp",
+      "difficulty": "hard",
+      "level": "level-4-google-hard",
+      "interviewValue": 9,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "2d-grid-dp",
+        "dynamic-programming",
+        "burst",
+        "balloons"
+      ],
+      "problemStatement": "Solve \"Burst Balloons\" using the best-fitting 2d (grid) dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Burst Balloons\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/burst-balloons",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "2D (Grid) DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/2d-grid-dp-introduction"
+    },
+    {
+      "id": "maximum-profit-in-job-scheduling",
+      "title": "Maximum Profit in Job Scheduling",
+      "slug": "maximum-profit-in-job-scheduling",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "2d-grid-dp",
+      "difficulty": "hard",
+      "level": "level-4-google-hard",
+      "interviewValue": 9,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "2d-grid-dp",
+        "dynamic-programming",
+        "maximum",
+        "profit",
+        "job",
+        "scheduling"
+      ],
+      "problemStatement": "Solve \"Maximum Profit in Job Scheduling\" using the best-fitting 2d (grid) dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Maximum Profit in Job Scheduling\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/maximum-profit-in-job-scheduling",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "2D (Grid) DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/2d-grid-dp-introduction"
+    },
+    {
+      "id": "cherry-pickup",
+      "title": "Cherry Pickup",
+      "slug": "cherry-pickup",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "2d-grid-dp",
+      "difficulty": "hard",
+      "level": "level-4-google-hard",
+      "interviewValue": 9,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "2d-grid-dp",
+        "dynamic-programming",
+        "cherry",
+        "pickup"
+      ],
+      "problemStatement": "Solve \"Cherry Pickup\" using the best-fitting 2d (grid) dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Cherry Pickup\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/cherry-pickup",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "2D (Grid) DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/2d-grid-dp-introduction"
+    },
+    {
+      "id": "longest-increasing-path-in-a-matrix",
+      "title": "Longest Increasing Path in a Matrix",
+      "slug": "longest-increasing-path-in-a-matrix",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "2d-grid-dp",
+      "difficulty": "hard",
+      "level": "level-4-google-hard",
+      "interviewValue": 9,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "2d-grid-dp",
+        "dynamic-programming",
+        "longest",
+        "increasing",
+        "path",
+        "matrix"
+      ],
+      "problemStatement": "Solve \"Longest Increasing Path in a Matrix\" using the best-fitting 2d (grid) dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Longest Increasing Path in a Matrix\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/longest-increasing-path-in-a-matrix",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "2D (Grid) DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/2d-grid-dp-introduction"
+    },
+    {
+      "id": "remove-boxes",
+      "title": "Remove Boxes",
+      "slug": "remove-boxes",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "2d-grid-dp",
+      "difficulty": "hard",
+      "level": "level-4-google-hard",
+      "interviewValue": 9,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "2d-grid-dp",
+        "dynamic-programming",
+        "remove",
+        "boxes"
+      ],
+      "problemStatement": "Solve \"Remove Boxes\" using the best-fitting 2d (grid) dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Remove Boxes\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/remove-boxes",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "2D (Grid) DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/2d-grid-dp-introduction"
+    },
+    {
+      "id": "maximal-rectangle",
+      "title": "Maximal Rectangle",
+      "slug": "maximal-rectangle",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "2d-grid-dp",
+      "difficulty": "hard",
+      "level": "level-4-google-hard",
+      "interviewValue": 9,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "2d-grid-dp",
+        "dynamic-programming",
+        "maximal",
+        "rectangle"
+      ],
+      "problemStatement": "Solve \"Maximal Rectangle\" using the best-fitting 2d (grid) dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Maximal Rectangle\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/maximal-rectangle",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "2D (Grid) DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/2d-grid-dp-introduction"
+    },
+    {
+      "id": "dungeon-game",
+      "title": "Dungeon Game",
+      "slug": "dungeon-game",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "2d-grid-dp",
+      "difficulty": "hard",
+      "level": "level-4-google-hard",
+      "interviewValue": 9,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "2d-grid-dp",
+        "dynamic-programming",
+        "dungeon",
+        "game"
+      ],
+      "problemStatement": "Solve \"Dungeon Game\" using the best-fitting 2d (grid) dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Dungeon Game\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/dungeon-game",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "2D (Grid) DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/2d-grid-dp-introduction"
+    },
+    {
+      "id": "painting-a-grid-with-three-different-colors",
+      "title": "Painting a Grid With Three Different Colors",
+      "slug": "painting-a-grid-with-three-different-colors",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "2d-grid-dp",
+      "difficulty": "hard",
+      "level": "level-4-google-hard",
+      "interviewValue": 9,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "2d-grid-dp",
+        "dynamic-programming",
+        "painting",
+        "grid",
+        "with",
+        "three",
+        "different",
+        "colors"
+      ],
+      "problemStatement": "Solve \"Painting a Grid With Three Different Colors\" using the best-fitting 2d (grid) dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Painting a Grid With Three Different Colors\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/painting-a-grid-with-three-different-colors",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "2D (Grid) DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/2d-grid-dp-introduction"
+    },
+    {
+      "id": "minimum-cost-path-with-teleportations",
+      "title": "Minimum Cost Path with Teleportations",
+      "slug": "minimum-cost-path-with-teleportations",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "2d-grid-dp",
+      "difficulty": "hard",
+      "level": "level-4-google-hard",
+      "interviewValue": 9,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "2d-grid-dp",
+        "dynamic-programming",
+        "minimum",
+        "cost",
+        "path",
+        "with",
+        "teleportations"
+      ],
+      "problemStatement": "Solve \"Minimum Cost Path with Teleportations\" using the best-fitting 2d (grid) dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Minimum Cost Path with Teleportations\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/minimum-cost-path-with-teleportations",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "2D (Grid) DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/2d-grid-dp-introduction"
+    },
+    {
+      "id": "frog-jump",
+      "title": "Frog Jump",
+      "slug": "frog-jump",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "2d-grid-dp",
+      "difficulty": "hard",
+      "level": "level-4-google-hard",
+      "interviewValue": 9,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "2d-grid-dp",
+        "dynamic-programming",
+        "frog",
+        "jump"
+      ],
+      "problemStatement": "Solve \"Frog Jump\" using the best-fitting 2d (grid) dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Frog Jump\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/frog-jump",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "2D (Grid) DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/2d-grid-dp-introduction"
+    },
+    {
+      "id": "optimal-account-balancing",
+      "title": "Optimal Account Balancing",
+      "slug": "optimal-account-balancing",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "2d-grid-dp",
+      "difficulty": "hard",
+      "level": "level-4-google-hard",
+      "interviewValue": 9,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "2d-grid-dp",
+        "dynamic-programming",
+        "optimal",
+        "account",
+        "balancing"
+      ],
+      "problemStatement": "Solve \"Optimal Account Balancing\" using the best-fitting 2d (grid) dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Optimal Account Balancing\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/optimal-account-balancing",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "2D (Grid) DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/2d-grid-dp-introduction"
+    },
+    {
+      "id": "minimum-difficulty-of-a-job-schedule",
+      "title": "Minimum Difficulty of a Job Schedule",
+      "slug": "minimum-difficulty-of-a-job-schedule",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "2d-grid-dp",
+      "difficulty": "hard",
+      "level": "level-4-google-hard",
+      "interviewValue": 9,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "2d-grid-dp",
+        "dynamic-programming",
+        "minimum",
+        "difficulty",
+        "job",
+        "schedule"
+      ],
+      "problemStatement": "Solve \"Minimum Difficulty of a Job Schedule\" using the best-fitting 2d (grid) dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Minimum Difficulty of a Job Schedule\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/minimum-difficulty-of-a-job-schedule",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "2D (Grid) DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/2d-grid-dp-introduction"
+    },
+    {
+      "id": "minimum-cost-to-cut-a-stick",
+      "title": "Minimum Cost to Cut a Stick",
+      "slug": "minimum-cost-to-cut-a-stick",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "2d-grid-dp",
+      "difficulty": "hard",
+      "level": "level-4-google-hard",
+      "interviewValue": 9,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "2d-grid-dp",
+        "dynamic-programming",
+        "minimum",
+        "cost",
+        "cut",
+        "stick"
+      ],
+      "problemStatement": "Solve \"Minimum Cost to Cut a Stick\" using the best-fitting 2d (grid) dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Minimum Cost to Cut a Stick\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/minimum-cost-to-cut-a-stick",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "2D (Grid) DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/2d-grid-dp-introduction"
+    },
+    {
+      "id": "longest-common-subsequence",
+      "title": "Longest Common Subsequence",
+      "slug": "longest-common-subsequence",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "string-dp",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "string-dp",
+        "dynamic-programming",
+        "longest",
+        "common",
+        "subsequence"
+      ],
+      "problemStatement": "Solve \"Longest Common Subsequence\" using the best-fitting string dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Longest Common Subsequence\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/longest-common-subsequence",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "String DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/string-dp-introduction"
+    },
+    {
+      "id": "edit-distance",
+      "title": "Edit Distance",
+      "slug": "edit-distance",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "string-dp",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "string-dp",
+        "dynamic-programming",
+        "edit",
+        "distance"
+      ],
+      "problemStatement": "Solve \"Edit Distance\" using the best-fitting string dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Edit Distance\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/edit-distance",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "String DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/string-dp-introduction"
+    },
+    {
+      "id": "longest-palindromic-subsequence",
+      "title": "Longest Palindromic Subsequence",
+      "slug": "longest-palindromic-subsequence",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "string-dp",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "string-dp",
+        "dynamic-programming",
+        "longest",
+        "palindromic",
+        "subsequence"
+      ],
+      "problemStatement": "Solve \"Longest Palindromic Subsequence\" using the best-fitting string dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Longest Palindromic Subsequence\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/longest-palindromic-subsequence",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "String DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/string-dp-introduction"
+    },
+    {
+      "id": "decode-ways",
+      "title": "Decode Ways",
+      "slug": "decode-ways",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "string-dp",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "string-dp",
+        "dynamic-programming",
+        "decode",
+        "ways"
+      ],
+      "problemStatement": "Solve \"Decode Ways\" using the best-fitting string dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Decode Ways\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/decode-ways",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "String DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/string-dp-introduction"
+    },
+    {
+      "id": "word-break",
+      "title": "Word Break",
+      "slug": "word-break",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "string-dp",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "string-dp",
+        "dynamic-programming",
+        "word",
+        "break"
+      ],
+      "problemStatement": "Solve \"Word Break\" using the best-fitting string dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Word Break\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/word-break",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "String DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/string-dp-introduction"
+    },
+    {
+      "id": "interleaving-string",
+      "title": "Interleaving String",
+      "slug": "interleaving-string",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "string-dp",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "string-dp",
+        "dynamic-programming",
+        "interleaving",
+        "string"
+      ],
+      "problemStatement": "Solve \"Interleaving String\" using the best-fitting string dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Interleaving String\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/interleaving-string",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "String DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/string-dp-introduction"
+    },
+    {
+      "id": "minimum-deletions-to-make-string-balanced",
+      "title": "Minimum Deletions to Make String Balanced",
+      "slug": "minimum-deletions-to-make-string-balanced",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "string-dp",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "string-dp",
+        "dynamic-programming",
+        "minimum",
+        "deletions",
+        "make",
+        "string",
+        "balanced"
+      ],
+      "problemStatement": "Solve \"Minimum Deletions to Make String Balanced\" using the best-fitting string dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Minimum Deletions to Make String Balanced\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/minimum-deletions-to-make-string-balanced",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "String DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/string-dp-introduction"
+    },
+    {
+      "id": "wildcard-matching",
+      "title": "Wildcard Matching",
+      "slug": "wildcard-matching",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "string-dp",
+      "difficulty": "hard",
+      "level": "level-4-google-hard",
+      "interviewValue": 9,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "string-dp",
+        "dynamic-programming",
+        "wildcard",
+        "matching"
+      ],
+      "problemStatement": "Solve \"Wildcard Matching\" using the best-fitting string dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Wildcard Matching\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/wildcard-matching",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "String DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/string-dp-introduction"
+    },
+    {
+      "id": "distinct-subsequences",
+      "title": "Distinct Subsequences",
+      "slug": "distinct-subsequences",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "string-dp",
+      "difficulty": "hard",
+      "level": "level-4-google-hard",
+      "interviewValue": 9,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "string-dp",
+        "dynamic-programming",
+        "distinct",
+        "subsequences"
+      ],
+      "problemStatement": "Solve \"Distinct Subsequences\" using the best-fitting string dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Distinct Subsequences\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/distinct-subsequences",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "String DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/string-dp-introduction"
+    },
+    {
+      "id": "palindrome-partitioning-ii",
+      "title": "Palindrome Partitioning II",
+      "slug": "palindrome-partitioning-ii",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "string-dp",
+      "difficulty": "hard",
+      "level": "level-4-google-hard",
+      "interviewValue": 9,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "string-dp",
+        "dynamic-programming",
+        "palindrome",
+        "partitioning"
+      ],
+      "problemStatement": "Solve \"Palindrome Partitioning II\" using the best-fitting string dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Palindrome Partitioning II\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/palindrome-partitioning-ii",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "String DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/string-dp-introduction"
+    },
+    {
+      "id": "word-break-ii",
+      "title": "Word Break II",
+      "slug": "word-break-ii",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "string-dp",
+      "difficulty": "hard",
+      "level": "level-4-google-hard",
+      "interviewValue": 9,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "string-dp",
+        "dynamic-programming",
+        "word",
+        "break"
+      ],
+      "problemStatement": "Solve \"Word Break II\" using the best-fitting string dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Word Break II\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/word-break-ii",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "String DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/string-dp-introduction"
+    },
+    {
+      "id": "regular-expression-matching",
+      "title": "Regular Expression Matching",
+      "slug": "regular-expression-matching",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "string-dp",
+      "difficulty": "hard",
+      "level": "level-4-google-hard",
+      "interviewValue": 9,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "string-dp",
+        "dynamic-programming",
+        "regular",
+        "expression",
+        "matching"
+      ],
+      "problemStatement": "Solve \"Regular Expression Matching\" using the best-fitting string dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Regular Expression Matching\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/regular-expression-matching",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "String DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/string-dp-introduction"
+    },
+    {
+      "id": "strange-printer",
+      "title": "Strange Printer",
+      "slug": "strange-printer",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "string-dp",
+      "difficulty": "hard",
+      "level": "level-4-google-hard",
+      "interviewValue": 9,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "string-dp",
+        "dynamic-programming",
+        "strange",
+        "printer"
+      ],
+      "problemStatement": "Solve \"Strange Printer\" using the best-fitting string dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Strange Printer\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/strange-printer",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "String DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/string-dp-introduction"
+    },
+    {
+      "id": "shortest-common-supersequence",
+      "title": "Shortest Common Supersequence",
+      "slug": "shortest-common-supersequence",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "string-dp",
+      "difficulty": "hard",
+      "level": "level-4-google-hard",
+      "interviewValue": 9,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "string-dp",
+        "dynamic-programming",
+        "shortest",
+        "common",
+        "supersequence"
+      ],
+      "problemStatement": "Solve \"Shortest Common Supersequence\" using the best-fitting string dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Shortest Common Supersequence\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/shortest-common-supersequence",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "String DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/string-dp-introduction"
+    },
+    {
+      "id": "house-robber-iii",
+      "title": "House Robber III",
+      "slug": "house-robber-iii",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "tree-graph-dp",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "tree-graph-dp",
+        "dynamic-programming",
+        "house",
+        "robber",
+        "iii"
+      ],
+      "problemStatement": "Solve \"House Robber III\" using the best-fitting tree / graph dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for House Robber III\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/house-robber-iii",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "Tree / Graph DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/tree-graph-dp-introduction"
+    },
+    {
+      "id": "unique-binary-search-trees-ii",
+      "title": "Unique Binary Search Trees II",
+      "slug": "unique-binary-search-trees-ii",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "tree-graph-dp",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "tree-graph-dp",
+        "dynamic-programming",
+        "unique",
+        "binary",
+        "search",
+        "trees"
+      ],
+      "problemStatement": "Solve \"Unique Binary Search Trees II\" using the best-fitting tree / graph dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Unique Binary Search Trees II\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/unique-binary-search-trees-ii",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "Tree / Graph DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/tree-graph-dp-introduction"
+    },
+    {
+      "id": "number-of-ways-to-arrive-at-destination",
+      "title": "Number of Ways to Arrive at Destination",
+      "slug": "number-of-ways-to-arrive-at-destination",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "tree-graph-dp",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "tree-graph-dp",
+        "dynamic-programming",
+        "number",
+        "ways",
+        "arrive",
+        "destination"
+      ],
+      "problemStatement": "Solve \"Number of Ways to Arrive at Destination\" using the best-fitting tree / graph dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Number of Ways to Arrive at Destination\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/number-of-ways-to-arrive-at-destination",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "Tree / Graph DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/tree-graph-dp-introduction"
+    },
+    {
+      "id": "binary-tree-cameras",
+      "title": "Binary Tree Cameras",
+      "slug": "binary-tree-cameras",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "tree-graph-dp",
+      "difficulty": "hard",
+      "level": "level-4-google-hard",
+      "interviewValue": 9,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "tree-graph-dp",
+        "dynamic-programming",
+        "binary",
+        "tree",
+        "cameras"
+      ],
+      "problemStatement": "Solve \"Binary Tree Cameras\" using the best-fitting tree / graph dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Binary Tree Cameras\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/binary-tree-cameras",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "Tree / Graph DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/tree-graph-dp-introduction"
+    },
+    {
+      "id": "sum-of-distances-in-tree",
+      "title": "Sum of Distances in Tree",
+      "slug": "sum-of-distances-in-tree",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "tree-graph-dp",
+      "difficulty": "hard",
+      "level": "level-4-google-hard",
+      "interviewValue": 9,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "tree-graph-dp",
+        "dynamic-programming",
+        "sum",
+        "distances",
+        "tree"
+      ],
+      "problemStatement": "Solve \"Sum of Distances in Tree\" using the best-fitting tree / graph dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Sum of Distances in Tree\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/sum-of-distances-in-tree",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "Tree / Graph DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/tree-graph-dp-introduction"
+    },
+    {
+      "id": "minimum-number-of-work-sessions-to-finish-the-tasks",
+      "title": "Minimum Number of Work Sessions to Finish the Tasks",
+      "slug": "minimum-number-of-work-sessions-to-finish-the-tasks",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "bitmask-dp",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "bitmask-dp",
+        "dynamic-programming",
+        "minimum",
+        "number",
+        "work",
+        "sessions",
+        "finish",
+        "the"
+      ],
+      "problemStatement": "Solve \"Minimum Number of Work Sessions to Finish the Tasks\" using the best-fitting bitmask dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Minimum Number of Work Sessions to Finish the Tasks\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/minimum-number-of-work-sessions-to-finish-the-tasks",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "Bitmask DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/bitmask-dp-introduction"
+    },
+    {
+      "id": "fair-distribution-of-cookies",
+      "title": "Fair Distribution of Cookies",
+      "slug": "fair-distribution-of-cookies",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "bitmask-dp",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "bitmask-dp",
+        "dynamic-programming",
+        "fair",
+        "distribution",
+        "cookies"
+      ],
+      "problemStatement": "Solve \"Fair Distribution of Cookies\" using the best-fitting bitmask dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Fair Distribution of Cookies\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/fair-distribution-of-cookies",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "Bitmask DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/bitmask-dp-introduction"
+    },
+    {
+      "id": "campus-bikes-ii",
+      "title": "Campus Bikes II",
+      "slug": "campus-bikes-ii",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "bitmask-dp",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "bitmask-dp",
+        "dynamic-programming",
+        "campus",
+        "bikes"
+      ],
+      "problemStatement": "Solve \"Campus Bikes II\" using the best-fitting bitmask dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Campus Bikes II\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/campus-bikes-ii",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "Bitmask DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/bitmask-dp-introduction"
+    },
+    {
+      "id": "partition-to-k-equal-sum-subsets",
+      "title": "Partition to K Equal Sum Subsets",
+      "slug": "partition-to-k-equal-sum-subsets",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "bitmask-dp",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "bitmask-dp",
+        "dynamic-programming",
+        "partition",
+        "equal",
+        "sum",
+        "subsets"
+      ],
+      "problemStatement": "Solve \"Partition to K Equal Sum Subsets\" using the best-fitting bitmask dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Partition to K Equal Sum Subsets\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/partition-to-k-equal-sum-subsets",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "Bitmask DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/bitmask-dp-introduction"
+    },
+    {
+      "id": "shortest-path-visiting-all-nodes",
+      "title": "Shortest Path Visiting All Nodes",
+      "slug": "shortest-path-visiting-all-nodes",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "bitmask-dp",
+      "difficulty": "hard",
+      "level": "level-4-google-hard",
+      "interviewValue": 9,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "bitmask-dp",
+        "dynamic-programming",
+        "shortest",
+        "path",
+        "visiting",
+        "all",
+        "nodes"
+      ],
+      "problemStatement": "Solve \"Shortest Path Visiting All Nodes\" using the best-fitting bitmask dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Shortest Path Visiting All Nodes\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/shortest-path-visiting-all-nodes",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "Bitmask DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/bitmask-dp-introduction"
+    },
+    {
+      "id": "count-numbers-with-unique-digits",
+      "title": "Count Numbers with Unique Digits",
+      "slug": "count-numbers-with-unique-digits",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "digit-dp",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "digit-dp",
+        "dynamic-programming",
+        "count",
+        "numbers",
+        "with",
+        "unique",
+        "digits"
+      ],
+      "problemStatement": "Solve \"Count Numbers with Unique Digits\" using the best-fitting digit dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Count Numbers with Unique Digits\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/count-numbers-with-unique-digits",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "Digit DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/digit-dp-introduction"
+    },
+    {
+      "id": "number-of-digit-one",
+      "title": "Number of Digit One",
+      "slug": "number-of-digit-one",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "digit-dp",
+      "difficulty": "hard",
+      "level": "level-4-google-hard",
+      "interviewValue": 9,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "digit-dp",
+        "dynamic-programming",
+        "number",
+        "digit",
+        "one"
+      ],
+      "problemStatement": "Solve \"Number of Digit One\" using the best-fitting digit dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Number of Digit One\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/number-of-digit-one",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "Digit DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/digit-dp-introduction"
+    },
+    {
+      "id": "numbers-at-most-n-given-digit-set",
+      "title": "Numbers At Most N Given Digit Set",
+      "slug": "numbers-at-most-n-given-digit-set",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "digit-dp",
+      "difficulty": "hard",
+      "level": "level-4-google-hard",
+      "interviewValue": 9,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "digit-dp",
+        "dynamic-programming",
+        "numbers",
+        "most",
+        "given",
+        "digit",
+        "set"
+      ],
+      "problemStatement": "Solve \"Numbers At Most N Given Digit Set\" using the best-fitting digit dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Numbers At Most N Given Digit Set\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/numbers-at-most-n-given-digit-set",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "Digit DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/digit-dp-introduction"
+    },
+    {
+      "id": "knight-probability-in-chessboard",
+      "title": "Knight Probability in Chessboard",
+      "slug": "knight-probability-in-chessboard",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "probability-dp",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "probability-dp",
+        "dynamic-programming",
+        "knight",
+        "probability",
+        "chessboard"
+      ],
+      "problemStatement": "Solve \"Knight Probability in Chessboard\" using the best-fitting probability dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Knight Probability in Chessboard\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/knight-probability-in-chessboard",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "Probability DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/probability-dp-introduction"
+    },
+    {
+      "id": "soup-servings",
+      "title": "Soup Servings",
+      "slug": "soup-servings",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "probability-dp",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "probability-dp",
+        "dynamic-programming",
+        "soup",
+        "servings"
+      ],
+      "problemStatement": "Solve \"Soup Servings\" using the best-fitting probability dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Soup Servings\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/soup-servings",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "Probability DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/probability-dp-introduction"
+    },
+    {
+      "id": "new-21-game",
+      "title": "New 21 Game",
+      "slug": "new-21-game",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "probability-dp",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "probability-dp",
+        "dynamic-programming",
+        "new",
+        "game"
+      ],
+      "problemStatement": "Solve \"New 21 Game\" using the best-fitting probability dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for New 21 Game\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/new-21-game",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "Probability DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/probability-dp-introduction"
+    },
+    {
+      "id": "best-time-to-buy-and-sell-stock-with-cooldown",
+      "title": "Best Time to Buy and Sell Stock with Cooldown",
+      "slug": "best-time-to-buy-and-sell-stock-with-cooldown",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "state-machine-dp",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "state-machine-dp",
+        "dynamic-programming",
+        "best",
+        "time",
+        "buy",
+        "and",
+        "sell",
+        "stock"
+      ],
+      "problemStatement": "Solve \"Best Time to Buy and Sell Stock with Cooldown\" using the best-fitting state machine dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Best Time to Buy and Sell Stock with Cooldown\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/best-time-to-buy-and-sell-stock-with-cooldown",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "State Machine DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/state-machine-dp-introduction"
+    },
+    {
+      "id": "best-time-to-buy-and-sell-stock-with-transaction-fee",
+      "title": "Best Time to Buy and Sell Stock with Transaction Fee",
+      "slug": "best-time-to-buy-and-sell-stock-with-transaction-fee",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "state-machine-dp",
+      "difficulty": "medium",
+      "level": "level-2-medium-patterns",
+      "interviewValue": 8,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "state-machine-dp",
+        "dynamic-programming",
+        "best",
+        "time",
+        "buy",
+        "and",
+        "sell",
+        "stock"
+      ],
+      "problemStatement": "Solve \"Best Time to Buy and Sell Stock with Transaction Fee\" using the best-fitting state machine dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Best Time to Buy and Sell Stock with Transaction Fee\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/best-time-to-buy-and-sell-stock-with-transaction-fee",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "State Machine DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/state-machine-dp-introduction"
+    },
+    {
+      "id": "best-time-to-buy-and-sell-stock-iii",
+      "title": "Best Time to Buy and Sell Stock III",
+      "slug": "best-time-to-buy-and-sell-stock-iii",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "state-machine-dp",
+      "difficulty": "hard",
+      "level": "level-4-google-hard",
+      "interviewValue": 9,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "state-machine-dp",
+        "dynamic-programming",
+        "best",
+        "time",
+        "buy",
+        "and",
+        "sell",
+        "stock"
+      ],
+      "problemStatement": "Solve \"Best Time to Buy and Sell Stock III\" using the best-fitting state machine dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Best Time to Buy and Sell Stock III\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/best-time-to-buy-and-sell-stock-iii",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "State Machine DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/state-machine-dp-introduction"
+    },
+    {
+      "id": "best-time-to-buy-and-sell-stock-iv",
+      "title": "Best Time to Buy and Sell Stock IV",
+      "slug": "best-time-to-buy-and-sell-stock-iv",
+      "categoryId": "dynamic-programming",
+      "primaryPattern": "state-machine-dp",
+      "difficulty": "hard",
+      "level": "level-4-google-hard",
+      "interviewValue": 9,
+      "prerequisites": [
+        "arrays-strings",
+        "two-pointers-window"
+      ],
+      "visualizerType": "grid-dp",
+      "tags": [
+        "state-machine-dp",
+        "dynamic-programming",
+        "best",
+        "time",
+        "buy",
+        "and",
+        "sell",
+        "stock"
+      ],
+      "problemStatement": "Solve \"Best Time to Buy and Sell Stock IV\" using the best-fitting state machine dp approach. This catalog entry was imported from AlgoMaster and will receive curated teaching content in later passes.",
+      "pythonStarter": "def solve(*args, **kwargs):\\n    # TODO: add curated Python starter for Best Time to Buy and Sell Stock IV\\n    raise NotImplementedError\\n",
+      "pythonSolution": "# Curated optimized Python solution coming soon.\\n# Use the related pattern, category, and external source links for now.\\n",
+      "complexity": {
+        "time": "Curated soon",
+        "space": "Curated soon"
+      },
+      "whyItMatters": "Optimization with overlapping subproblems and state transitions",
+      "contentStatus": "catalog",
+      "sourceUrl": "https://algomaster.io/learn/dsa/best-time-to-buy-and-sell-stock-iv",
+      "sourcePageUrl": "https://algomaster.io/learn/dsa/course-roadmap",
+      "practicalUse": "Optimization with overlapping subproblems and state transitions",
+      "importSource": "algomaster-complete-csv",
+      "sourceSection": "Dynamic Programming",
+      "sourceSectionUrl": "https://algomaster.io/learn/dsa/1d-dp-introduction",
+      "sourcePatternGroup": "State Machine DP",
+      "sourcePatternGroupUrl": "https://algomaster.io/learn/dsa/state-machine-dp-introduction"
+    }
+  ]
+}
